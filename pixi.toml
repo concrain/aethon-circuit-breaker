@@ -1,0 +1,19 @@
+[project]
+name = "circuit-breaker"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-aarch64", "linux-64"]
+
+[dependencies]
+python = ">=3.11"
+pip = "*"
+
+[pypi-dependencies]
+aethon-circuit-breaker = { path = ".", editable = true }
+pytest = ">=8"
+pytest-cov = ">=5"
+ruff = ">=0.4"
+
+[tasks]
+test = "pytest tests/ -v --cov=aethon.circuit_breaker --cov-report=term-missing"
+lint = "ruff check src/ tests/"
+lint-fix = "ruff check --fix src/ tests/"

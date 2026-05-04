@@ -1,0 +1,56 @@
+include:
+  - project: concrain-system/aethon/infra/pipeline/ci-templates
+    ref: main
+    file:
+      - ci/version-check.yml
+
+# Library pipeline — no docker stage.
+# build → test → lint → publish-package
+
+variables:
+  SERVICE_DIR: "."
+  PACKAGE_NAME: "aethon-circuit-breaker"
+
+stages:
+  - build
+  - test
+  - lint
+  - publish
+
+build:
+  stage: build
+  image: python:3.12-slim
+  script:
+    - pip install build
+    - python -m build
+  artifacts:
+    paths:
+      - dist/
+
+unit-test:
+  stage: test
+  image: python:3.12-slim
+  script:
+    - pip install -e ".[dev]"
+    - pytest tests/ -v --tb=short
+  coverage: '/TOTAL.*\s+(\d+%)$/'
+
+lint:
+  stage: lint
+  image: python:3.12-slim
+  script:
+    - pip install ruff
+    - ruff check src/ tests/
+
+publish-package:
+  stage: publish
+  image: python:3.12-slim
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+  script:
+    - pip install twine
+    - TWINE_USERNAME=gitlab-ci-token
+      TWINE_PASSWORD=$CI_JOB_TOKEN
+      twine upload
+        --repository-url ${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/pypi
+        dist/*
