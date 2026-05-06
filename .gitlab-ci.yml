@@ -6,6 +6,13 @@ include:
       - ci/version-check.yml
       - ci/lint-python.yml
 
+# Suppress duplicate pipelines: one pipeline per push — MR event when MR is open.
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+    - if: '$CI_COMMIT_TAG'
+
 # Library pipeline — no docker stage.
 # validate → build → test → lint → publish-package
 
