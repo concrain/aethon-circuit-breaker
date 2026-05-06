@@ -2,16 +2,19 @@ include:
   - project: concrain-system/aethon/infra/pipeline/ci-templates
     ref: main
     file:
+      - ci/rules.yml
       - ci/version-check.yml
+      - ci/lint-python.yml
 
 # Library pipeline — no docker stage.
-# build → test → lint → publish-package
+# validate → build → test → lint → publish-package
 
 variables:
   SERVICE_DIR: "."
   PACKAGE_NAME: "aethon-circuit-breaker"
 
 stages:
+  - validate
   - build
   - test
   - lint
@@ -34,13 +37,6 @@ unit-test:
     - pip install -e ".[dev]"
     - pytest tests/ -v --tb=short
   coverage: '/TOTAL.*\s+(\d+%)$/'
-
-lint:
-  stage: lint
-  image: python:3.12-slim
-  script:
-    - pip install ruff
-    - ruff check src/ tests/
 
 publish-package:
   stage: publish
