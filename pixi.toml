@@ -13,8 +13,10 @@ pytest = ">=8"
 pytest-asyncio = ">=0.24"
 pytest-cov = ">=5"
 ruff = ">=0.4"
+pyright = ">=1.1"
 
 [tasks]
 test = "pytest tests/ -v --cov=aethon.circuit_breaker --cov-report=term-missing"
 lint = "ruff check src/ tests/"
 lint-fix = "ruff check --fix src/ tests/"
+typecheck = "pyright src"
