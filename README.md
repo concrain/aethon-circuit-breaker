@@ -127,3 +127,9 @@ Run to refresh: `/graphify` in Claude Code from repo root.
 - Schema: `aethon/infra/schemas/api-handshake/v1/schema.json`
 - ADR: `brain/architecture/decisions/ADR-031-api-handshake-contract.md`
 - §25 CLAUDE.global.md — API Handshake Contract (universal rule)
+
+## Dependencies
+
+All PyPI deps in `pixi.toml` are pinned to `==<exact>` versions sourced from `pixi.lock`.
+Version bumps are explicit MRs — never silent upgrades.
+To re-pin after a `pixi update`: run `brain/scripts/pin-pixi-deps.sh --apply`.
