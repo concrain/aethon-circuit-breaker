@@ -1,6 +1,5 @@
 """Tests for AsyncApiClient — asyncio-native handshake."""
 
-import asyncio
 from unittest.mock import AsyncMock, patch
 
 import fakeredis
