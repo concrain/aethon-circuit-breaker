@@ -3,6 +3,7 @@
 import asyncio
 from unittest.mock import AsyncMock, patch
 
+import fakeredis
 import pytest
 
 from aethon.circuit_breaker import AsyncApiClient, CircuitBreaker, CircuitOpenError, HandshakeError
@@ -10,6 +11,14 @@ from aethon.circuit_breaker import AsyncApiClient, CircuitBreaker, CircuitOpenEr
 
 class _AsyncClient(AsyncApiClient):
     pass
+
+
+def _cb(threshold=3, window=60, cooldown=30) -> CircuitBreaker:
+    return CircuitBreaker(
+        fakeredis.FakeRedis(), "async-test",
+        failure_threshold=threshold, window_seconds=window, cooldown_seconds=cooldown,
+        dependency="test",
+    )
 
 
 def _client(cb=None) -> _AsyncClient:
@@ -27,15 +36,13 @@ async def test_async_verify_succeeds_first_attempt():
 @pytest.mark.asyncio
 async def test_async_verify_retries_with_sleep():
     responses = iter(["pending", "ok"])
-    read = AsyncMock(side_effect=lambda: asyncio.coroutine(lambda: next(responses))())
 
     async def _read():
         return next(responses)
 
-    read = _read
     c = _client()
     with patch("asyncio.sleep", new_callable=AsyncMock) as mock_sleep:
-        attempts = await c._verify(read, lambda s: s == "ok", "ctx", retries=3, backoff=1.0)
+        attempts = await c._verify(_read, lambda s: s == "ok", "ctx", retries=3, backoff=1.0)
     assert attempts == 2
     mock_sleep.assert_called_once_with(1.0)
 
@@ -62,7 +69,7 @@ async def test_async_mutate_and_verify_calls_mutate():
 
 @pytest.mark.asyncio
 async def test_async_circuit_open_raises_immediately():
-    cb = CircuitBreaker(failure_threshold=2, window_seconds=60, cooldown_seconds=30, dependency="test")
+    cb = _cb(threshold=2)
     cb.record_failure()
     cb.record_failure()
 
@@ -77,7 +84,8 @@ async def test_async_circuit_open_raises_immediately():
 
 @pytest.mark.asyncio
 async def test_async_records_failure_on_handshake_error():
-    cb = CircuitBreaker(failure_threshold=3, window_seconds=60, cooldown_seconds=30, dependency="test")
+    r = fakeredis.FakeRedis()
+    cb = CircuitBreaker(r, "async-fail-test", failure_threshold=3, window_seconds=60, cooldown_seconds=30)
     c = _client(cb=cb)
     mutate = AsyncMock()
     read = AsyncMock(return_value="pending")
@@ -86,4 +94,4 @@ async def test_async_records_failure_on_handshake_error():
         with pytest.raises(HandshakeError):
             await c._mutate_and_verify(mutate, read, lambda s: False, "ctx", retries=1, backoff=0.0)
 
-    assert len(cb._failure_times) == 1
+    assert int(r.get("cb:async-fail-test:failures") or 0) == 1

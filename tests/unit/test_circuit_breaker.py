@@ -1,14 +1,19 @@
-"""Tests for CircuitBreaker state machine."""
-
-from unittest.mock import patch
+"""Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D)."""
 
 import pytest
+import fakeredis
 
 from aethon.circuit_breaker import ApiClient, CircuitBreaker, CircuitOpenError, HandshakeError
 
 
-def _cb(threshold=3, window=60.0, cooldown=30.0) -> CircuitBreaker:
+def _redis():
+    return fakeredis.FakeRedis()
+
+
+def _cb(r=None, threshold=3, window=60, cooldown=30) -> CircuitBreaker:
     return CircuitBreaker(
+        r or _redis(),
+        key="test-dep",
         failure_threshold=threshold,
         window_seconds=window,
         cooldown_seconds=cooldown,
@@ -46,15 +51,17 @@ def test_circuit_closed_after_success():
     assert not cb.is_open()
 
 
-def test_circuit_half_open_after_cooldown():
-    cb = _cb(threshold=2, cooldown=5.0)
+def test_circuit_closed_after_cooldown_expiry():
+    """After cooldown key expires, circuit returns to closed (replaces half-open test)."""
+    r = fakeredis.FakeRedis()
+    cb = _cb(r=r, threshold=2, cooldown=1)
     cb.record_failure()
     cb.record_failure()
     assert cb.is_open()
-    # Simulate cooldown elapsed
-    with patch("time.monotonic", return_value=cb._opened_at + 6.0):
-        assert not cb.is_open()
-        assert cb.state == "half_open"
+    # Simulate TTL expiry by deleting the opened key directly
+    r.delete("cb:test-dep:opened")
+    assert not cb.is_open()
+    assert cb.state == "closed"
 
 
 def test_circuit_open_raises_immediately():
@@ -73,7 +80,8 @@ def test_circuit_open_raises_immediately():
 
 
 def test_circuit_records_failure_on_handshake_error():
-    cb = _cb(threshold=2)
+    r = fakeredis.FakeRedis()
+    cb = _cb(r=r, threshold=5)
     c = _ConcreteClient(circuit_breaker=cb)
     mutate = __import__("unittest.mock", fromlist=["MagicMock"]).MagicMock()
     read = __import__("unittest.mock", fromlist=["MagicMock"]).MagicMock(return_value="pending")
@@ -83,13 +91,14 @@ def test_circuit_records_failure_on_handshake_error():
         with pytest.raises(HandshakeError):
             c._mutate_and_verify(mutate, read, lambda s: False, "ctx", retries=1, backoff=0.0)
 
-    assert len(cb._failure_times) == 1
+    assert int(r.get("cb:test-dep:failures") or 0) == 1
 
 
 def test_circuit_records_success_on_ok():
-    cb = _cb(threshold=2)
+    r = fakeredis.FakeRedis()
+    cb = _cb(r=r, threshold=2)
     cb.record_failure()
-    assert len(cb._failure_times) == 1
+    assert int(r.get("cb:test-dep:failures") or 0) == 1
 
     c = _ConcreteClient(circuit_breaker=cb)
     mutate = __import__("unittest.mock", fromlist=["MagicMock"]).MagicMock()
@@ -97,16 +106,25 @@ def test_circuit_records_success_on_ok():
 
     c._mutate_and_verify(mutate, read, lambda s: s == "ok", "ctx")
     assert cb.state == "closed"
-    assert len(cb._failure_times) == 0
+    assert not r.exists("cb:test-dep:failures")
 
 
-def test_failures_outside_window_do_not_count():
-    import time
-    cb = _cb(threshold=2, window=5.0)
+def test_failures_share_state_across_instances():
+    """Two CircuitBreaker instances with same Redis + key share state."""
+    r = fakeredis.FakeRedis()
+    cb1 = CircuitBreaker(r, "shared", failure_threshold=2, window_seconds=60, cooldown_seconds=30)
+    cb2 = CircuitBreaker(r, "shared", failure_threshold=2, window_seconds=60, cooldown_seconds=30)
+    cb1.record_failure()
+    cb1.record_failure()
+    assert cb2.is_open()
 
-    # Record a failure in the "past"
-    cb._failure_times = [time.monotonic() - 10.0]  # outside 5s window
 
-    # One more failure — below threshold
-    cb.record_failure()
-    assert cb.state == "closed"
+def test_different_keys_are_independent():
+    """Two circuits with different keys are isolated."""
+    r = fakeredis.FakeRedis()
+    cb_a = CircuitBreaker(r, "a", failure_threshold=2, window_seconds=60, cooldown_seconds=30)
+    cb_b = CircuitBreaker(r, "b", failure_threshold=2, window_seconds=60, cooldown_seconds=30)
+    cb_a.record_failure()
+    cb_a.record_failure()
+    assert cb_a.is_open()
+    assert not cb_b.is_open()
