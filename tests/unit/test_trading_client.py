@@ -2,13 +2,18 @@
 
 from unittest.mock import MagicMock, patch
 
+import fakeredis
 import pytest
 
 from aethon.circuit_breaker import TradingApiClient
 
 
+def _client() -> TradingApiClient:
+    return TradingApiClient(redis_client=fakeredis.FakeRedis())
+
+
 def test_trading_client_uses_tight_backoff():
-    c = TradingApiClient()
+    c = _client()
     read_responses = iter(["pending", "filled"])
     read = MagicMock(side_effect=lambda: next(read_responses))
     mutate = MagicMock()
@@ -22,6 +27,16 @@ def test_trading_client_uses_tight_backoff():
 
 
 def test_trading_close_uses_separate_circuit():
-    c = TradingApiClient()
+    c = _client()
     assert c._mutate_and_verify_close.__name__ == "_mutate_and_verify_close"
     assert c._mutate_and_verify_order.__name__ == "_mutate_and_verify_order"
+
+
+def test_close_and_order_circuits_are_independent():
+    """A failure on close does not affect the order circuit."""
+    r = fakeredis.FakeRedis()
+    c = TradingApiClient(redis_client=r)
+    c._close_cb.record_failure()
+    c._close_cb.record_failure()
+    assert c._close_cb.is_open()
+    assert not c._order_cb.is_open()
