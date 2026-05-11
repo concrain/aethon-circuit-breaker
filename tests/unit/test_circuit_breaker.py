@@ -128,3 +128,15 @@ def test_different_keys_are_independent():
     cb_a.record_failure()
     assert cb_a.is_open()
     assert not cb_b.is_open()
+
+
+def test_circuit_breaker_raises_on_none_redis():
+    """CircuitBreaker raises ValueError immediately when redis_client is None."""
+    with pytest.raises(ValueError, match="CircuitBreaker requires a Redis client"):
+        CircuitBreaker(
+            None,
+            key="test",
+            failure_threshold=3,
+            window_seconds=60,
+            cooldown_seconds=30,
+        )
