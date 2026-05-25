@@ -20,10 +20,10 @@ pyright = "==1.1.409"
 fakeredis = {version = ">=2.0", extras = ["lua"]}
 
 [environments]
-dev = { features = ["dev"], solve-group = "default" }
+default = { features = ["dev"], solve-group = "default" }
 
 [tasks]
-test = "pytest tests/ -v --cov=aethon.circuit_breaker --cov-report=term-missing"
+test = "pytest tests/ -v --cov=aethon.circuit_breaker --cov-report=term-missing --cov-fail-under=95"
 lint = "ruff check src/ tests/"
 lint-fix = "ruff check --fix src/ tests/"
 typecheck = "pyright src"
