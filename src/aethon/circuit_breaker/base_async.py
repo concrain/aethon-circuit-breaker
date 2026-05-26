@@ -7,6 +7,7 @@ from typing import TypeVar
 
 from .circuit_breaker import CircuitBreaker
 from .exceptions import CircuitOpenError, HandshakeError
+from .results import GuardedResult, Mutated, Skipped
 
 T = TypeVar("T")
 
@@ -79,3 +80,28 @@ class AsyncApiClient(ABC):
             if self._circuit:
                 self._circuit.record_failure()
             raise
+
+    async def guarded_mutation(
+        self,
+        read: Callable[[], Coroutine[None, None, T]],
+        precondition: Callable[[T], bool],
+        mutate: Callable[[], Coroutine[None, None, None]],
+        postcondition: Callable[[T], bool],
+        context: str,
+        retries: int = _DEFAULT_RETRIES,
+        backoff: float = _DEFAULT_BACKOFF,
+    ) -> GuardedResult:
+        """Async §25 handshake with pre-condition check (ADR-056).
+
+        Template Method: read → precondition → _mutate_and_verify.
+        Returns Skipped when precondition fails (state already moved).
+        Returns Mutated on successful mutation + postcondition verify.
+        Raises HandshakeError / CircuitOpenError on failure.
+        """
+        current = await read()
+        if not precondition(current):
+            return Skipped(state=current, context=context)
+        attempts = await self._mutate_and_verify(
+            mutate, read, postcondition, context, retries, backoff,
+        )
+        return Mutated(attempts=attempts, context=context)
