@@ -3,7 +3,6 @@ from .base_async import AsyncApiClient
 from .circuit_breaker import CircuitBreaker
 from .exceptions import CircuitOpenError, HandshakeError
 from .results import GuardedResult, Mutated, Skipped
-from .trading import TradingApiClient
 
 __all__ = [
     "ApiClient",
@@ -14,5 +13,4 @@ __all__ = [
     "HandshakeError",
     "Mutated",
     "Skipped",
-    "TradingApiClient",
 ]
