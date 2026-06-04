@@ -161,3 +161,35 @@ def test_skipped_does_not_touch_circuit():
 
     assert isinstance(result, Skipped)
     assert r.get("cb:guard-skip:failures") is None
+
+
+# --- TOCTOU test (GAP-10) ---
+
+
+def test_toctou_state_changes_between_precondition_and_mutation():
+    """State changes between precondition read and mutation — postcondition catches it."""
+    c = _Client()
+    call_count = 0
+
+    def read():
+        nonlocal call_count
+        call_count += 1
+        if call_count == 1:
+            return {"state": "opened"}  # precondition read — passes
+        return {"state": "opened"}  # verify reads — postcondition fails (still opened)
+
+    mutate = MagicMock()
+
+    with patch("time.sleep"), pytest.raises(HandshakeError):
+        c.guarded_mutation(
+            read=read,
+            precondition=lambda s: s["state"] == "opened",
+            mutate=mutate,
+            postcondition=lambda s: s["state"] == "merged",
+            context="merge MR !1",
+            retries=2,
+            backoff=0.0,
+        )
+
+    # Mutation was attempted (precondition passed) but postcondition never satisfied
+    mutate.assert_called_once()

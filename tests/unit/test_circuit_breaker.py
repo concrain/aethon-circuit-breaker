@@ -179,3 +179,26 @@ def test_lua_opens_circuit_at_threshold():
     cooldown_ttl = r.ttl("cb:test-dep:opened")
     assert cooldown_ttl > 0
     assert cooldown_ttl <= 60
+
+
+# --- Half-open recovery test (GAP-7) ---
+
+
+def test_half_open_recovery_clears_failure_counter():
+    """After cooldown expiry (half-open), a successful call clears the failure counter."""
+    r = fakeredis.FakeRedis()
+    cb = _cb(r=r, threshold=2, cooldown=1)
+    cb.record_failure()
+    cb.record_failure()
+    assert cb.is_open()
+    assert r.exists("cb:test-dep:failures")
+
+    # Simulate cooldown expiry — delete the opened key (TTL expired)
+    r.delete("cb:test-dep:opened")
+    assert not cb.is_open()
+
+    # First successful call after half-open should clear failure counter
+    cb.record_success()
+    assert not r.exists("cb:test-dep:failures")
+    assert not r.exists("cb:test-dep:opened")
+    assert cb.state == "closed"
