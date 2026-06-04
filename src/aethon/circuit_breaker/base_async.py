@@ -76,7 +76,7 @@ class AsyncApiClient(ABC):
             if self._circuit:
                 self._circuit.record_success()
             return attempts
-        except HandshakeError:
+        except Exception:
             if self._circuit:
                 self._circuit.record_failure()
             raise

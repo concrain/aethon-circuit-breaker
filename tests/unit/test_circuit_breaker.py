@@ -140,3 +140,42 @@ def test_circuit_breaker_raises_on_none_redis():
             window_seconds=60,
             cooldown_seconds=30,
         )
+
+
+# --- Lua-script atomicity tests (GAP-1 fix) ---
+
+
+def test_ttl_set_on_first_failure():
+    """First failure sets TTL on the failures key."""
+    r = fakeredis.FakeRedis()
+    cb = _cb(r=r, window=120)
+    cb.record_failure()
+    ttl = r.ttl("cb:test-dep:failures")
+    assert ttl > 0
+    assert ttl <= 120
+
+
+def test_ttl_preserved_on_subsequent_failures():
+    """Subsequent failures within the window do not reset TTL."""
+    r = fakeredis.FakeRedis()
+    cb = _cb(r=r, threshold=5, window=200)
+    cb.record_failure()
+    ttl_after_first = r.ttl("cb:test-dep:failures")
+    cb.record_failure()
+    cb.record_failure()
+    ttl_after_third = r.ttl("cb:test-dep:failures")
+    # TTL should not have been reset — it must be <= the first TTL
+    assert ttl_after_third <= ttl_after_first
+
+
+def test_lua_opens_circuit_at_threshold():
+    """Lua script atomically opens the circuit when threshold is reached."""
+    r = fakeredis.FakeRedis()
+    cb = _cb(r=r, threshold=2, cooldown=60)
+    cb.record_failure()
+    assert not cb.is_open()
+    cb.record_failure()
+    assert cb.is_open()
+    cooldown_ttl = r.ttl("cb:test-dep:opened")
+    assert cooldown_ttl > 0
+    assert cooldown_ttl <= 60

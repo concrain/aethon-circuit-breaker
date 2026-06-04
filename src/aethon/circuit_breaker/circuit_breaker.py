@@ -11,6 +11,22 @@ from __future__ import annotations
 
 from typing import Any
 
+# Atomic INCR + conditional EXPIRE + threshold check.
+# Eliminates the race where two concurrent callers both INCR, both see
+# count > 1, and neither sets TTL — leaving the counter without expiry.
+# KEYS[1] = failures key, KEYS[2] = opened key
+# ARGV[1] = threshold, ARGV[2] = window_seconds, ARGV[3] = cooldown_seconds
+_RECORD_FAILURE_LUA = """
+local count = redis.call('INCR', KEYS[1])
+if redis.call('TTL', KEYS[1]) == -1 then
+    redis.call('EXPIRE', KEYS[1], ARGV[2])
+end
+if count >= tonumber(ARGV[1]) then
+    redis.call('SET', KEYS[2], '1', 'EX', ARGV[3])
+end
+return count
+"""
+
 
 class CircuitBreaker:
     """CLOSED → OPEN → CLOSED state machine backed by Redis counters.
@@ -62,11 +78,15 @@ class CircuitBreaker:
 
     def record_failure(self) -> None:
         """Call after HandshakeError. Opens circuit if threshold exceeded."""
-        count = self._redis.incr(self._failures_key)
-        if count == 1:
-            self._redis.expire(self._failures_key, self._window)
-        if count >= self._threshold:
-            self._redis.set(self._opened_key, "1", ex=self._cooldown)
+        self._redis.eval(
+            _RECORD_FAILURE_LUA,
+            2,
+            self._failures_key,
+            self._opened_key,
+            self._threshold,
+            self._window,
+            self._cooldown,
+        )
 
     @property
     def state(self) -> str:

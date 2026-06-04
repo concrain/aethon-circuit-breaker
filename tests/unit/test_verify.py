@@ -1,6 +1,6 @@
 """Tests for ApiClient._verify and _mutate_and_verify."""
 
-from unittest.mock import MagicMock, call, patch
+from unittest.mock import MagicMock, call, patch, PropertyMock
 
 import pytest
 
@@ -64,3 +64,18 @@ def test_mutate_and_verify_raises_on_failure():
     c = _client()
     with patch("time.sleep"), pytest.raises(HandshakeError):
         c._mutate_and_verify(mutate, read, lambda s: False, "ctx", retries=2, backoff=0.0)
+
+
+def test_non_handshake_exception_records_failure_and_reraises():
+    """GAP-5: any exception from mutate() must call record_failure()."""
+    cb = MagicMock()
+    cb.is_open.return_value = False
+    c = _ConcreteClient(circuit_breaker=cb)
+    mutate = MagicMock(side_effect=ConnectionError("refused"))
+    read = MagicMock(return_value="ok")
+
+    with pytest.raises(ConnectionError, match="refused"):
+        c._mutate_and_verify(mutate, read, lambda s: True, "ctx")
+
+    cb.record_failure.assert_called_once()
+    cb.record_success.assert_not_called()

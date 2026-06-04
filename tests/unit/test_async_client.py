@@ -94,3 +94,21 @@ async def test_async_records_failure_on_handshake_error():
             await c._mutate_and_verify(mutate, read, lambda s: False, "ctx", retries=1, backoff=0.0)
 
     assert int(r.get("cb:async-fail-test:failures") or 0) == 1
+
+
+@pytest.mark.asyncio
+async def test_async_non_handshake_exception_records_failure_and_reraises():
+    """GAP-5: any exception from mutate() must call record_failure()."""
+    from unittest.mock import MagicMock
+
+    cb = MagicMock()
+    cb.is_open.return_value = False
+    c = _AsyncClient(circuit_breaker=cb)
+    mutate = AsyncMock(side_effect=ConnectionError("refused"))
+    read = AsyncMock(return_value="ok")
+
+    with pytest.raises(ConnectionError, match="refused"):
+        await c._mutate_and_verify(mutate, read, lambda s: True, "ctx")
+
+    cb.record_failure.assert_called_once()
+    cb.record_success.assert_not_called()
