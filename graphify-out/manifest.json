@@ -1,16 +1,66 @@
 {
-  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/__init__.py": 1777884717.1758075,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_record.py": 1777884753.9197443,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py": 1777884815.4456658,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py": 1777884728.004779,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/__init__.py": 1777884719.3105912,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_trading_client.py": 1777884746.3073053,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/__init__.py": 1777884669.545338,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/__init__.py": 1777884712.1462047,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/trading.py": 1777884709.1087408,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py": 1777884683.142234,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/record.py": 1777884688.298784,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py": 1777884673.5975456,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py": 1777884699.500131,
-  "/Users/concrain/aethon/infra/api/circuit-breaker/README.md": 1777884777.29749
+  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/__init__.py": {
+    "mtime": 1777884717.1758075,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py": {
+    "mtime": 1779812164.865564,
+    "hash": "f8928d836a06be2c2bac1952675ef6ee"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py": {
+    "mtime": 1780600378.7957973,
+    "hash": "b04a50bdddc4e903cee98b5eb58f2521"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py": {
+    "mtime": 1780599817.4405801,
+    "hash": "c76d45ee6802fb1f31c553d6c72435e1"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/__init__.py": {
+    "mtime": 1777884719.3105912,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py": {
+    "mtime": 1780599820.3405375,
+    "hash": "4c2f271c3ae93eb47c94ee3dc30cbbbb"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_trading_client.py": {
+    "mtime": 1780600191.65292,
+    "hash": "00036b82f671dfb03c181ba2a8901185"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py": {
+    "mtime": 1780600387.7857335,
+    "hash": "5d1cc78b3d6fdbed5f54c0788c3e9021"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py": {
+    "mtime": 1780599807.2117972,
+    "hash": "cab0ca8cccaba1c62b46c08335598372"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py": {
+    "mtime": 1779812096.1141367,
+    "hash": "f1833558477b8f04710a0367000db84c"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/__init__.py": {
+    "mtime": 1780599826.0629447,
+    "hash": "7444a0d07fe9a3e60a0f02347fe985c8"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/trading.py": {
+    "mtime": 1780600167.1891372,
+    "hash": "445d8d16b69170a11de54de6f0851bbe"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py": {
+    "mtime": 1780599800.550516,
+    "hash": "b65fe5da48b6eaced4dcb17998ee99d0"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py": {
+    "mtime": 1777884673.5975456,
+    "hash": "7ad00ee7de586d1c8d2946efb3782554"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py": {
+    "mtime": 1780599806.4172332,
+    "hash": "3ed097bbab1fcecc29bfeb9de105340b"
+  },
+  "/Users/concrain/aethon/infra/api/circuit-breaker/README.md": {
+    "mtime": 1778396174.0403,
+    "hash": "a3e88ad8e2af26f9af1095660c1e1500"
+  }
 }
