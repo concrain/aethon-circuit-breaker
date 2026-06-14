@@ -24,6 +24,9 @@ dev = [
 where = ["src"]
 namespaces = true
 
+[tool.setuptools.package-data]
+"aethon.circuit_breaker" = ["py.typed"]
+
 [tool.ruff]
 line-length = 100
 
