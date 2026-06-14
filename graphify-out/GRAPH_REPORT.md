@@ -1,7 +1,8 @@
-# Graph Report - .  (2026-06-14)
+# Graph Report - circuit-breaker  (2026-06-14)
 
 ## Corpus Check
-- cluster-only mode — file stats not available
+- 16 files · ~4,044 words
+- Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
 - 237 nodes · 364 edges · 16 communities (15 shown, 1 thin omitted)
@@ -9,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `506d53b6`
+- Built from commit: `04411b06`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -119,11 +120,11 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.119) - this node is a cross-community bridge._
 - **Why does `_ConcreteClient` connect `Community 9` to `Community 10`, `Community 2`?**
   _High betweenness centrality (0.112) - this node is a cross-community bridge._
-- **Are the 18 inferred relationships involving `CircuitBreaker` (e.g. with `_AsyncClient` and `_cb()`) actually correct?**
+- **Are the 18 inferred relationships involving `CircuitBreaker` (e.g. with `_AsyncClient` and `_ConcreteClient`) actually correct?**
   _`CircuitBreaker` has 18 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 5 inferred relationships involving `AsyncApiClient` (e.g. with `CircuitBreaker` and `CircuitOpenError`) actually correct?**
   _`AsyncApiClient` has 5 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 5 inferred relationships involving `ApiClient` (e.g. with `Skipped` and `Mutated`) actually correct?**
+- **Are the 5 inferred relationships involving `ApiClient` (e.g. with `CircuitBreaker` and `CircuitOpenError`) actually correct?**
   _`ApiClient` has 5 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `Tests for AsyncApiClient.guarded_mutation (async) — ADR-056.`, `Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D).`, `After cooldown key expires, circuit returns to closed (replaces half-open test).` to the rest of the system?**
   _77 weakly-connected nodes found - possible documentation gaps or missing edges._

@@ -25,1575 +25,1575 @@
       "file_type": "code",
       "source_file": "tests/__init__.py",
       "source_location": "L1",
+      "id": "tests_init_py",
       "community": 12,
-      "norm_label": "__init__.py",
-      "id": "tests_init_py"
+      "norm_label": "__init__.py"
     },
     {
       "label": "test_async_guarded_mutation.py",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L1",
+      "id": "tests_unit_test_async_guarded_mutation_py",
       "community": 3,
-      "norm_label": "test_async_guarded_mutation.py",
-      "id": "tests_unit_test_async_guarded_mutation_py"
+      "norm_label": "test_async_guarded_mutation.py"
     },
     {
       "label": "_AsyncClient",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L18",
+      "id": "unit_test_async_guarded_mutation_asyncclient",
       "community": 3,
-      "norm_label": "_asyncclient",
-      "id": "unit_test_async_guarded_mutation_asyncclient"
+      "norm_label": "_asyncclient"
     },
     {
       "label": "AsyncApiClient",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
+      "id": "asyncapiclient",
       "community": 6,
-      "norm_label": "asyncapiclient",
-      "id": "asyncapiclient"
+      "norm_label": "asyncapiclient"
     },
     {
       "label": "_cb()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L22",
+      "id": "unit_test_async_guarded_mutation_cb",
       "community": 3,
-      "norm_label": "_cb()",
-      "id": "unit_test_async_guarded_mutation_cb"
+      "norm_label": "_cb()"
     },
     {
       "label": "test_skipped_when_precondition_fails()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L31",
+      "id": "unit_test_async_guarded_mutation_test_skipped_when_precondition_fails",
       "community": 3,
-      "norm_label": "test_skipped_when_precondition_fails()",
-      "id": "unit_test_async_guarded_mutation_test_skipped_when_precondition_fails"
+      "norm_label": "test_skipped_when_precondition_fails()"
     },
     {
       "label": "test_mutated_on_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L51",
+      "id": "unit_test_async_guarded_mutation_test_mutated_on_success",
       "community": 3,
-      "norm_label": "test_mutated_on_success()",
-      "id": "unit_test_async_guarded_mutation_test_mutated_on_success"
+      "norm_label": "test_mutated_on_success()"
     },
     {
       "label": "test_handshake_error_on_postcondition_failure()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L74",
+      "id": "unit_test_async_guarded_mutation_test_handshake_error_on_postcondition_failure",
       "community": 3,
-      "norm_label": "test_handshake_error_on_postcondition_failure()",
-      "id": "unit_test_async_guarded_mutation_test_handshake_error_on_postcondition_failure"
+      "norm_label": "test_handshake_error_on_postcondition_failure()"
     },
     {
       "label": "test_circuit_open_raises()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L99",
+      "id": "unit_test_async_guarded_mutation_test_circuit_open_raises",
       "community": 3,
-      "norm_label": "test_circuit_open_raises()",
-      "id": "unit_test_async_guarded_mutation_test_circuit_open_raises"
+      "norm_label": "test_circuit_open_raises()"
     },
     {
       "label": "test_mutated_records_circuit_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L122",
+      "id": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success",
       "community": 3,
-      "norm_label": "test_mutated_records_circuit_success()",
-      "id": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success"
+      "norm_label": "test_mutated_records_circuit_success()"
     },
     {
       "label": "test_skipped_does_not_touch_circuit()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L149",
+      "id": "unit_test_async_guarded_mutation_test_skipped_does_not_touch_circuit",
       "community": 3,
-      "norm_label": "test_skipped_does_not_touch_circuit()",
-      "id": "unit_test_async_guarded_mutation_test_skipped_does_not_touch_circuit"
+      "norm_label": "test_skipped_does_not_touch_circuit()"
     },
     {
       "label": "Tests for AsyncApiClient.guarded_mutation (async) \u2014 ADR-056.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L1",
+      "id": "unit_test_async_guarded_mutation_rationale_1",
       "community": 3,
-      "norm_label": "tests for asyncapiclient.guarded_mutation (async) \u2014 adr-056.",
-      "id": "unit_test_async_guarded_mutation_rationale_1"
+      "norm_label": "tests for asyncapiclient.guarded_mutation (async) \u2014 adr-056."
     },
     {
       "label": "test_circuit_breaker.py",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L1",
+      "id": "tests_unit_test_circuit_breaker_py",
       "community": 4,
-      "norm_label": "test_circuit_breaker.py",
-      "id": "tests_unit_test_circuit_breaker_py"
+      "norm_label": "test_circuit_breaker.py"
     },
     {
       "label": "_redis()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L9",
+      "id": "unit_test_circuit_breaker_redis",
       "community": 4,
-      "norm_label": "_redis()",
-      "id": "unit_test_circuit_breaker_redis"
+      "norm_label": "_redis()"
     },
     {
       "label": "_cb()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L13",
+      "id": "unit_test_circuit_breaker_cb",
       "community": 4,
-      "norm_label": "_cb()",
-      "id": "unit_test_circuit_breaker_cb"
+      "norm_label": "_cb()"
     },
     {
       "label": "_ConcreteClient",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L24",
+      "id": "unit_test_circuit_breaker_concreteclient",
       "community": 4,
-      "norm_label": "_concreteclient",
-      "id": "unit_test_circuit_breaker_concreteclient"
+      "norm_label": "_concreteclient"
     },
     {
       "label": "ApiClient",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
+      "id": "apiclient",
       "community": 10,
-      "norm_label": "apiclient",
-      "id": "apiclient"
+      "norm_label": "apiclient"
     },
     {
       "label": "test_circuit_starts_closed()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L28",
+      "id": "unit_test_circuit_breaker_test_circuit_starts_closed",
       "community": 4,
-      "norm_label": "test_circuit_starts_closed()",
-      "id": "unit_test_circuit_breaker_test_circuit_starts_closed"
+      "norm_label": "test_circuit_starts_closed()"
     },
     {
       "label": "test_circuit_opens_after_threshold()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L34",
+      "id": "unit_test_circuit_breaker_test_circuit_opens_after_threshold",
       "community": 4,
-      "norm_label": "test_circuit_opens_after_threshold()",
-      "id": "unit_test_circuit_breaker_test_circuit_opens_after_threshold"
+      "norm_label": "test_circuit_opens_after_threshold()"
     },
     {
       "label": "test_circuit_closed_after_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L44",
+      "id": "unit_test_circuit_breaker_test_circuit_closed_after_success",
       "community": 4,
-      "norm_label": "test_circuit_closed_after_success()",
-      "id": "unit_test_circuit_breaker_test_circuit_closed_after_success"
+      "norm_label": "test_circuit_closed_after_success()"
     },
     {
       "label": "test_circuit_closed_after_cooldown_expiry()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L54",
+      "id": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry",
       "community": 4,
-      "norm_label": "test_circuit_closed_after_cooldown_expiry()",
-      "id": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry"
+      "norm_label": "test_circuit_closed_after_cooldown_expiry()"
     },
     {
       "label": "test_circuit_open_raises_immediately()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L67",
+      "id": "unit_test_circuit_breaker_test_circuit_open_raises_immediately",
       "community": 4,
-      "norm_label": "test_circuit_open_raises_immediately()",
-      "id": "unit_test_circuit_breaker_test_circuit_open_raises_immediately"
+      "norm_label": "test_circuit_open_raises_immediately()"
     },
     {
       "label": "test_circuit_records_failure_on_handshake_error()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L82",
+      "id": "unit_test_circuit_breaker_test_circuit_records_failure_on_handshake_error",
       "community": 4,
-      "norm_label": "test_circuit_records_failure_on_handshake_error()",
-      "id": "unit_test_circuit_breaker_test_circuit_records_failure_on_handshake_error"
+      "norm_label": "test_circuit_records_failure_on_handshake_error()"
     },
     {
       "label": "test_circuit_records_success_on_ok()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L97",
+      "id": "unit_test_circuit_breaker_test_circuit_records_success_on_ok",
       "community": 4,
-      "norm_label": "test_circuit_records_success_on_ok()",
-      "id": "unit_test_circuit_breaker_test_circuit_records_success_on_ok"
+      "norm_label": "test_circuit_records_success_on_ok()"
     },
     {
       "label": "test_failures_share_state_across_instances()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L112",
+      "id": "unit_test_circuit_breaker_test_failures_share_state_across_instances",
       "community": 4,
-      "norm_label": "test_failures_share_state_across_instances()",
-      "id": "unit_test_circuit_breaker_test_failures_share_state_across_instances"
+      "norm_label": "test_failures_share_state_across_instances()"
     },
     {
       "label": "test_different_keys_are_independent()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L122",
+      "id": "unit_test_circuit_breaker_test_different_keys_are_independent",
       "community": 3,
-      "norm_label": "test_different_keys_are_independent()",
-      "id": "unit_test_circuit_breaker_test_different_keys_are_independent"
+      "norm_label": "test_different_keys_are_independent()"
     },
     {
       "label": "test_circuit_breaker_raises_on_none_redis()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L133",
+      "id": "unit_test_circuit_breaker_test_circuit_breaker_raises_on_none_redis",
       "community": 3,
-      "norm_label": "test_circuit_breaker_raises_on_none_redis()",
-      "id": "unit_test_circuit_breaker_test_circuit_breaker_raises_on_none_redis"
+      "norm_label": "test_circuit_breaker_raises_on_none_redis()"
     },
     {
       "label": "test_ttl_set_on_first_failure()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L148",
+      "id": "unit_test_circuit_breaker_test_ttl_set_on_first_failure",
       "community": 4,
-      "norm_label": "test_ttl_set_on_first_failure()",
-      "id": "unit_test_circuit_breaker_test_ttl_set_on_first_failure"
+      "norm_label": "test_ttl_set_on_first_failure()"
     },
     {
       "label": "test_ttl_preserved_on_subsequent_failures()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L158",
+      "id": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures",
       "community": 4,
-      "norm_label": "test_ttl_preserved_on_subsequent_failures()",
-      "id": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures"
+      "norm_label": "test_ttl_preserved_on_subsequent_failures()"
     },
     {
       "label": "test_lua_opens_circuit_at_threshold()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L171",
+      "id": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold",
       "community": 4,
-      "norm_label": "test_lua_opens_circuit_at_threshold()",
-      "id": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold"
+      "norm_label": "test_lua_opens_circuit_at_threshold()"
     },
     {
       "label": "test_half_open_recovery_clears_failure_counter()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L187",
+      "id": "unit_test_circuit_breaker_test_half_open_recovery_clears_failure_counter",
       "community": 4,
-      "norm_label": "test_half_open_recovery_clears_failure_counter()",
-      "id": "unit_test_circuit_breaker_test_half_open_recovery_clears_failure_counter"
+      "norm_label": "test_half_open_recovery_clears_failure_counter()"
     },
     {
       "label": "Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D).",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L1",
+      "id": "unit_test_circuit_breaker_rationale_1",
       "community": 4,
-      "norm_label": "tests for redis-backed circuitbreaker state machine (arch-44-d).",
-      "id": "unit_test_circuit_breaker_rationale_1"
+      "norm_label": "tests for redis-backed circuitbreaker state machine (arch-44-d)."
     },
     {
       "label": "After cooldown key expires, circuit returns to closed (replaces half-open test).",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L55",
+      "id": "unit_test_circuit_breaker_rationale_55",
       "community": 4,
-      "norm_label": "after cooldown key expires, circuit returns to closed (replaces half-open test).",
-      "id": "unit_test_circuit_breaker_rationale_55"
+      "norm_label": "after cooldown key expires, circuit returns to closed (replaces half-open test)."
     },
     {
       "label": "Two CircuitBreaker instances with same Redis + key share state.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L113",
+      "id": "unit_test_circuit_breaker_rationale_113",
       "community": 4,
-      "norm_label": "two circuitbreaker instances with same redis + key share state.",
-      "id": "unit_test_circuit_breaker_rationale_113"
+      "norm_label": "two circuitbreaker instances with same redis + key share state."
     },
     {
       "label": "Two circuits with different keys are isolated.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L123",
+      "id": "unit_test_circuit_breaker_rationale_123",
       "community": 3,
-      "norm_label": "two circuits with different keys are isolated.",
-      "id": "unit_test_circuit_breaker_rationale_123"
+      "norm_label": "two circuits with different keys are isolated."
     },
     {
       "label": "CircuitBreaker raises ValueError immediately when redis_client is None.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L134",
+      "id": "unit_test_circuit_breaker_rationale_134",
       "community": 3,
-      "norm_label": "circuitbreaker raises valueerror immediately when redis_client is none.",
-      "id": "unit_test_circuit_breaker_rationale_134"
+      "norm_label": "circuitbreaker raises valueerror immediately when redis_client is none."
     },
     {
       "label": "First failure sets TTL on the failures key.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L149",
+      "id": "unit_test_circuit_breaker_rationale_149",
       "community": 4,
-      "norm_label": "first failure sets ttl on the failures key.",
-      "id": "unit_test_circuit_breaker_rationale_149"
+      "norm_label": "first failure sets ttl on the failures key."
     },
     {
       "label": "Subsequent failures within the window do not reset TTL.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L159",
+      "id": "unit_test_circuit_breaker_rationale_159",
       "community": 4,
-      "norm_label": "subsequent failures within the window do not reset ttl.",
-      "id": "unit_test_circuit_breaker_rationale_159"
+      "norm_label": "subsequent failures within the window do not reset ttl."
     },
     {
       "label": "Lua script atomically opens the circuit when threshold is reached.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L172",
+      "id": "unit_test_circuit_breaker_rationale_172",
       "community": 4,
-      "norm_label": "lua script atomically opens the circuit when threshold is reached.",
-      "id": "unit_test_circuit_breaker_rationale_172"
+      "norm_label": "lua script atomically opens the circuit when threshold is reached."
     },
     {
       "label": "After cooldown expiry (half-open), a successful call clears the failure counter.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L188",
+      "id": "unit_test_circuit_breaker_rationale_188",
       "community": 4,
-      "norm_label": "after cooldown expiry (half-open), a successful call clears the failure counter.",
-      "id": "unit_test_circuit_breaker_rationale_188"
+      "norm_label": "after cooldown expiry (half-open), a successful call clears the failure counter."
     },
     {
       "label": "test_verify.py",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L1",
+      "id": "tests_unit_test_verify_py",
       "community": 8,
-      "norm_label": "test_verify.py",
-      "id": "tests_unit_test_verify_py"
+      "norm_label": "test_verify.py"
     },
     {
       "label": "_ConcreteClient",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L10",
+      "id": "unit_test_verify_concreteclient",
       "community": 8,
-      "norm_label": "_concreteclient",
-      "id": "unit_test_verify_concreteclient"
+      "norm_label": "_concreteclient"
     },
     {
       "label": "_client()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L14",
+      "id": "unit_test_verify_client",
       "community": 8,
-      "norm_label": "_client()",
-      "id": "unit_test_verify_client"
+      "norm_label": "_client()"
     },
     {
       "label": "test_verify_succeeds_first_attempt()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L18",
+      "id": "unit_test_verify_test_verify_succeeds_first_attempt",
       "community": 8,
-      "norm_label": "test_verify_succeeds_first_attempt()",
-      "id": "unit_test_verify_test_verify_succeeds_first_attempt"
+      "norm_label": "test_verify_succeeds_first_attempt()"
     },
     {
       "label": "test_verify_succeeds_on_retry()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L26",
+      "id": "unit_test_verify_test_verify_succeeds_on_retry",
       "community": 8,
-      "norm_label": "test_verify_succeeds_on_retry()",
-      "id": "unit_test_verify_test_verify_succeeds_on_retry"
+      "norm_label": "test_verify_succeeds_on_retry()"
     },
     {
       "label": "test_verify_raises_after_exhaustion()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L36",
+      "id": "unit_test_verify_test_verify_raises_after_exhaustion",
       "community": 8,
-      "norm_label": "test_verify_raises_after_exhaustion()",
-      "id": "unit_test_verify_test_verify_raises_after_exhaustion"
+      "norm_label": "test_verify_raises_after_exhaustion()"
     },
     {
       "label": "test_verify_linear_backoff()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L44",
+      "id": "unit_test_verify_test_verify_linear_backoff",
       "community": 8,
-      "norm_label": "test_verify_linear_backoff()",
-      "id": "unit_test_verify_test_verify_linear_backoff"
+      "norm_label": "test_verify_linear_backoff()"
     },
     {
       "label": "test_mutate_and_verify_calls_mutate_then_verify()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L52",
+      "id": "unit_test_verify_test_mutate_and_verify_calls_mutate_then_verify",
       "community": 8,
-      "norm_label": "test_mutate_and_verify_calls_mutate_then_verify()",
-      "id": "unit_test_verify_test_mutate_and_verify_calls_mutate_then_verify"
+      "norm_label": "test_mutate_and_verify_calls_mutate_then_verify()"
     },
     {
       "label": "test_mutate_and_verify_raises_on_failure()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L61",
+      "id": "unit_test_verify_test_mutate_and_verify_raises_on_failure",
       "community": 8,
-      "norm_label": "test_mutate_and_verify_raises_on_failure()",
-      "id": "unit_test_verify_test_mutate_and_verify_raises_on_failure"
+      "norm_label": "test_mutate_and_verify_raises_on_failure()"
     },
     {
       "label": "test_non_handshake_exception_records_failure_and_reraises()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L69",
+      "id": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises",
       "community": 8,
-      "norm_label": "test_non_handshake_exception_records_failure_and_reraises()",
-      "id": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises"
+      "norm_label": "test_non_handshake_exception_records_failure_and_reraises()"
     },
     {
       "label": "Tests for ApiClient._verify and _mutate_and_verify.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L1",
+      "id": "unit_test_verify_rationale_1",
       "community": 8,
-      "norm_label": "tests for apiclient._verify and _mutate_and_verify.",
-      "id": "unit_test_verify_rationale_1"
+      "norm_label": "tests for apiclient._verify and _mutate_and_verify."
     },
     {
       "label": "Minimal concrete subclass for testing.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L11",
+      "id": "unit_test_verify_rationale_11",
       "community": 8,
-      "norm_label": "minimal concrete subclass for testing.",
-      "id": "unit_test_verify_rationale_11"
+      "norm_label": "minimal concrete subclass for testing."
     },
     {
       "label": "GAP-5: any exception from mutate() must call record_failure().",
       "file_type": "rationale",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L70",
+      "id": "unit_test_verify_rationale_70",
       "community": 8,
-      "norm_label": "gap-5: any exception from mutate() must call record_failure().",
-      "id": "unit_test_verify_rationale_70"
+      "norm_label": "gap-5: any exception from mutate() must call record_failure()."
     },
     {
       "label": "__init__.py",
       "file_type": "code",
       "source_file": "tests/unit/__init__.py",
       "source_location": "L1",
+      "id": "tests_unit_init_py",
       "community": 13,
-      "norm_label": "__init__.py",
-      "id": "tests_unit_init_py"
+      "norm_label": "__init__.py"
     },
     {
       "label": "test_async_client.py",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L1",
+      "id": "tests_unit_test_async_client_py",
       "community": 6,
-      "norm_label": "test_async_client.py",
-      "id": "tests_unit_test_async_client_py"
+      "norm_label": "test_async_client.py"
     },
     {
       "label": "_AsyncClient",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L11",
+      "id": "unit_test_async_client_asyncclient",
       "community": 6,
-      "norm_label": "_asyncclient",
-      "id": "unit_test_async_client_asyncclient"
+      "norm_label": "_asyncclient"
     },
     {
       "label": "_cb()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L15",
+      "id": "unit_test_async_client_cb",
       "community": 6,
-      "norm_label": "_cb()",
-      "id": "unit_test_async_client_cb"
+      "norm_label": "_cb()"
     },
     {
       "label": "_client()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L23",
+      "id": "unit_test_async_client_client",
       "community": 6,
-      "norm_label": "_client()",
-      "id": "unit_test_async_client_client"
+      "norm_label": "_client()"
     },
     {
       "label": "test_async_verify_succeeds_first_attempt()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L28",
+      "id": "unit_test_async_client_test_async_verify_succeeds_first_attempt",
       "community": 6,
-      "norm_label": "test_async_verify_succeeds_first_attempt()",
-      "id": "unit_test_async_client_test_async_verify_succeeds_first_attempt"
+      "norm_label": "test_async_verify_succeeds_first_attempt()"
     },
     {
       "label": "test_async_verify_retries_with_sleep()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L36",
+      "id": "unit_test_async_client_test_async_verify_retries_with_sleep",
       "community": 6,
-      "norm_label": "test_async_verify_retries_with_sleep()",
-      "id": "unit_test_async_client_test_async_verify_retries_with_sleep"
+      "norm_label": "test_async_verify_retries_with_sleep()"
     },
     {
       "label": "test_async_verify_raises_after_exhaustion()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L50",
+      "id": "unit_test_async_client_test_async_verify_raises_after_exhaustion",
       "community": 6,
-      "norm_label": "test_async_verify_raises_after_exhaustion()",
-      "id": "unit_test_async_client_test_async_verify_raises_after_exhaustion"
+      "norm_label": "test_async_verify_raises_after_exhaustion()"
     },
     {
       "label": "test_async_mutate_and_verify_calls_mutate()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L60",
+      "id": "unit_test_async_client_test_async_mutate_and_verify_calls_mutate",
       "community": 6,
-      "norm_label": "test_async_mutate_and_verify_calls_mutate()",
-      "id": "unit_test_async_client_test_async_mutate_and_verify_calls_mutate"
+      "norm_label": "test_async_mutate_and_verify_calls_mutate()"
     },
     {
       "label": "test_async_circuit_open_raises_immediately()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L70",
+      "id": "unit_test_async_client_test_async_circuit_open_raises_immediately",
       "community": 6,
-      "norm_label": "test_async_circuit_open_raises_immediately()",
-      "id": "unit_test_async_client_test_async_circuit_open_raises_immediately"
+      "norm_label": "test_async_circuit_open_raises_immediately()"
     },
     {
       "label": "test_async_records_failure_on_handshake_error()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L85",
+      "id": "unit_test_async_client_test_async_records_failure_on_handshake_error",
       "community": 6,
-      "norm_label": "test_async_records_failure_on_handshake_error()",
-      "id": "unit_test_async_client_test_async_records_failure_on_handshake_error"
+      "norm_label": "test_async_records_failure_on_handshake_error()"
     },
     {
       "label": "test_async_non_handshake_exception_records_failure_and_reraises()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L100",
+      "id": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises",
       "community": 6,
-      "norm_label": "test_async_non_handshake_exception_records_failure_and_reraises()",
-      "id": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises"
+      "norm_label": "test_async_non_handshake_exception_records_failure_and_reraises()"
     },
     {
       "label": "Tests for AsyncApiClient \u2014 asyncio-native handshake.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L1",
+      "id": "unit_test_async_client_rationale_1",
       "community": 6,
-      "norm_label": "tests for asyncapiclient \u2014 asyncio-native handshake.",
-      "id": "unit_test_async_client_rationale_1"
+      "norm_label": "tests for asyncapiclient \u2014 asyncio-native handshake."
     },
     {
       "label": "GAP-5: any exception from mutate() must call record_failure().",
       "file_type": "rationale",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L101",
+      "id": "unit_test_async_client_rationale_101",
       "community": 6,
-      "norm_label": "gap-5: any exception from mutate() must call record_failure().",
-      "id": "unit_test_async_client_rationale_101"
+      "norm_label": "gap-5: any exception from mutate() must call record_failure()."
     },
     {
       "label": "test_guarded_mutation.py",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L1",
+      "id": "tests_unit_test_guarded_mutation_py",
       "community": 5,
-      "norm_label": "test_guarded_mutation.py",
-      "id": "tests_unit_test_guarded_mutation_py"
+      "norm_label": "test_guarded_mutation.py"
     },
     {
       "label": "_Client",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L18",
+      "id": "unit_test_guarded_mutation_client",
       "community": 5,
-      "norm_label": "_client",
-      "id": "unit_test_guarded_mutation_client"
+      "norm_label": "_client"
     },
     {
       "label": "_cb()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L22",
+      "id": "unit_test_guarded_mutation_cb",
       "community": 5,
-      "norm_label": "_cb()",
-      "id": "unit_test_guarded_mutation_cb"
+      "norm_label": "_cb()"
     },
     {
       "label": "test_skipped_when_precondition_fails()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L30",
+      "id": "unit_test_guarded_mutation_test_skipped_when_precondition_fails",
       "community": 5,
-      "norm_label": "test_skipped_when_precondition_fails()",
-      "id": "unit_test_guarded_mutation_test_skipped_when_precondition_fails"
+      "norm_label": "test_skipped_when_precondition_fails()"
     },
     {
       "label": "test_mutated_on_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L51",
+      "id": "unit_test_guarded_mutation_test_mutated_on_success",
       "community": 5,
-      "norm_label": "test_mutated_on_success()",
-      "id": "unit_test_guarded_mutation_test_mutated_on_success"
+      "norm_label": "test_mutated_on_success()"
     },
     {
       "label": "test_handshake_error_on_postcondition_failure()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L73",
+      "id": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure",
       "community": 5,
-      "norm_label": "test_handshake_error_on_postcondition_failure()",
-      "id": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure"
+      "norm_label": "test_handshake_error_on_postcondition_failure()"
     },
     {
       "label": "test_circuit_open_raises_before_mutation()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L94",
+      "id": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation",
       "community": 5,
-      "norm_label": "test_circuit_open_raises_before_mutation()",
-      "id": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation"
+      "norm_label": "test_circuit_open_raises_before_mutation()"
     },
     {
       "label": "test_mutated_records_circuit_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L118",
+      "id": "unit_test_guarded_mutation_test_mutated_records_circuit_success",
       "community": 5,
-      "norm_label": "test_mutated_records_circuit_success()",
-      "id": "unit_test_guarded_mutation_test_mutated_records_circuit_success"
+      "norm_label": "test_mutated_records_circuit_success()"
     },
     {
       "label": "test_skipped_does_not_touch_circuit()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L143",
+      "id": "unit_test_guarded_mutation_test_skipped_does_not_touch_circuit",
       "community": 5,
-      "norm_label": "test_skipped_does_not_touch_circuit()",
-      "id": "unit_test_guarded_mutation_test_skipped_does_not_touch_circuit"
+      "norm_label": "test_skipped_does_not_touch_circuit()"
     },
     {
       "label": "test_toctou_state_changes_between_precondition_and_mutation()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L169",
+      "id": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation",
       "community": 5,
-      "norm_label": "test_toctou_state_changes_between_precondition_and_mutation()",
-      "id": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation"
+      "norm_label": "test_toctou_state_changes_between_precondition_and_mutation()"
     },
     {
       "label": "Tests for ApiClient.guarded_mutation (sync) \u2014 ADR-056.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L1",
+      "id": "unit_test_guarded_mutation_rationale_1",
       "community": 5,
-      "norm_label": "tests for apiclient.guarded_mutation (sync) \u2014 adr-056.",
-      "id": "unit_test_guarded_mutation_rationale_1"
+      "norm_label": "tests for apiclient.guarded_mutation (sync) \u2014 adr-056."
     },
     {
       "label": "Precondition false \u2192 Skipped with current state, no mutation.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L31",
+      "id": "unit_test_guarded_mutation_rationale_31",
       "community": 5,
-      "norm_label": "precondition false \u2192 skipped with current state, no mutation.",
-      "id": "unit_test_guarded_mutation_rationale_31"
+      "norm_label": "precondition false \u2192 skipped with current state, no mutation."
     },
     {
       "label": "Precondition true \u2192 mutate \u2192 postcondition true \u2192 Mutated.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L52",
+      "id": "unit_test_guarded_mutation_rationale_52",
       "community": 5,
-      "norm_label": "precondition true \u2192 mutate \u2192 postcondition true \u2192 mutated.",
-      "id": "unit_test_guarded_mutation_rationale_52"
+      "norm_label": "precondition true \u2192 mutate \u2192 postcondition true \u2192 mutated."
     },
     {
       "label": "Precondition passes, mutation fires, postcondition fails \u2192 HandshakeError.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L74",
+      "id": "unit_test_guarded_mutation_rationale_74",
       "community": 5,
-      "norm_label": "precondition passes, mutation fires, postcondition fails \u2192 handshakeerror.",
-      "id": "unit_test_guarded_mutation_rationale_74"
+      "norm_label": "precondition passes, mutation fires, postcondition fails \u2192 handshakeerror."
     },
     {
       "label": "Circuit open \u2192 CircuitOpenError, no pre-read, no mutation.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L95",
+      "id": "unit_test_guarded_mutation_rationale_95",
       "community": 5,
-      "norm_label": "circuit open \u2192 circuitopenerror, no pre-read, no mutation.",
-      "id": "unit_test_guarded_mutation_rationale_95"
+      "norm_label": "circuit open \u2192 circuitopenerror, no pre-read, no mutation."
     },
     {
       "label": "Successful guarded_mutation records success on circuit breaker.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L119",
+      "id": "unit_test_guarded_mutation_rationale_119",
       "community": 5,
-      "norm_label": "successful guarded_mutation records success on circuit breaker.",
-      "id": "unit_test_guarded_mutation_rationale_119"
+      "norm_label": "successful guarded_mutation records success on circuit breaker."
     },
     {
       "label": "Skipped result does not interact with circuit breaker at all.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L144",
+      "id": "unit_test_guarded_mutation_rationale_144",
       "community": 5,
-      "norm_label": "skipped result does not interact with circuit breaker at all.",
-      "id": "unit_test_guarded_mutation_rationale_144"
+      "norm_label": "skipped result does not interact with circuit breaker at all."
     },
     {
       "label": "State changes between precondition read and mutation \u2014 postcondition catches it.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L170",
+      "id": "unit_test_guarded_mutation_rationale_170",
       "community": 5,
-      "norm_label": "state changes between precondition read and mutation \u2014 postcondition catches it.",
-      "id": "unit_test_guarded_mutation_rationale_170"
+      "norm_label": "state changes between precondition read and mutation \u2014 postcondition catches it."
     },
     {
       "label": "__init__.py",
       "file_type": "code",
       "source_file": "src/aethon/__init__.py",
       "source_location": "L1",
+      "id": "src_aethon_init_py",
       "community": 14,
-      "norm_label": "__init__.py",
-      "id": "src_aethon_init_py"
+      "norm_label": "__init__.py"
     },
     {
       "label": "base_async.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L1",
+      "id": "src_aethon_circuit_breaker_base_async_py",
       "community": 0,
-      "norm_label": "base_async.py",
-      "id": "src_aethon_circuit_breaker_base_async_py"
+      "norm_label": "base_async.py"
     },
     {
       "label": "AsyncApiClient",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L18",
+      "id": "circuit_breaker_base_async_asyncapiclient",
       "community": 0,
-      "norm_label": "asyncapiclient",
-      "id": "circuit_breaker_base_async_asyncapiclient"
+      "norm_label": "asyncapiclient"
     },
     {
       "label": "ABC",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
+      "id": "abc",
       "community": 0,
-      "norm_label": "abc",
-      "id": "abc"
+      "norm_label": "abc"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L29",
+      "id": "circuit_breaker_base_async_asyncapiclient_init",
       "community": 0,
-      "norm_label": ".__init__()",
-      "id": "circuit_breaker_base_async_asyncapiclient_init"
+      "norm_label": ".__init__()"
     },
     {
       "label": "._verify()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L32",
+      "id": "circuit_breaker_base_async_asyncapiclient_verify",
       "community": 0,
-      "norm_label": "._verify()",
-      "id": "circuit_breaker_base_async_asyncapiclient_verify"
+      "norm_label": "._verify()"
     },
     {
       "label": "._mutate_and_verify()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L55",
+      "id": "circuit_breaker_base_async_asyncapiclient_mutate_and_verify",
       "community": 0,
-      "norm_label": "._mutate_and_verify()",
-      "id": "circuit_breaker_base_async_asyncapiclient_mutate_and_verify"
+      "norm_label": "._mutate_and_verify()"
     },
     {
       "label": ".guarded_mutation()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L84",
+      "id": "circuit_breaker_base_async_asyncapiclient_guarded_mutation",
       "community": 0,
-      "norm_label": ".guarded_mutation()",
-      "id": "circuit_breaker_base_async_asyncapiclient_guarded_mutation"
+      "norm_label": ".guarded_mutation()"
     },
     {
       "label": "Async variant of ApiClient for services running an asyncio event loop.      Iden",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L19",
+      "id": "circuit_breaker_base_async_rationale_19",
       "community": 0,
-      "norm_label": "async variant of apiclient for services running an asyncio event loop.      iden",
-      "id": "circuit_breaker_base_async_rationale_19"
+      "norm_label": "async variant of apiclient for services running an asyncio event loop.      iden"
     },
     {
       "label": "Async read-back loop with linear backoff.          Returns the number of attempt",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L40",
+      "id": "circuit_breaker_base_async_rationale_40",
       "community": 0,
-      "norm_label": "async read-back loop with linear backoff.          returns the number of attempt",
-      "id": "circuit_breaker_base_async_rationale_40"
+      "norm_label": "async read-back loop with linear backoff.          returns the number of attempt"
     },
     {
       "label": "Execute async mutation then verify. Canonical async handshake entry point.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L64",
+      "id": "circuit_breaker_base_async_rationale_64",
       "community": 0,
-      "norm_label": "execute async mutation then verify. canonical async handshake entry point.",
-      "id": "circuit_breaker_base_async_rationale_64"
+      "norm_label": "execute async mutation then verify. canonical async handshake entry point."
     },
     {
       "label": "Async \u00a725 handshake with pre-condition check (ADR-056).          Template Method",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L94",
+      "id": "circuit_breaker_base_async_rationale_94",
       "community": 0,
-      "norm_label": "async \u00a725 handshake with pre-condition check (adr-056).          template method",
-      "id": "circuit_breaker_base_async_rationale_94"
+      "norm_label": "async \u00a725 handshake with pre-condition check (adr-056).          template method"
     },
     {
       "label": "results.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L1",
+      "id": "src_aethon_circuit_breaker_results_py",
       "community": 0,
-      "norm_label": "results.py",
-      "id": "src_aethon_circuit_breaker_results_py"
+      "norm_label": "results.py"
     },
     {
       "label": "Skipped",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L16",
+      "id": "circuit_breaker_results_skipped",
       "community": 0,
-      "norm_label": "skipped",
-      "id": "circuit_breaker_results_skipped"
+      "norm_label": "skipped"
     },
     {
       "label": "Mutated",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L24",
+      "id": "circuit_breaker_results_mutated",
       "community": 0,
-      "norm_label": "mutated",
-      "id": "circuit_breaker_results_mutated"
+      "norm_label": "mutated"
     },
     {
       "label": "Result types for guarded_mutation (ADR-056).  Skipped means the precondition fai",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L1",
+      "id": "circuit_breaker_results_rationale_1",
       "community": 0,
-      "norm_label": "result types for guarded_mutation (adr-056).  skipped means the precondition fai",
-      "id": "circuit_breaker_results_rationale_1"
+      "norm_label": "result types for guarded_mutation (adr-056).  skipped means the precondition fai"
     },
     {
       "label": "Precondition failed \u2014 mutation was not attempted.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L17",
+      "id": "circuit_breaker_results_rationale_17",
       "community": 0,
-      "norm_label": "precondition failed \u2014 mutation was not attempted.",
-      "id": "circuit_breaker_results_rationale_17"
+      "norm_label": "precondition failed \u2014 mutation was not attempted."
     },
     {
       "label": "Mutation succeeded and postcondition verified.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L25",
+      "id": "circuit_breaker_results_rationale_25",
       "community": 0,
-      "norm_label": "mutation succeeded and postcondition verified.",
-      "id": "circuit_breaker_results_rationale_25"
+      "norm_label": "mutation succeeded and postcondition verified."
     },
     {
       "label": "__init__.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/__init__.py",
       "source_location": "L1",
+      "id": "src_aethon_circuit_breaker_init_py",
       "community": 0,
-      "norm_label": "__init__.py",
-      "id": "src_aethon_circuit_breaker_init_py"
+      "norm_label": "__init__.py"
     },
     {
       "label": "circuit_breaker.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L1",
+      "id": "src_aethon_circuit_breaker_circuit_breaker_py",
       "community": 0,
-      "norm_label": "circuit_breaker.py",
-      "id": "src_aethon_circuit_breaker_circuit_breaker_py"
+      "norm_label": "circuit_breaker.py"
     },
     {
       "label": "CircuitBreaker",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L31",
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker",
       "community": 3,
-      "norm_label": "circuitbreaker",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker"
+      "norm_label": "circuitbreaker"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L49",
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker_init",
       "community": 3,
-      "norm_label": ".__init__()",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker_init"
+      "norm_label": ".__init__()"
     },
     {
       "label": ".is_open()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L71",
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker_is_open",
       "community": 3,
-      "norm_label": ".is_open()",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker_is_open"
+      "norm_label": ".is_open()"
     },
     {
       "label": ".record_success()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L75",
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_success",
       "community": 3,
-      "norm_label": ".record_success()",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_success"
+      "norm_label": ".record_success()"
     },
     {
       "label": ".record_failure()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L79",
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_failure",
       "community": 3,
-      "norm_label": ".record_failure()",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_failure"
+      "norm_label": ".record_failure()"
     },
     {
       "label": "state()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L92",
+      "id": "circuit_breaker_circuit_breaker_state",
       "community": 3,
-      "norm_label": "state()",
-      "id": "circuit_breaker_circuit_breaker_state"
+      "norm_label": "state()"
     },
     {
       "label": "dependency()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L96",
+      "id": "circuit_breaker_circuit_breaker_dependency",
       "community": 0,
-      "norm_label": "dependency()",
-      "id": "circuit_breaker_circuit_breaker_dependency"
+      "norm_label": "dependency()"
     },
     {
       "label": "Redis-backed circuit breaker \u2014 replaces in-memory time-window state (ARCH-44-D).",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L1",
+      "id": "circuit_breaker_circuit_breaker_rationale_1",
       "community": 0,
-      "norm_label": "redis-backed circuit breaker \u2014 replaces in-memory time-window state (arch-44-d).",
-      "id": "circuit_breaker_circuit_breaker_rationale_1"
+      "norm_label": "redis-backed circuit breaker \u2014 replaces in-memory time-window state (arch-44-d)."
     },
     {
       "label": "CLOSED \u2192 OPEN \u2192 CLOSED state machine backed by Redis counters.      CLOSED:  all",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L32",
+      "id": "circuit_breaker_circuit_breaker_rationale_32",
       "community": 3,
-      "norm_label": "closed \u2192 open \u2192 closed state machine backed by redis counters.      closed:  all",
-      "id": "circuit_breaker_circuit_breaker_rationale_32"
+      "norm_label": "closed \u2192 open \u2192 closed state machine backed by redis counters.      closed:  all"
     },
     {
       "label": "Return True if calls should be rejected (circuit is OPEN).",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L72",
+      "id": "circuit_breaker_circuit_breaker_rationale_72",
       "community": 3,
-      "norm_label": "return true if calls should be rejected (circuit is open).",
-      "id": "circuit_breaker_circuit_breaker_rationale_72"
+      "norm_label": "return true if calls should be rejected (circuit is open)."
     },
     {
       "label": "Call after a successful mutation+verify cycle.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L76",
+      "id": "circuit_breaker_circuit_breaker_rationale_76",
       "community": 3,
-      "norm_label": "call after a successful mutation+verify cycle.",
-      "id": "circuit_breaker_circuit_breaker_rationale_76"
+      "norm_label": "call after a successful mutation+verify cycle."
     },
     {
       "label": "Call after HandshakeError. Opens circuit if threshold exceeded.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L80",
+      "id": "circuit_breaker_circuit_breaker_rationale_80",
       "community": 3,
-      "norm_label": "call after handshakeerror. opens circuit if threshold exceeded.",
-      "id": "circuit_breaker_circuit_breaker_rationale_80"
+      "norm_label": "call after handshakeerror. opens circuit if threshold exceeded."
     },
     {
       "label": "exceptions.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L1",
+      "id": "src_aethon_circuit_breaker_exceptions_py",
       "community": 0,
-      "norm_label": "exceptions.py",
-      "id": "src_aethon_circuit_breaker_exceptions_py"
+      "norm_label": "exceptions.py"
     },
     {
       "label": "HandshakeError",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L1",
+      "id": "circuit_breaker_exceptions_handshakeerror",
       "community": 0,
-      "norm_label": "handshakeerror",
-      "id": "circuit_breaker_exceptions_handshakeerror"
+      "norm_label": "handshakeerror"
     },
     {
       "label": "RuntimeError",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
+      "id": "runtimeerror",
       "community": 0,
-      "norm_label": "runtimeerror",
-      "id": "runtimeerror"
+      "norm_label": "runtimeerror"
     },
     {
       "label": "CircuitOpenError",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L5",
+      "id": "circuit_breaker_exceptions_circuitopenerror",
       "community": 0,
-      "norm_label": "circuitopenerror",
-      "id": "circuit_breaker_exceptions_circuitopenerror"
+      "norm_label": "circuitopenerror"
     },
     {
       "label": "Raised when a mutation cannot be verified within the retry budget.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L2",
+      "id": "circuit_breaker_exceptions_rationale_2",
       "community": 0,
-      "norm_label": "raised when a mutation cannot be verified within the retry budget.",
-      "id": "circuit_breaker_exceptions_rationale_2"
+      "norm_label": "raised when a mutation cannot be verified within the retry budget."
     },
     {
       "label": "Raised when the circuit breaker is open \u2014 dependency unavailable.      Subclass",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L6",
+      "id": "circuit_breaker_exceptions_rationale_6",
       "community": 0,
-      "norm_label": "raised when the circuit breaker is open \u2014 dependency unavailable.      subclass",
-      "id": "circuit_breaker_exceptions_rationale_6"
+      "norm_label": "raised when the circuit breaker is open \u2014 dependency unavailable.      subclass"
     },
     {
       "label": "base.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L1",
+      "id": "src_aethon_circuit_breaker_base_py",
       "community": 0,
-      "norm_label": "base.py",
-      "id": "src_aethon_circuit_breaker_base_py"
+      "norm_label": "base.py"
     },
     {
       "label": "ApiClient",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L18",
+      "id": "circuit_breaker_base_apiclient",
       "community": 0,
-      "norm_label": "apiclient",
-      "id": "circuit_breaker_base_apiclient"
+      "norm_label": "apiclient"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L31",
+      "id": "circuit_breaker_base_apiclient_init",
       "community": 0,
-      "norm_label": ".__init__()",
-      "id": "circuit_breaker_base_apiclient_init"
+      "norm_label": ".__init__()"
     },
     {
       "label": "._verify()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L34",
+      "id": "circuit_breaker_base_apiclient_verify",
       "community": 0,
-      "norm_label": "._verify()",
-      "id": "circuit_breaker_base_apiclient_verify"
+      "norm_label": "._verify()"
     },
     {
       "label": "._mutate_and_verify()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L57",
+      "id": "circuit_breaker_base_apiclient_mutate_and_verify",
       "community": 0,
-      "norm_label": "._mutate_and_verify()",
-      "id": "circuit_breaker_base_apiclient_mutate_and_verify"
+      "norm_label": "._mutate_and_verify()"
     },
     {
       "label": ".guarded_mutation()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L86",
+      "id": "circuit_breaker_base_apiclient_guarded_mutation",
       "community": 0,
-      "norm_label": ".guarded_mutation()",
-      "id": "circuit_breaker_base_apiclient_guarded_mutation"
+      "norm_label": ".guarded_mutation()"
     },
     {
       "label": "Base class for all external API clients.      Provides the universal handshake p",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L19",
+      "id": "circuit_breaker_base_rationale_19",
       "community": 0,
-      "norm_label": "base class for all external api clients.      provides the universal handshake p",
-      "id": "circuit_breaker_base_rationale_19"
+      "norm_label": "base class for all external api clients.      provides the universal handshake p"
     },
     {
       "label": "Read-back loop with linear backoff.          Returns the number of attempts made",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L42",
+      "id": "circuit_breaker_base_rationale_42",
       "community": 0,
-      "norm_label": "read-back loop with linear backoff.          returns the number of attempts made",
-      "id": "circuit_breaker_base_rationale_42"
+      "norm_label": "read-back loop with linear backoff.          returns the number of attempts made"
     },
     {
       "label": "Execute mutation then verify. Canonical handshake entry point.          Checks c",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L66",
+      "id": "circuit_breaker_base_rationale_66",
       "community": 0,
-      "norm_label": "execute mutation then verify. canonical handshake entry point.          checks c",
-      "id": "circuit_breaker_base_rationale_66"
+      "norm_label": "execute mutation then verify. canonical handshake entry point.          checks c"
     },
     {
       "label": "\u00a725 handshake with pre-condition check (ADR-056).          Template Method: read",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L96",
+      "id": "circuit_breaker_base_rationale_96",
       "community": 0,
-      "norm_label": "\u00a725 handshake with pre-condition check (adr-056).          template method: read",
-      "id": "circuit_breaker_base_rationale_96"
+      "norm_label": "\u00a725 handshake with pre-condition check (adr-056).          template method: read"
     },
     {
       "label": "CHANGELOG.md",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
+      "id": "changelog_md",
       "community": 1,
-      "norm_label": "changelog.md",
-      "id": "changelog_md"
+      "norm_label": "changelog.md"
     },
     {
       "label": "Changelog",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
+      "id": "circuit_breaker_changelog_changelog",
       "community": 1,
-      "norm_label": "changelog",
-      "id": "circuit_breaker_changelog_changelog"
+      "norm_label": "changelog"
     },
     {
       "label": "[Unreleased]",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L8",
+      "id": "circuit_breaker_changelog_unreleased",
       "community": 1,
-      "norm_label": "[unreleased]",
-      "id": "circuit_breaker_changelog_unreleased"
+      "norm_label": "[unreleased]"
     },
     {
       "label": "Fixed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L10",
+      "id": "circuit_breaker_changelog_fixed",
       "community": 1,
-      "norm_label": "fixed",
-      "id": "circuit_breaker_changelog_fixed"
+      "norm_label": "fixed"
     },
     {
       "label": "Changed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L14",
+      "id": "circuit_breaker_changelog_changed",
       "community": 1,
-      "norm_label": "changed",
-      "id": "circuit_breaker_changelog_changed"
+      "norm_label": "changed"
     },
     {
       "label": "Added",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L17",
+      "id": "circuit_breaker_changelog_added",
       "community": 1,
-      "norm_label": "added",
-      "id": "circuit_breaker_changelog_added"
+      "norm_label": "added"
     },
     {
       "label": "[3.0.0] - 2026-06-04",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L21",
+      "id": "circuit_breaker_changelog_3_0_0_2026_06_04",
       "community": 1,
-      "norm_label": "[3.0.0] - 2026-06-04",
-      "id": "circuit_breaker_changelog_3_0_0_2026_06_04"
+      "norm_label": "[3.0.0] - 2026-06-04"
     },
     {
       "label": "Removed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L23",
+      "id": "circuit_breaker_changelog_removed",
       "community": 1,
-      "norm_label": "removed",
-      "id": "circuit_breaker_changelog_removed"
+      "norm_label": "removed"
     },
     {
       "label": "Changed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L26",
+      "id": "circuit_breaker_changelog_changed_26",
       "community": 1,
-      "norm_label": "changed",
-      "id": "circuit_breaker_changelog_changed_26"
+      "norm_label": "changed"
     },
     {
       "label": "[2.2.0] - 2026-06-04",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L30",
+      "id": "circuit_breaker_changelog_2_2_0_2026_06_04",
       "community": 1,
-      "norm_label": "[2.2.0] - 2026-06-04",
-      "id": "circuit_breaker_changelog_2_2_0_2026_06_04"
+      "norm_label": "[2.2.0] - 2026-06-04"
     },
     {
       "label": "Added",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L32",
+      "id": "circuit_breaker_changelog_added_32",
       "community": 1,
-      "norm_label": "added",
-      "id": "circuit_breaker_changelog_added_32"
+      "norm_label": "added"
     },
     {
       "label": "Fixed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L36",
+      "id": "circuit_breaker_changelog_fixed_36",
       "community": 1,
-      "norm_label": "fixed",
-      "id": "circuit_breaker_changelog_fixed_36"
+      "norm_label": "fixed"
     },
     {
       "label": "Removed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L40",
+      "id": "circuit_breaker_changelog_removed_40",
       "community": 1,
-      "norm_label": "removed",
-      "id": "circuit_breaker_changelog_removed_40"
+      "norm_label": "removed"
     },
     {
       "label": "[2.1.0] - 2026-05-26",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L44",
+      "id": "circuit_breaker_changelog_2_1_0_2026_05_26",
       "community": 1,
-      "norm_label": "[2.1.0] - 2026-05-26",
-      "id": "circuit_breaker_changelog_2_1_0_2026_05_26"
+      "norm_label": "[2.1.0] - 2026-05-26"
     },
     {
       "label": "Added",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L46",
+      "id": "circuit_breaker_changelog_added_46",
       "community": 1,
-      "norm_label": "added",
-      "id": "circuit_breaker_changelog_added_46"
+      "norm_label": "added"
     },
     {
       "label": "[2.0.2] - 2026-05-17",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L50",
+      "id": "circuit_breaker_changelog_2_0_2_2026_05_17",
       "community": 1,
-      "norm_label": "[2.0.2] - 2026-05-17",
-      "id": "circuit_breaker_changelog_2_0_2_2026_05_17"
+      "norm_label": "[2.0.2] - 2026-05-17"
     },
     {
       "label": "Fixed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L52",
+      "id": "circuit_breaker_changelog_fixed_52",
       "community": 1,
-      "norm_label": "fixed",
-      "id": "circuit_breaker_changelog_fixed_52"
+      "norm_label": "fixed"
     },
     {
       "label": "[2.0.1] - 2026-05-11",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L55",
+      "id": "circuit_breaker_changelog_2_0_1_2026_05_11",
       "community": 1,
-      "norm_label": "[2.0.1] - 2026-05-11",
-      "id": "circuit_breaker_changelog_2_0_1_2026_05_11"
+      "norm_label": "[2.0.1] - 2026-05-11"
     },
     {
       "label": "Added",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L57",
+      "id": "circuit_breaker_changelog_added_57",
       "community": 1,
-      "norm_label": "added",
-      "id": "circuit_breaker_changelog_added_57"
+      "norm_label": "added"
     },
     {
       "label": "[2.0.0] - 2026-05-10",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L60",
+      "id": "circuit_breaker_changelog_2_0_0_2026_05_10",
       "community": 1,
-      "norm_label": "[2.0.0] - 2026-05-10",
-      "id": "circuit_breaker_changelog_2_0_0_2026_05_10"
+      "norm_label": "[2.0.0] - 2026-05-10"
     },
     {
       "label": "Changed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L62",
+      "id": "circuit_breaker_changelog_changed_62",
       "community": 1,
-      "norm_label": "changed",
-      "id": "circuit_breaker_changelog_changed_62"
+      "norm_label": "changed"
     },
     {
       "label": "[1.1.3] - 2026-05-10",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L66",
+      "id": "circuit_breaker_changelog_1_1_3_2026_05_10",
       "community": 1,
-      "norm_label": "[1.1.3] - 2026-05-10",
-      "id": "circuit_breaker_changelog_1_1_3_2026_05_10"
+      "norm_label": "[1.1.3] - 2026-05-10"
     },
     {
       "label": "Changed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L68",
+      "id": "circuit_breaker_changelog_changed_68",
       "community": 1,
-      "norm_label": "changed",
-      "id": "circuit_breaker_changelog_changed_68"
+      "norm_label": "changed"
     },
     {
       "label": "[1.1.2] - 2026-05-06",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L71",
+      "id": "circuit_breaker_changelog_1_1_2_2026_05_06",
       "community": 1,
-      "norm_label": "[1.1.2] - 2026-05-06",
-      "id": "circuit_breaker_changelog_1_1_2_2026_05_06"
+      "norm_label": "[1.1.2] - 2026-05-06"
     },
     {
       "label": "Changed",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L73",
+      "id": "circuit_breaker_changelog_changed_73",
       "community": 1,
-      "norm_label": "changed",
-      "id": "circuit_breaker_changelog_changed_73"
+      "norm_label": "changed"
     },
     {
       "label": "[1.1.0] - 2026-05-04",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L76",
+      "id": "circuit_breaker_changelog_1_1_0_2026_05_04",
       "community": 1,
-      "norm_label": "[1.1.0] - 2026-05-04",
-      "id": "circuit_breaker_changelog_1_1_0_2026_05_04"
+      "norm_label": "[1.1.0] - 2026-05-04"
     },
     {
       "label": "Added",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L78",
+      "id": "circuit_breaker_changelog_added_78",
       "community": 1,
-      "norm_label": "added",
-      "id": "circuit_breaker_changelog_added_78"
+      "norm_label": "added"
     },
     {
       "label": "[1.0.0] - 2026-05-04",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L81",
+      "id": "circuit_breaker_changelog_1_0_0_2026_05_04",
       "community": 1,
-      "norm_label": "[1.0.0] - 2026-05-04",
-      "id": "circuit_breaker_changelog_1_0_0_2026_05_04"
+      "norm_label": "[1.0.0] - 2026-05-04"
     },
     {
       "label": "Added",
       "file_type": "document",
       "source_file": "CHANGELOG.md",
       "source_location": "L83",
+      "id": "circuit_breaker_changelog_added_83",
       "community": 1,
-      "norm_label": "added",
-      "id": "circuit_breaker_changelog_added_83"
+      "norm_label": "added"
     },
     {
       "label": "README.md",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L1",
+      "id": "readme_md",
       "community": 7,
-      "norm_label": "readme.md",
-      "id": "readme_md"
+      "norm_label": "readme.md"
     },
     {
       "label": "aethon-circuit-breaker",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L1",
+      "id": "circuit_breaker_readme_aethon_circuit_breaker",
       "community": 7,
-      "norm_label": "aethon-circuit-breaker",
-      "id": "circuit_breaker_readme_aethon_circuit_breaker"
+      "norm_label": "aethon-circuit-breaker"
     },
     {
       "label": "Install",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L12",
+      "id": "circuit_breaker_readme_install",
       "community": 7,
-      "norm_label": "install",
-      "id": "circuit_breaker_readme_install"
+      "norm_label": "install"
     },
     {
       "label": "code:toml (# pyproject.toml)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L14",
+      "id": "circuit_breaker_readme_codeblock_1",
       "community": 7,
-      "norm_label": "code:toml (# pyproject.toml)",
-      "id": "circuit_breaker_readme_codeblock_1"
+      "norm_label": "code:toml (# pyproject.toml)"
     },
     {
       "label": "Usage",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L24",
+      "id": "circuit_breaker_readme_usage",
       "community": 7,
-      "norm_label": "usage",
-      "id": "circuit_breaker_readme_usage"
+      "norm_label": "usage"
     },
     {
       "label": "code:python (from aethon.circuit_breaker import ApiClient, HandshakeError)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L26",
+      "id": "circuit_breaker_readme_codeblock_2",
       "community": 7,
-      "norm_label": "code:python (from aethon.circuit_breaker import apiclient, handshakeerror)",
-      "id": "circuit_breaker_readme_codeblock_2"
+      "norm_label": "code:python (from aethon.circuit_breaker import apiclient, handshakeerror)"
     },
     {
       "label": "How it works",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L47",
+      "id": "circuit_breaker_readme_how_it_works",
       "community": 7,
-      "norm_label": "how it works",
-      "id": "circuit_breaker_readme_how_it_works"
+      "norm_label": "how it works"
     },
     {
       "label": "code:mermaid (sequenceDiagram)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L49",
+      "id": "circuit_breaker_readme_codeblock_3",
       "community": 7,
-      "norm_label": "code:mermaid (sequencediagram)",
-      "id": "circuit_breaker_readme_codeblock_3"
+      "norm_label": "code:mermaid (sequencediagram)"
     },
     {
       "label": "Error handling",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L82",
+      "id": "circuit_breaker_readme_error_handling",
       "community": 7,
-      "norm_label": "error handling",
-      "id": "circuit_breaker_readme_error_handling"
+      "norm_label": "error handling"
     },
     {
       "label": "Configuration",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L94",
+      "id": "circuit_breaker_readme_configuration",
       "community": 7,
-      "norm_label": "configuration",
-      "id": "circuit_breaker_readme_configuration"
+      "norm_label": "configuration"
     },
     {
       "label": "Knowledge graph",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L113",
+      "id": "circuit_breaker_readme_knowledge_graph",
       "community": 7,
-      "norm_label": "knowledge graph",
-      "id": "circuit_breaker_readme_knowledge_graph"
+      "norm_label": "knowledge graph"
     },
     {
       "label": "References",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L122",
+      "id": "circuit_breaker_readme_references",
       "community": 7,
-      "norm_label": "references",
-      "id": "circuit_breaker_readme_references"
+      "norm_label": "references"
     },
     {
       "label": "Dependencies",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L128",
+      "id": "circuit_breaker_readme_dependencies",
       "community": 7,
-      "norm_label": "dependencies",
-      "id": "circuit_breaker_readme_dependencies"
+      "norm_label": "dependencies"
     },
     {
       "label": "__init__.py",
@@ -5941,5 +5941,5 @@
       "source_file": "README.md"
     }
   ],
-  "built_at_commit": "506d53b61493f4a47e9d4bf286366cbeb7718a84"
+  "built_at_commit": "04411b06c4170b49b20e5bed2781ab5be3935d13"
 }
