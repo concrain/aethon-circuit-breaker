@@ -1,6 +1,6 @@
 """Tests for ApiClient._verify and _mutate_and_verify."""
 
-from unittest.mock import MagicMock, call, patch, PropertyMock
+from unittest.mock import MagicMock, call, patch
 
 import pytest
 
