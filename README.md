@@ -1,12 +1,11 @@
 # aethon-circuit-breaker
 
 Without this library, every REST mutation in the system is fire-and-forget. A GitLab label
-that returns 200 but never sticks goes undetected. A trade close that the broker accepts
-but never fills leaves an open position the system believes is closed. The handshake
-pattern — mutate, read-back, verify — catches these failures at the call site, retries
-on transient failures, and opens a circuit breaker when a dependency is consistently down.
-Every service that touches an external API imports this library instead of calling `requests`
-directly.
+that returns 200 but never sticks goes undetected. An LLM API call that the provider accepts
+but silently drops leaves the pipeline stalled. The handshake pattern — mutate, read-back,
+verify — catches these failures at the call site, retries on transient failures, and opens
+a circuit breaker when a dependency is consistently down. Every service that touches an
+external API imports this library instead of calling `requests` directly.
 
 ---
 
@@ -107,9 +106,7 @@ callers that catch `HandshakeError` handle both.
 | Domain | retries | backoff | CB threshold | CB window | CB cooldown |
 |--------|---------|---------|-------------|-----------|-------------|
 | GitLab API | 3 | 2.0 s | 5 | 60 s | 30 s |
-| Trading order | 5 | 0.1 s | 3 | 10 s | 5 s |
-| Trading close | 5 | 0.2 s | 2 | 10 s | 5 s |
-| Payments | 3 | 1.0 s | 3 | 30 s | 15 s |
+| Claude SDK | 3 | 2.0 s | 3 | 120 s | 60 s |
 
 ---
 

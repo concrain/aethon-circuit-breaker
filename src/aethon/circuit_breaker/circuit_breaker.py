@@ -39,7 +39,7 @@ class CircuitBreaker:
 
     Args:
         redis_client:      redis.Redis or fakeredis.FakeRedis instance.
-        key:               unique circuit identifier (e.g. "gitlab", "trading:close").
+        key:               unique circuit identifier (e.g. "gitlab", "claude").
         failure_threshold: number of failures within window_seconds to open.
         window_seconds:    sliding window for failure counting (Redis TTL on counter).
         cooldown_seconds:  how long to stay OPEN before allowing calls again.
