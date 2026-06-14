@@ -25,1638 +25,927 @@
       "file_type": "code",
       "source_file": "tests/__init__.py",
       "source_location": "L1",
-      "id": "tests_init_py",
-      "community": 14,
-      "norm_label": "__init__.py"
+      "community": 12,
+      "norm_label": "__init__.py",
+      "id": "tests_init_py"
     },
     {
       "label": "test_async_guarded_mutation.py",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L1",
-      "id": "tests_unit_test_async_guarded_mutation_py",
-      "community": 4,
-      "norm_label": "test_async_guarded_mutation.py"
+      "community": 3,
+      "norm_label": "test_async_guarded_mutation.py",
+      "id": "tests_unit_test_async_guarded_mutation_py"
     },
     {
       "label": "_AsyncClient",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L18",
-      "id": "unit_test_async_guarded_mutation_asyncclient",
-      "community": 4,
-      "norm_label": "_asyncclient"
+      "community": 3,
+      "norm_label": "_asyncclient",
+      "id": "unit_test_async_guarded_mutation_asyncclient"
     },
     {
       "label": "AsyncApiClient",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
-      "id": "asyncapiclient",
       "community": 6,
-      "norm_label": "asyncapiclient"
+      "norm_label": "asyncapiclient",
+      "id": "asyncapiclient"
     },
     {
       "label": "_cb()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L22",
-      "id": "unit_test_async_guarded_mutation_cb",
-      "community": 4,
-      "norm_label": "_cb()"
+      "community": 3,
+      "norm_label": "_cb()",
+      "id": "unit_test_async_guarded_mutation_cb"
     },
     {
       "label": "test_skipped_when_precondition_fails()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L31",
-      "id": "unit_test_async_guarded_mutation_test_skipped_when_precondition_fails",
-      "community": 4,
-      "norm_label": "test_skipped_when_precondition_fails()"
+      "community": 3,
+      "norm_label": "test_skipped_when_precondition_fails()",
+      "id": "unit_test_async_guarded_mutation_test_skipped_when_precondition_fails"
     },
     {
       "label": "test_mutated_on_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L51",
-      "id": "unit_test_async_guarded_mutation_test_mutated_on_success",
-      "community": 4,
-      "norm_label": "test_mutated_on_success()"
+      "community": 3,
+      "norm_label": "test_mutated_on_success()",
+      "id": "unit_test_async_guarded_mutation_test_mutated_on_success"
     },
     {
       "label": "test_handshake_error_on_postcondition_failure()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L74",
-      "id": "unit_test_async_guarded_mutation_test_handshake_error_on_postcondition_failure",
-      "community": 4,
-      "norm_label": "test_handshake_error_on_postcondition_failure()"
+      "community": 3,
+      "norm_label": "test_handshake_error_on_postcondition_failure()",
+      "id": "unit_test_async_guarded_mutation_test_handshake_error_on_postcondition_failure"
     },
     {
       "label": "test_circuit_open_raises()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L99",
-      "id": "unit_test_async_guarded_mutation_test_circuit_open_raises",
-      "community": 4,
-      "norm_label": "test_circuit_open_raises()"
+      "community": 3,
+      "norm_label": "test_circuit_open_raises()",
+      "id": "unit_test_async_guarded_mutation_test_circuit_open_raises"
     },
     {
       "label": "test_mutated_records_circuit_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L122",
-      "id": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success",
-      "community": 4,
-      "norm_label": "test_mutated_records_circuit_success()"
+      "community": 3,
+      "norm_label": "test_mutated_records_circuit_success()",
+      "id": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success"
     },
     {
       "label": "test_skipped_does_not_touch_circuit()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L149",
-      "id": "unit_test_async_guarded_mutation_test_skipped_does_not_touch_circuit",
-      "community": 4,
-      "norm_label": "test_skipped_does_not_touch_circuit()"
+      "community": 3,
+      "norm_label": "test_skipped_does_not_touch_circuit()",
+      "id": "unit_test_async_guarded_mutation_test_skipped_does_not_touch_circuit"
     },
     {
       "label": "Tests for AsyncApiClient.guarded_mutation (async) \u2014 ADR-056.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L1",
-      "id": "unit_test_async_guarded_mutation_rationale_1",
-      "community": 4,
-      "norm_label": "tests for asyncapiclient.guarded_mutation (async) \u2014 adr-056."
+      "community": 3,
+      "norm_label": "tests for asyncapiclient.guarded_mutation (async) \u2014 adr-056.",
+      "id": "unit_test_async_guarded_mutation_rationale_1"
     },
     {
       "label": "test_circuit_breaker.py",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L1",
-      "id": "tests_unit_test_circuit_breaker_py",
-      "community": 3,
-      "norm_label": "test_circuit_breaker.py"
+      "community": 4,
+      "norm_label": "test_circuit_breaker.py",
+      "id": "tests_unit_test_circuit_breaker_py"
     },
     {
       "label": "_redis()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L9",
-      "id": "unit_test_circuit_breaker_redis",
-      "community": 3,
-      "norm_label": "_redis()"
+      "community": 4,
+      "norm_label": "_redis()",
+      "id": "unit_test_circuit_breaker_redis"
     },
     {
       "label": "_cb()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L13",
-      "id": "unit_test_circuit_breaker_cb",
-      "community": 3,
-      "norm_label": "_cb()"
+      "community": 4,
+      "norm_label": "_cb()",
+      "id": "unit_test_circuit_breaker_cb"
     },
     {
       "label": "_ConcreteClient",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L24",
-      "id": "unit_test_circuit_breaker_concreteclient",
-      "community": 3,
-      "norm_label": "_concreteclient"
+      "community": 4,
+      "norm_label": "_concreteclient",
+      "id": "unit_test_circuit_breaker_concreteclient"
     },
     {
       "label": "ApiClient",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
-      "id": "apiclient",
-      "community": 9,
-      "norm_label": "apiclient"
+      "community": 10,
+      "norm_label": "apiclient",
+      "id": "apiclient"
     },
     {
       "label": "test_circuit_starts_closed()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L28",
-      "id": "unit_test_circuit_breaker_test_circuit_starts_closed",
-      "community": 3,
-      "norm_label": "test_circuit_starts_closed()"
+      "community": 4,
+      "norm_label": "test_circuit_starts_closed()",
+      "id": "unit_test_circuit_breaker_test_circuit_starts_closed"
     },
     {
       "label": "test_circuit_opens_after_threshold()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L34",
-      "id": "unit_test_circuit_breaker_test_circuit_opens_after_threshold",
-      "community": 3,
-      "norm_label": "test_circuit_opens_after_threshold()"
+      "community": 4,
+      "norm_label": "test_circuit_opens_after_threshold()",
+      "id": "unit_test_circuit_breaker_test_circuit_opens_after_threshold"
     },
     {
       "label": "test_circuit_closed_after_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L44",
-      "id": "unit_test_circuit_breaker_test_circuit_closed_after_success",
-      "community": 3,
-      "norm_label": "test_circuit_closed_after_success()"
+      "community": 4,
+      "norm_label": "test_circuit_closed_after_success()",
+      "id": "unit_test_circuit_breaker_test_circuit_closed_after_success"
     },
     {
       "label": "test_circuit_closed_after_cooldown_expiry()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L54",
-      "id": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry",
-      "community": 3,
-      "norm_label": "test_circuit_closed_after_cooldown_expiry()"
+      "community": 4,
+      "norm_label": "test_circuit_closed_after_cooldown_expiry()",
+      "id": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry"
     },
     {
       "label": "test_circuit_open_raises_immediately()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L67",
-      "id": "unit_test_circuit_breaker_test_circuit_open_raises_immediately",
-      "community": 3,
-      "norm_label": "test_circuit_open_raises_immediately()"
+      "community": 4,
+      "norm_label": "test_circuit_open_raises_immediately()",
+      "id": "unit_test_circuit_breaker_test_circuit_open_raises_immediately"
     },
     {
       "label": "test_circuit_records_failure_on_handshake_error()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L82",
-      "id": "unit_test_circuit_breaker_test_circuit_records_failure_on_handshake_error",
-      "community": 3,
-      "norm_label": "test_circuit_records_failure_on_handshake_error()"
+      "community": 4,
+      "norm_label": "test_circuit_records_failure_on_handshake_error()",
+      "id": "unit_test_circuit_breaker_test_circuit_records_failure_on_handshake_error"
     },
     {
       "label": "test_circuit_records_success_on_ok()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L97",
-      "id": "unit_test_circuit_breaker_test_circuit_records_success_on_ok",
-      "community": 3,
-      "norm_label": "test_circuit_records_success_on_ok()"
+      "community": 4,
+      "norm_label": "test_circuit_records_success_on_ok()",
+      "id": "unit_test_circuit_breaker_test_circuit_records_success_on_ok"
     },
     {
       "label": "test_failures_share_state_across_instances()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L112",
-      "id": "unit_test_circuit_breaker_test_failures_share_state_across_instances",
-      "community": 3,
-      "norm_label": "test_failures_share_state_across_instances()"
+      "community": 4,
+      "norm_label": "test_failures_share_state_across_instances()",
+      "id": "unit_test_circuit_breaker_test_failures_share_state_across_instances"
     },
     {
       "label": "test_different_keys_are_independent()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L122",
-      "id": "unit_test_circuit_breaker_test_different_keys_are_independent",
       "community": 3,
-      "norm_label": "test_different_keys_are_independent()"
+      "norm_label": "test_different_keys_are_independent()",
+      "id": "unit_test_circuit_breaker_test_different_keys_are_independent"
     },
     {
       "label": "test_circuit_breaker_raises_on_none_redis()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L133",
-      "id": "unit_test_circuit_breaker_test_circuit_breaker_raises_on_none_redis",
       "community": 3,
-      "norm_label": "test_circuit_breaker_raises_on_none_redis()"
+      "norm_label": "test_circuit_breaker_raises_on_none_redis()",
+      "id": "unit_test_circuit_breaker_test_circuit_breaker_raises_on_none_redis"
     },
     {
       "label": "test_ttl_set_on_first_failure()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L148",
-      "id": "unit_test_circuit_breaker_test_ttl_set_on_first_failure",
-      "community": 3,
-      "norm_label": "test_ttl_set_on_first_failure()"
+      "community": 4,
+      "norm_label": "test_ttl_set_on_first_failure()",
+      "id": "unit_test_circuit_breaker_test_ttl_set_on_first_failure"
     },
     {
       "label": "test_ttl_preserved_on_subsequent_failures()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L158",
-      "id": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures",
-      "community": 3,
-      "norm_label": "test_ttl_preserved_on_subsequent_failures()"
+      "community": 4,
+      "norm_label": "test_ttl_preserved_on_subsequent_failures()",
+      "id": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures"
     },
     {
       "label": "test_lua_opens_circuit_at_threshold()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L171",
-      "id": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold",
-      "community": 3,
-      "norm_label": "test_lua_opens_circuit_at_threshold()"
+      "community": 4,
+      "norm_label": "test_lua_opens_circuit_at_threshold()",
+      "id": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold"
     },
     {
       "label": "test_half_open_recovery_clears_failure_counter()",
       "file_type": "code",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L187",
-      "id": "unit_test_circuit_breaker_test_half_open_recovery_clears_failure_counter",
-      "community": 3,
-      "norm_label": "test_half_open_recovery_clears_failure_counter()"
+      "community": 4,
+      "norm_label": "test_half_open_recovery_clears_failure_counter()",
+      "id": "unit_test_circuit_breaker_test_half_open_recovery_clears_failure_counter"
     },
     {
       "label": "Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D).",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L1",
-      "id": "unit_test_circuit_breaker_rationale_1",
-      "community": 3,
-      "norm_label": "tests for redis-backed circuitbreaker state machine (arch-44-d)."
+      "community": 4,
+      "norm_label": "tests for redis-backed circuitbreaker state machine (arch-44-d).",
+      "id": "unit_test_circuit_breaker_rationale_1"
     },
     {
       "label": "After cooldown key expires, circuit returns to closed (replaces half-open test).",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L55",
-      "id": "unit_test_circuit_breaker_rationale_55",
-      "community": 3,
-      "norm_label": "after cooldown key expires, circuit returns to closed (replaces half-open test)."
+      "community": 4,
+      "norm_label": "after cooldown key expires, circuit returns to closed (replaces half-open test).",
+      "id": "unit_test_circuit_breaker_rationale_55"
     },
     {
       "label": "Two CircuitBreaker instances with same Redis + key share state.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L113",
-      "id": "unit_test_circuit_breaker_rationale_113",
-      "community": 3,
-      "norm_label": "two circuitbreaker instances with same redis + key share state."
+      "community": 4,
+      "norm_label": "two circuitbreaker instances with same redis + key share state.",
+      "id": "unit_test_circuit_breaker_rationale_113"
     },
     {
       "label": "Two circuits with different keys are isolated.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L123",
-      "id": "unit_test_circuit_breaker_rationale_123",
       "community": 3,
-      "norm_label": "two circuits with different keys are isolated."
+      "norm_label": "two circuits with different keys are isolated.",
+      "id": "unit_test_circuit_breaker_rationale_123"
     },
     {
       "label": "CircuitBreaker raises ValueError immediately when redis_client is None.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L134",
-      "id": "unit_test_circuit_breaker_rationale_134",
       "community": 3,
-      "norm_label": "circuitbreaker raises valueerror immediately when redis_client is none."
+      "norm_label": "circuitbreaker raises valueerror immediately when redis_client is none.",
+      "id": "unit_test_circuit_breaker_rationale_134"
     },
     {
       "label": "First failure sets TTL on the failures key.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L149",
-      "id": "unit_test_circuit_breaker_rationale_149",
-      "community": 3,
-      "norm_label": "first failure sets ttl on the failures key."
+      "community": 4,
+      "norm_label": "first failure sets ttl on the failures key.",
+      "id": "unit_test_circuit_breaker_rationale_149"
     },
     {
       "label": "Subsequent failures within the window do not reset TTL.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L159",
-      "id": "unit_test_circuit_breaker_rationale_159",
-      "community": 3,
-      "norm_label": "subsequent failures within the window do not reset ttl."
+      "community": 4,
+      "norm_label": "subsequent failures within the window do not reset ttl.",
+      "id": "unit_test_circuit_breaker_rationale_159"
     },
     {
       "label": "Lua script atomically opens the circuit when threshold is reached.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L172",
-      "id": "unit_test_circuit_breaker_rationale_172",
-      "community": 3,
-      "norm_label": "lua script atomically opens the circuit when threshold is reached."
+      "community": 4,
+      "norm_label": "lua script atomically opens the circuit when threshold is reached.",
+      "id": "unit_test_circuit_breaker_rationale_172"
     },
     {
       "label": "After cooldown expiry (half-open), a successful call clears the failure counter.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L188",
-      "id": "unit_test_circuit_breaker_rationale_188",
-      "community": 3,
-      "norm_label": "after cooldown expiry (half-open), a successful call clears the failure counter."
+      "community": 4,
+      "norm_label": "after cooldown expiry (half-open), a successful call clears the failure counter.",
+      "id": "unit_test_circuit_breaker_rationale_188"
     },
     {
       "label": "test_verify.py",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L1",
-      "id": "tests_unit_test_verify_py",
-      "community": 7,
-      "norm_label": "test_verify.py"
+      "community": 8,
+      "norm_label": "test_verify.py",
+      "id": "tests_unit_test_verify_py"
     },
     {
       "label": "_ConcreteClient",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L10",
-      "id": "unit_test_verify_concreteclient",
-      "community": 7,
-      "norm_label": "_concreteclient"
+      "community": 8,
+      "norm_label": "_concreteclient",
+      "id": "unit_test_verify_concreteclient"
     },
     {
       "label": "_client()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L14",
-      "id": "unit_test_verify_client",
-      "community": 7,
-      "norm_label": "_client()"
+      "community": 8,
+      "norm_label": "_client()",
+      "id": "unit_test_verify_client"
     },
     {
       "label": "test_verify_succeeds_first_attempt()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L18",
-      "id": "unit_test_verify_test_verify_succeeds_first_attempt",
-      "community": 7,
-      "norm_label": "test_verify_succeeds_first_attempt()"
+      "community": 8,
+      "norm_label": "test_verify_succeeds_first_attempt()",
+      "id": "unit_test_verify_test_verify_succeeds_first_attempt"
     },
     {
       "label": "test_verify_succeeds_on_retry()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L26",
-      "id": "unit_test_verify_test_verify_succeeds_on_retry",
-      "community": 7,
-      "norm_label": "test_verify_succeeds_on_retry()"
+      "community": 8,
+      "norm_label": "test_verify_succeeds_on_retry()",
+      "id": "unit_test_verify_test_verify_succeeds_on_retry"
     },
     {
       "label": "test_verify_raises_after_exhaustion()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L36",
-      "id": "unit_test_verify_test_verify_raises_after_exhaustion",
-      "community": 7,
-      "norm_label": "test_verify_raises_after_exhaustion()"
+      "community": 8,
+      "norm_label": "test_verify_raises_after_exhaustion()",
+      "id": "unit_test_verify_test_verify_raises_after_exhaustion"
     },
     {
       "label": "test_verify_linear_backoff()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L44",
-      "id": "unit_test_verify_test_verify_linear_backoff",
-      "community": 7,
-      "norm_label": "test_verify_linear_backoff()"
+      "community": 8,
+      "norm_label": "test_verify_linear_backoff()",
+      "id": "unit_test_verify_test_verify_linear_backoff"
     },
     {
       "label": "test_mutate_and_verify_calls_mutate_then_verify()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L52",
-      "id": "unit_test_verify_test_mutate_and_verify_calls_mutate_then_verify",
-      "community": 7,
-      "norm_label": "test_mutate_and_verify_calls_mutate_then_verify()"
+      "community": 8,
+      "norm_label": "test_mutate_and_verify_calls_mutate_then_verify()",
+      "id": "unit_test_verify_test_mutate_and_verify_calls_mutate_then_verify"
     },
     {
       "label": "test_mutate_and_verify_raises_on_failure()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L61",
-      "id": "unit_test_verify_test_mutate_and_verify_raises_on_failure",
-      "community": 7,
-      "norm_label": "test_mutate_and_verify_raises_on_failure()"
+      "community": 8,
+      "norm_label": "test_mutate_and_verify_raises_on_failure()",
+      "id": "unit_test_verify_test_mutate_and_verify_raises_on_failure"
     },
     {
       "label": "test_non_handshake_exception_records_failure_and_reraises()",
       "file_type": "code",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L69",
-      "id": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises",
-      "community": 7,
-      "norm_label": "test_non_handshake_exception_records_failure_and_reraises()"
+      "community": 8,
+      "norm_label": "test_non_handshake_exception_records_failure_and_reraises()",
+      "id": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises"
     },
     {
       "label": "Tests for ApiClient._verify and _mutate_and_verify.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L1",
-      "id": "unit_test_verify_rationale_1",
-      "community": 7,
-      "norm_label": "tests for apiclient._verify and _mutate_and_verify."
+      "community": 8,
+      "norm_label": "tests for apiclient._verify and _mutate_and_verify.",
+      "id": "unit_test_verify_rationale_1"
     },
     {
       "label": "Minimal concrete subclass for testing.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L11",
-      "id": "unit_test_verify_rationale_11",
-      "community": 7,
-      "norm_label": "minimal concrete subclass for testing."
+      "community": 8,
+      "norm_label": "minimal concrete subclass for testing.",
+      "id": "unit_test_verify_rationale_11"
     },
     {
       "label": "GAP-5: any exception from mutate() must call record_failure().",
       "file_type": "rationale",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L70",
-      "id": "unit_test_verify_rationale_70",
-      "community": 7,
-      "norm_label": "gap-5: any exception from mutate() must call record_failure()."
+      "community": 8,
+      "norm_label": "gap-5: any exception from mutate() must call record_failure().",
+      "id": "unit_test_verify_rationale_70"
     },
     {
       "label": "__init__.py",
       "file_type": "code",
       "source_file": "tests/unit/__init__.py",
       "source_location": "L1",
-      "id": "tests_unit_init_py",
-      "community": 15,
-      "norm_label": "__init__.py"
+      "community": 13,
+      "norm_label": "__init__.py",
+      "id": "tests_unit_init_py"
     },
     {
       "label": "test_async_client.py",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L1",
-      "id": "tests_unit_test_async_client_py",
       "community": 6,
-      "norm_label": "test_async_client.py"
+      "norm_label": "test_async_client.py",
+      "id": "tests_unit_test_async_client_py"
     },
     {
       "label": "_AsyncClient",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L11",
-      "id": "unit_test_async_client_asyncclient",
       "community": 6,
-      "norm_label": "_asyncclient"
+      "norm_label": "_asyncclient",
+      "id": "unit_test_async_client_asyncclient"
     },
     {
       "label": "_cb()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L15",
-      "id": "unit_test_async_client_cb",
       "community": 6,
-      "norm_label": "_cb()"
+      "norm_label": "_cb()",
+      "id": "unit_test_async_client_cb"
     },
     {
       "label": "_client()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L23",
-      "id": "unit_test_async_client_client",
       "community": 6,
-      "norm_label": "_client()"
+      "norm_label": "_client()",
+      "id": "unit_test_async_client_client"
     },
     {
       "label": "test_async_verify_succeeds_first_attempt()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L28",
-      "id": "unit_test_async_client_test_async_verify_succeeds_first_attempt",
       "community": 6,
-      "norm_label": "test_async_verify_succeeds_first_attempt()"
+      "norm_label": "test_async_verify_succeeds_first_attempt()",
+      "id": "unit_test_async_client_test_async_verify_succeeds_first_attempt"
     },
     {
       "label": "test_async_verify_retries_with_sleep()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L36",
-      "id": "unit_test_async_client_test_async_verify_retries_with_sleep",
       "community": 6,
-      "norm_label": "test_async_verify_retries_with_sleep()"
+      "norm_label": "test_async_verify_retries_with_sleep()",
+      "id": "unit_test_async_client_test_async_verify_retries_with_sleep"
     },
     {
       "label": "test_async_verify_raises_after_exhaustion()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L50",
-      "id": "unit_test_async_client_test_async_verify_raises_after_exhaustion",
       "community": 6,
-      "norm_label": "test_async_verify_raises_after_exhaustion()"
+      "norm_label": "test_async_verify_raises_after_exhaustion()",
+      "id": "unit_test_async_client_test_async_verify_raises_after_exhaustion"
     },
     {
       "label": "test_async_mutate_and_verify_calls_mutate()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L60",
-      "id": "unit_test_async_client_test_async_mutate_and_verify_calls_mutate",
       "community": 6,
-      "norm_label": "test_async_mutate_and_verify_calls_mutate()"
+      "norm_label": "test_async_mutate_and_verify_calls_mutate()",
+      "id": "unit_test_async_client_test_async_mutate_and_verify_calls_mutate"
     },
     {
       "label": "test_async_circuit_open_raises_immediately()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L70",
-      "id": "unit_test_async_client_test_async_circuit_open_raises_immediately",
       "community": 6,
-      "norm_label": "test_async_circuit_open_raises_immediately()"
+      "norm_label": "test_async_circuit_open_raises_immediately()",
+      "id": "unit_test_async_client_test_async_circuit_open_raises_immediately"
     },
     {
       "label": "test_async_records_failure_on_handshake_error()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L85",
-      "id": "unit_test_async_client_test_async_records_failure_on_handshake_error",
       "community": 6,
-      "norm_label": "test_async_records_failure_on_handshake_error()"
+      "norm_label": "test_async_records_failure_on_handshake_error()",
+      "id": "unit_test_async_client_test_async_records_failure_on_handshake_error"
     },
     {
       "label": "test_async_non_handshake_exception_records_failure_and_reraises()",
       "file_type": "code",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L100",
-      "id": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises",
       "community": 6,
-      "norm_label": "test_async_non_handshake_exception_records_failure_and_reraises()"
+      "norm_label": "test_async_non_handshake_exception_records_failure_and_reraises()",
+      "id": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises"
     },
     {
       "label": "Tests for AsyncApiClient \u2014 asyncio-native handshake.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L1",
-      "id": "unit_test_async_client_rationale_1",
       "community": 6,
-      "norm_label": "tests for asyncapiclient \u2014 asyncio-native handshake."
+      "norm_label": "tests for asyncapiclient \u2014 asyncio-native handshake.",
+      "id": "unit_test_async_client_rationale_1"
     },
     {
       "label": "GAP-5: any exception from mutate() must call record_failure().",
       "file_type": "rationale",
       "source_file": "tests/unit/test_async_client.py",
       "source_location": "L101",
-      "id": "unit_test_async_client_rationale_101",
       "community": 6,
-      "norm_label": "gap-5: any exception from mutate() must call record_failure()."
+      "norm_label": "gap-5: any exception from mutate() must call record_failure().",
+      "id": "unit_test_async_client_rationale_101"
     },
     {
       "label": "test_guarded_mutation.py",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L1",
-      "id": "tests_unit_test_guarded_mutation_py",
       "community": 5,
-      "norm_label": "test_guarded_mutation.py"
+      "norm_label": "test_guarded_mutation.py",
+      "id": "tests_unit_test_guarded_mutation_py"
     },
     {
       "label": "_Client",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L18",
-      "id": "unit_test_guarded_mutation_client",
       "community": 5,
-      "norm_label": "_client"
+      "norm_label": "_client",
+      "id": "unit_test_guarded_mutation_client"
     },
     {
       "label": "_cb()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L22",
-      "id": "unit_test_guarded_mutation_cb",
       "community": 5,
-      "norm_label": "_cb()"
+      "norm_label": "_cb()",
+      "id": "unit_test_guarded_mutation_cb"
     },
     {
       "label": "test_skipped_when_precondition_fails()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L30",
-      "id": "unit_test_guarded_mutation_test_skipped_when_precondition_fails",
       "community": 5,
-      "norm_label": "test_skipped_when_precondition_fails()"
+      "norm_label": "test_skipped_when_precondition_fails()",
+      "id": "unit_test_guarded_mutation_test_skipped_when_precondition_fails"
     },
     {
       "label": "test_mutated_on_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L51",
-      "id": "unit_test_guarded_mutation_test_mutated_on_success",
       "community": 5,
-      "norm_label": "test_mutated_on_success()"
+      "norm_label": "test_mutated_on_success()",
+      "id": "unit_test_guarded_mutation_test_mutated_on_success"
     },
     {
       "label": "test_handshake_error_on_postcondition_failure()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L73",
-      "id": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure",
       "community": 5,
-      "norm_label": "test_handshake_error_on_postcondition_failure()"
+      "norm_label": "test_handshake_error_on_postcondition_failure()",
+      "id": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure"
     },
     {
       "label": "test_circuit_open_raises_before_mutation()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L94",
-      "id": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation",
       "community": 5,
-      "norm_label": "test_circuit_open_raises_before_mutation()"
+      "norm_label": "test_circuit_open_raises_before_mutation()",
+      "id": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation"
     },
     {
       "label": "test_mutated_records_circuit_success()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L118",
-      "id": "unit_test_guarded_mutation_test_mutated_records_circuit_success",
       "community": 5,
-      "norm_label": "test_mutated_records_circuit_success()"
+      "norm_label": "test_mutated_records_circuit_success()",
+      "id": "unit_test_guarded_mutation_test_mutated_records_circuit_success"
     },
     {
       "label": "test_skipped_does_not_touch_circuit()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L143",
-      "id": "unit_test_guarded_mutation_test_skipped_does_not_touch_circuit",
       "community": 5,
-      "norm_label": "test_skipped_does_not_touch_circuit()"
+      "norm_label": "test_skipped_does_not_touch_circuit()",
+      "id": "unit_test_guarded_mutation_test_skipped_does_not_touch_circuit"
     },
     {
       "label": "test_toctou_state_changes_between_precondition_and_mutation()",
       "file_type": "code",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L169",
-      "id": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation",
       "community": 5,
-      "norm_label": "test_toctou_state_changes_between_precondition_and_mutation()"
+      "norm_label": "test_toctou_state_changes_between_precondition_and_mutation()",
+      "id": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation"
     },
     {
       "label": "Tests for ApiClient.guarded_mutation (sync) \u2014 ADR-056.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L1",
-      "id": "unit_test_guarded_mutation_rationale_1",
       "community": 5,
-      "norm_label": "tests for apiclient.guarded_mutation (sync) \u2014 adr-056."
+      "norm_label": "tests for apiclient.guarded_mutation (sync) \u2014 adr-056.",
+      "id": "unit_test_guarded_mutation_rationale_1"
     },
     {
       "label": "Precondition false \u2192 Skipped with current state, no mutation.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L31",
-      "id": "unit_test_guarded_mutation_rationale_31",
       "community": 5,
-      "norm_label": "precondition false \u2192 skipped with current state, no mutation."
+      "norm_label": "precondition false \u2192 skipped with current state, no mutation.",
+      "id": "unit_test_guarded_mutation_rationale_31"
     },
     {
       "label": "Precondition true \u2192 mutate \u2192 postcondition true \u2192 Mutated.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L52",
-      "id": "unit_test_guarded_mutation_rationale_52",
       "community": 5,
-      "norm_label": "precondition true \u2192 mutate \u2192 postcondition true \u2192 mutated."
+      "norm_label": "precondition true \u2192 mutate \u2192 postcondition true \u2192 mutated.",
+      "id": "unit_test_guarded_mutation_rationale_52"
     },
     {
       "label": "Precondition passes, mutation fires, postcondition fails \u2192 HandshakeError.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L74",
-      "id": "unit_test_guarded_mutation_rationale_74",
       "community": 5,
-      "norm_label": "precondition passes, mutation fires, postcondition fails \u2192 handshakeerror."
+      "norm_label": "precondition passes, mutation fires, postcondition fails \u2192 handshakeerror.",
+      "id": "unit_test_guarded_mutation_rationale_74"
     },
     {
       "label": "Circuit open \u2192 CircuitOpenError, no pre-read, no mutation.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L95",
-      "id": "unit_test_guarded_mutation_rationale_95",
       "community": 5,
-      "norm_label": "circuit open \u2192 circuitopenerror, no pre-read, no mutation."
+      "norm_label": "circuit open \u2192 circuitopenerror, no pre-read, no mutation.",
+      "id": "unit_test_guarded_mutation_rationale_95"
     },
     {
       "label": "Successful guarded_mutation records success on circuit breaker.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L119",
-      "id": "unit_test_guarded_mutation_rationale_119",
       "community": 5,
-      "norm_label": "successful guarded_mutation records success on circuit breaker."
+      "norm_label": "successful guarded_mutation records success on circuit breaker.",
+      "id": "unit_test_guarded_mutation_rationale_119"
     },
     {
       "label": "Skipped result does not interact with circuit breaker at all.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L144",
-      "id": "unit_test_guarded_mutation_rationale_144",
       "community": 5,
-      "norm_label": "skipped result does not interact with circuit breaker at all."
+      "norm_label": "skipped result does not interact with circuit breaker at all.",
+      "id": "unit_test_guarded_mutation_rationale_144"
     },
     {
       "label": "State changes between precondition read and mutation \u2014 postcondition catches it.",
       "file_type": "rationale",
       "source_file": "tests/unit/test_guarded_mutation.py",
       "source_location": "L170",
-      "id": "unit_test_guarded_mutation_rationale_170",
       "community": 5,
-      "norm_label": "state changes between precondition read and mutation \u2014 postcondition catches it."
+      "norm_label": "state changes between precondition read and mutation \u2014 postcondition catches it.",
+      "id": "unit_test_guarded_mutation_rationale_170"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/__init__.py",
+      "source_location": "L1",
+      "community": 14,
+      "norm_label": "__init__.py",
+      "id": "src_aethon_init_py"
     },
     {
       "label": "base_async.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_base_async_py",
-      "community": 1,
-      "norm_label": "base_async.py"
+      "community": 0,
+      "norm_label": "base_async.py",
+      "id": "src_aethon_circuit_breaker_base_async_py"
     },
     {
       "label": "AsyncApiClient",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L18",
-      "id": "circuit_breaker_base_async_asyncapiclient",
-      "community": 1,
-      "norm_label": "asyncapiclient"
+      "community": 0,
+      "norm_label": "asyncapiclient",
+      "id": "circuit_breaker_base_async_asyncapiclient"
     },
     {
       "label": "ABC",
       "file_type": "code",
       "source_file": "",
       "source_location": "",
-      "id": "abc",
-      "community": 1,
-      "norm_label": "abc"
+      "community": 0,
+      "norm_label": "abc",
+      "id": "abc"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L29",
-      "id": "circuit_breaker_base_async_asyncapiclient_init",
-      "community": 1,
-      "norm_label": ".__init__()"
+      "community": 0,
+      "norm_label": ".__init__()",
+      "id": "circuit_breaker_base_async_asyncapiclient_init"
     },
     {
       "label": "._verify()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L32",
-      "id": "circuit_breaker_base_async_asyncapiclient_verify",
-      "community": 1,
-      "norm_label": "._verify()"
+      "community": 0,
+      "norm_label": "._verify()",
+      "id": "circuit_breaker_base_async_asyncapiclient_verify"
     },
     {
       "label": "._mutate_and_verify()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L55",
-      "id": "circuit_breaker_base_async_asyncapiclient_mutate_and_verify",
-      "community": 1,
-      "norm_label": "._mutate_and_verify()"
+      "community": 0,
+      "norm_label": "._mutate_and_verify()",
+      "id": "circuit_breaker_base_async_asyncapiclient_mutate_and_verify"
     },
     {
       "label": ".guarded_mutation()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L84",
-      "id": "circuit_breaker_base_async_asyncapiclient_guarded_mutation",
-      "community": 1,
-      "norm_label": ".guarded_mutation()"
+      "community": 0,
+      "norm_label": ".guarded_mutation()",
+      "id": "circuit_breaker_base_async_asyncapiclient_guarded_mutation"
     },
     {
       "label": "Async variant of ApiClient for services running an asyncio event loop.      Iden",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L19",
-      "id": "circuit_breaker_base_async_rationale_19",
-      "community": 1,
-      "norm_label": "async variant of apiclient for services running an asyncio event loop.      iden"
+      "community": 0,
+      "norm_label": "async variant of apiclient for services running an asyncio event loop.      iden",
+      "id": "circuit_breaker_base_async_rationale_19"
     },
     {
       "label": "Async read-back loop with linear backoff.          Returns the number of attempt",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L40",
-      "id": "circuit_breaker_base_async_rationale_40",
-      "community": 1,
-      "norm_label": "async read-back loop with linear backoff.          returns the number of attempt"
+      "community": 0,
+      "norm_label": "async read-back loop with linear backoff.          returns the number of attempt",
+      "id": "circuit_breaker_base_async_rationale_40"
     },
     {
       "label": "Execute async mutation then verify. Canonical async handshake entry point.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L64",
-      "id": "circuit_breaker_base_async_rationale_64",
-      "community": 1,
-      "norm_label": "execute async mutation then verify. canonical async handshake entry point."
+      "community": 0,
+      "norm_label": "execute async mutation then verify. canonical async handshake entry point.",
+      "id": "circuit_breaker_base_async_rationale_64"
     },
     {
       "label": "Async \u00a725 handshake with pre-condition check (ADR-056).          Template Method",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
       "source_location": "L94",
-      "id": "circuit_breaker_base_async_rationale_94",
-      "community": 1,
-      "norm_label": "async \u00a725 handshake with pre-condition check (adr-056).          template method"
+      "community": 0,
+      "norm_label": "async \u00a725 handshake with pre-condition check (adr-056).          template method",
+      "id": "circuit_breaker_base_async_rationale_94"
     },
     {
       "label": "results.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_results_py",
-      "community": 1,
-      "norm_label": "results.py"
+      "community": 0,
+      "norm_label": "results.py",
+      "id": "src_aethon_circuit_breaker_results_py"
     },
     {
       "label": "Skipped",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L16",
-      "id": "circuit_breaker_results_skipped",
-      "community": 1,
-      "norm_label": "skipped"
+      "community": 0,
+      "norm_label": "skipped",
+      "id": "circuit_breaker_results_skipped"
     },
     {
       "label": "Mutated",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L24",
-      "id": "circuit_breaker_results_mutated",
-      "community": 1,
-      "norm_label": "mutated"
+      "community": 0,
+      "norm_label": "mutated",
+      "id": "circuit_breaker_results_mutated"
     },
     {
       "label": "Result types for guarded_mutation (ADR-056).  Skipped means the precondition fai",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L1",
-      "id": "circuit_breaker_results_rationale_1",
-      "community": 1,
-      "norm_label": "result types for guarded_mutation (adr-056).  skipped means the precondition fai"
+      "community": 0,
+      "norm_label": "result types for guarded_mutation (adr-056).  skipped means the precondition fai",
+      "id": "circuit_breaker_results_rationale_1"
     },
     {
       "label": "Precondition failed \u2014 mutation was not attempted.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L17",
-      "id": "circuit_breaker_results_rationale_17",
-      "community": 1,
-      "norm_label": "precondition failed \u2014 mutation was not attempted."
+      "community": 0,
+      "norm_label": "precondition failed \u2014 mutation was not attempted.",
+      "id": "circuit_breaker_results_rationale_17"
     },
     {
       "label": "Mutation succeeded and postcondition verified.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L25",
-      "id": "circuit_breaker_results_rationale_25",
-      "community": 1,
-      "norm_label": "mutation succeeded and postcondition verified."
-    },
-    {
-      "label": "__init__.py",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
-      "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_init_py",
-      "community": 1,
-      "norm_label": "__init__.py"
-    },
-    {
-      "label": "circuit_breaker.py",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_circuit_breaker_py",
-      "community": 1,
-      "norm_label": "circuit_breaker.py"
-    },
-    {
-      "label": "CircuitBreaker",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L31",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker",
-      "community": 4,
-      "norm_label": "circuitbreaker"
-    },
-    {
-      "label": ".__init__()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L49",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker_init",
-      "community": 4,
-      "norm_label": ".__init__()"
-    },
-    {
-      "label": ".is_open()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L71",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker_is_open",
-      "community": 4,
-      "norm_label": ".is_open()"
-    },
-    {
-      "label": ".record_success()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L75",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_success",
-      "community": 4,
-      "norm_label": ".record_success()"
-    },
-    {
-      "label": ".record_failure()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L79",
-      "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_failure",
-      "community": 4,
-      "norm_label": ".record_failure()"
-    },
-    {
-      "label": "state()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L92",
-      "id": "circuit_breaker_circuit_breaker_state",
-      "community": 4,
-      "norm_label": "state()"
-    },
-    {
-      "label": "dependency()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L96",
-      "id": "circuit_breaker_circuit_breaker_dependency",
-      "community": 1,
-      "norm_label": "dependency()"
-    },
-    {
-      "label": "Redis-backed circuit breaker \u2014 replaces in-memory time-window state (ARCH-44-D).",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L1",
-      "id": "circuit_breaker_circuit_breaker_rationale_1",
-      "community": 1,
-      "norm_label": "redis-backed circuit breaker \u2014 replaces in-memory time-window state (arch-44-d)."
-    },
-    {
-      "label": "CLOSED \u2192 OPEN \u2192 CLOSED state machine backed by Redis counters.      CLOSED:  all",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L32",
-      "id": "circuit_breaker_circuit_breaker_rationale_32",
-      "community": 4,
-      "norm_label": "closed \u2192 open \u2192 closed state machine backed by redis counters.      closed:  all"
-    },
-    {
-      "label": "Return True if calls should be rejected (circuit is OPEN).",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L72",
-      "id": "circuit_breaker_circuit_breaker_rationale_72",
-      "community": 4,
-      "norm_label": "return true if calls should be rejected (circuit is open)."
-    },
-    {
-      "label": "Call after a successful mutation+verify cycle.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L76",
-      "id": "circuit_breaker_circuit_breaker_rationale_76",
-      "community": 4,
-      "norm_label": "call after a successful mutation+verify cycle."
-    },
-    {
-      "label": "Call after HandshakeError. Opens circuit if threshold exceeded.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L80",
-      "id": "circuit_breaker_circuit_breaker_rationale_80",
-      "community": 4,
-      "norm_label": "call after handshakeerror. opens circuit if threshold exceeded."
-    },
-    {
-      "label": "exceptions.py",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
-      "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_exceptions_py",
-      "community": 1,
-      "norm_label": "exceptions.py"
-    },
-    {
-      "label": "HandshakeError",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
-      "source_location": "L1",
-      "id": "circuit_breaker_exceptions_handshakeerror",
-      "community": 1,
-      "norm_label": "handshakeerror"
-    },
-    {
-      "label": "RuntimeError",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "id": "runtimeerror",
-      "community": 1,
-      "norm_label": "runtimeerror"
-    },
-    {
-      "label": "CircuitOpenError",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
-      "source_location": "L5",
-      "id": "circuit_breaker_exceptions_circuitopenerror",
-      "community": 1,
-      "norm_label": "circuitopenerror"
-    },
-    {
-      "label": "Raised when a mutation cannot be verified within the retry budget.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
-      "source_location": "L2",
-      "id": "circuit_breaker_exceptions_rationale_2",
-      "community": 1,
-      "norm_label": "raised when a mutation cannot be verified within the retry budget."
-    },
-    {
-      "label": "Raised when the circuit breaker is open \u2014 dependency unavailable.      Subclass",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
-      "source_location": "L6",
-      "id": "circuit_breaker_exceptions_rationale_6",
-      "community": 1,
-      "norm_label": "raised when the circuit breaker is open \u2014 dependency unavailable.      subclass"
-    },
-    {
-      "label": "base.py",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_base_py",
-      "community": 1,
-      "norm_label": "base.py"
-    },
-    {
-      "label": "ApiClient",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L18",
-      "id": "circuit_breaker_base_apiclient",
-      "community": 1,
-      "norm_label": "apiclient"
-    },
-    {
-      "label": ".__init__()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L31",
-      "id": "circuit_breaker_base_apiclient_init",
-      "community": 1,
-      "norm_label": ".__init__()"
-    },
-    {
-      "label": "._verify()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L34",
-      "id": "circuit_breaker_base_apiclient_verify",
-      "community": 1,
-      "norm_label": "._verify()"
-    },
-    {
-      "label": "._mutate_and_verify()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L57",
-      "id": "circuit_breaker_base_apiclient_mutate_and_verify",
-      "community": 1,
-      "norm_label": "._mutate_and_verify()"
-    },
-    {
-      "label": ".guarded_mutation()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L86",
-      "id": "circuit_breaker_base_apiclient_guarded_mutation",
-      "community": 1,
-      "norm_label": ".guarded_mutation()"
-    },
-    {
-      "label": "Base class for all external API clients.      Provides the universal handshake p",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L19",
-      "id": "circuit_breaker_base_rationale_19",
-      "community": 1,
-      "norm_label": "base class for all external api clients.      provides the universal handshake p"
-    },
-    {
-      "label": "Read-back loop with linear backoff.          Returns the number of attempts made",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L42",
-      "id": "circuit_breaker_base_rationale_42",
-      "community": 1,
-      "norm_label": "read-back loop with linear backoff.          returns the number of attempts made"
-    },
-    {
-      "label": "Execute mutation then verify. Canonical handshake entry point.          Checks c",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L66",
-      "id": "circuit_breaker_base_rationale_66",
-      "community": 1,
-      "norm_label": "execute mutation then verify. canonical handshake entry point.          checks c"
-    },
-    {
-      "label": "\u00a725 handshake with pre-condition check (ADR-056).          Template Method: read",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L96",
-      "id": "circuit_breaker_base_rationale_96",
-      "community": 1,
-      "norm_label": "\u00a725 handshake with pre-condition check (adr-056).          template method: read"
-    },
-    {
-      "label": "README.md",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L1",
-      "id": "readme_md",
-      "community": 8,
-      "norm_label": "readme.md"
-    },
-    {
-      "label": "aethon-circuit-breaker",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L1",
-      "id": "circuit_breaker_readme_aethon_circuit_breaker",
-      "community": 8,
-      "norm_label": "aethon-circuit-breaker"
-    },
-    {
-      "label": "Install",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L13",
-      "id": "circuit_breaker_readme_install",
-      "community": 8,
-      "norm_label": "install"
-    },
-    {
-      "label": "code:toml (# pyproject.toml)",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L15",
-      "id": "circuit_breaker_readme_codeblock_1",
-      "community": 8,
-      "norm_label": "code:toml (# pyproject.toml)"
-    },
-    {
-      "label": "Usage",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L25",
-      "id": "circuit_breaker_readme_usage",
-      "community": 8,
-      "norm_label": "usage"
-    },
-    {
-      "label": "code:python (from aethon.circuit_breaker import ApiClient, HandshakeError)",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L27",
-      "id": "circuit_breaker_readme_codeblock_2",
-      "community": 8,
-      "norm_label": "code:python (from aethon.circuit_breaker import apiclient, handshakeerror)"
-    },
-    {
-      "label": "How it works",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L48",
-      "id": "circuit_breaker_readme_how_it_works",
-      "community": 8,
-      "norm_label": "how it works"
-    },
-    {
-      "label": "code:mermaid (sequenceDiagram)",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L50",
-      "id": "circuit_breaker_readme_codeblock_3",
-      "community": 8,
-      "norm_label": "code:mermaid (sequencediagram)"
-    },
-    {
-      "label": "Error handling",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L83",
-      "id": "circuit_breaker_readme_error_handling",
-      "community": 8,
-      "norm_label": "error handling"
-    },
-    {
-      "label": "Configuration",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L95",
-      "id": "circuit_breaker_readme_configuration",
-      "community": 8,
-      "norm_label": "configuration"
-    },
-    {
-      "label": "Knowledge graph",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L116",
-      "id": "circuit_breaker_readme_knowledge_graph",
-      "community": 8,
-      "norm_label": "knowledge graph"
-    },
-    {
-      "label": "References",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L125",
-      "id": "circuit_breaker_readme_references",
-      "community": 8,
-      "norm_label": "references"
-    },
-    {
-      "label": "Dependencies",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L131",
-      "id": "circuit_breaker_readme_dependencies",
-      "community": 8,
-      "norm_label": "dependencies"
-    },
-    {
-      "label": "test_trading_client.py",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L1",
-      "community": 2,
-      "norm_label": "test_trading_client.py",
-      "id": "tests_unit_test_trading_client_py"
-    },
-    {
-      "label": "_client()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L13",
-      "community": 2,
-      "norm_label": "_client()",
-      "id": "unit_test_trading_client_client"
-    },
-    {
-      "label": "test_trading_client_is_not_api_client()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L17",
-      "community": 2,
-      "norm_label": "test_trading_client_is_not_api_client()",
-      "id": "unit_test_trading_client_test_trading_client_is_not_api_client"
-    },
-    {
-      "label": "test_internal_paths_are_api_clients()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L23",
-      "community": 2,
-      "norm_label": "test_internal_paths_are_api_clients()",
-      "id": "unit_test_trading_client_test_internal_paths_are_api_clients"
-    },
-    {
-      "label": "test_each_path_has_own_circuit()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L30",
-      "community": 2,
-      "norm_label": "test_each_path_has_own_circuit()",
-      "id": "unit_test_trading_client_test_each_path_has_own_circuit"
-    },
-    {
-      "label": "test_trading_close_uses_tight_backoff()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L38",
-      "community": 2,
-      "norm_label": "test_trading_close_uses_tight_backoff()",
-      "id": "unit_test_trading_client_test_trading_close_uses_tight_backoff"
-    },
-    {
-      "label": "test_trading_order_uses_tight_backoff()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L51",
-      "community": 2,
-      "norm_label": "test_trading_order_uses_tight_backoff()",
-      "id": "unit_test_trading_client_test_trading_order_uses_tight_backoff"
-    },
-    {
-      "label": "test_close_and_order_circuits_are_independent()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L64",
-      "community": 2,
-      "norm_label": "test_close_and_order_circuits_are_independent()",
-      "id": "unit_test_trading_client_test_close_and_order_circuits_are_independent"
-    },
-    {
-      "label": "test_close_circuit_open_raises()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L74",
-      "community": 2,
-      "norm_label": "test_close_circuit_open_raises()",
-      "id": "unit_test_trading_client_test_close_circuit_open_raises"
-    },
-    {
-      "label": "test_order_circuit_open_does_not_block_close()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L85",
-      "community": 2,
-      "norm_label": "test_order_circuit_open_does_not_block_close()",
-      "id": "unit_test_trading_client_test_order_circuit_open_does_not_block_close"
-    },
-    {
-      "label": "test_guarded_mutation_close_uses_close_circuit()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L101",
-      "community": 2,
-      "norm_label": "test_guarded_mutation_close_uses_close_circuit()",
-      "id": "unit_test_trading_client_test_guarded_mutation_close_uses_close_circuit"
-    },
-    {
-      "label": "test_guarded_mutation_order_uses_order_circuit()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L119",
-      "community": 2,
-      "norm_label": "test_guarded_mutation_order_uses_order_circuit()",
-      "id": "unit_test_trading_client_test_guarded_mutation_order_uses_order_circuit"
-    },
-    {
-      "label": "test_success_records_on_correct_circuit()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L137",
-      "community": 2,
-      "norm_label": "test_success_records_on_correct_circuit()",
-      "id": "unit_test_trading_client_test_success_records_on_correct_circuit"
-    },
-    {
-      "label": "Tests for TradingApiClient \u2014 facade with two circuit-breaker paths.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L1",
-      "community": 2,
-      "norm_label": "tests for tradingapiclient \u2014 facade with two circuit-breaker paths.",
-      "id": "unit_test_trading_client_rationale_1"
-    },
-    {
-      "label": "D2a: TradingApiClient is a facade, not a subclass.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L18",
-      "community": 2,
-      "norm_label": "d2a: tradingapiclient is a facade, not a subclass.",
-      "id": "unit_test_trading_client_rationale_18"
-    },
-    {
-      "label": "Each _TradingPath is a real ApiClient with its own circuit.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L24",
-      "community": 2,
-      "norm_label": "each _tradingpath is a real apiclient with its own circuit.",
-      "id": "unit_test_trading_client_rationale_24"
-    },
-    {
-      "label": "Close and order paths have distinct circuit breakers.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L31",
-      "community": 2,
-      "norm_label": "close and order paths have distinct circuit breakers.",
-      "id": "unit_test_trading_client_rationale_31"
-    },
-    {
-      "label": "A failure on close does not affect the order circuit.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L65",
-      "community": 2,
-      "norm_label": "a failure on close does not affect the order circuit.",
-      "id": "unit_test_trading_client_rationale_65"
-    },
-    {
-      "label": "When close circuit is open, _mutate_and_verify_close raises.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L75",
-      "community": 2,
-      "norm_label": "when close circuit is open, _mutate_and_verify_close raises.",
-      "id": "unit_test_trading_client_rationale_75"
-    },
-    {
-      "label": "When order circuit is open, close path still works.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L86",
-      "community": 2,
-      "norm_label": "when order circuit is open, close path still works.",
-      "id": "unit_test_trading_client_rationale_86"
-    },
-    {
-      "label": "guarded_mutation_close routes through the close circuit breaker.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L102",
-      "community": 2,
-      "norm_label": "guarded_mutation_close routes through the close circuit breaker.",
-      "id": "unit_test_trading_client_rationale_102"
-    },
-    {
-      "label": "guarded_mutation_order routes through the order circuit breaker.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L120",
-      "community": 2,
-      "norm_label": "guarded_mutation_order routes through the order circuit breaker.",
-      "id": "unit_test_trading_client_rationale_120"
-    },
-    {
-      "label": "After successful close, close circuit records success (not order).",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L138",
-      "community": 2,
-      "norm_label": "after successful close, close circuit records success (not order).",
-      "id": "unit_test_trading_client_rationale_138"
-    },
-    {
-      "label": "trading.py",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L1",
-      "community": 1,
-      "norm_label": "trading.py",
-      "id": "src_aethon_circuit_breaker_trading_py"
-    },
-    {
-      "label": "_TradingPath",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L13",
-      "community": 4,
-      "norm_label": "_tradingpath",
-      "id": "circuit_breaker_trading_tradingpath"
-    },
-    {
-      "label": "TradingApiClient",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L17",
-      "community": 2,
-      "norm_label": "tradingapiclient",
-      "id": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "label": ".__init__()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L29",
-      "community": 4,
-      "norm_label": ".__init__()",
-      "id": "circuit_breaker_trading_tradingapiclient_init"
-    },
-    {
-      "label": "._mutate_and_verify_close()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L43",
-      "community": 2,
-      "norm_label": "._mutate_and_verify_close()",
-      "id": "circuit_breaker_trading_tradingapiclient_mutate_and_verify_close"
-    },
-    {
-      "label": "._mutate_and_verify_order()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L50",
-      "community": 2,
-      "norm_label": "._mutate_and_verify_order()",
-      "id": "circuit_breaker_trading_tradingapiclient_mutate_and_verify_order"
-    },
-    {
-      "label": ".guarded_mutation_close()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L57",
-      "community": 2,
-      "norm_label": ".guarded_mutation_close()",
-      "id": "circuit_breaker_trading_tradingapiclient_guarded_mutation_close"
-    },
-    {
-      "label": ".guarded_mutation_order()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L64",
-      "community": 2,
-      "norm_label": ".guarded_mutation_order()",
-      "id": "circuit_breaker_trading_tradingapiclient_guarded_mutation_order"
-    },
-    {
-      "label": "Minimal concrete ApiClient for a single trading circuit.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L14",
-      "community": 4,
-      "norm_label": "minimal concrete apiclient for a single trading circuit.",
-      "id": "circuit_breaker_trading_rationale_14"
-    },
-    {
-      "label": "Facade \u2014 holds two ApiClient instances, one per circuit.      Position close and",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L18",
-      "community": 2,
-      "norm_label": "facade \u2014 holds two apiclient instances, one per circuit.      position close and",
-      "id": "circuit_breaker_trading_rationale_18"
-    },
-    {
-      "label": "Handshake for position close \u2014 tightest circuit breaker (2 failures / 10s).",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L44",
-      "community": 2,
-      "norm_label": "handshake for position close \u2014 tightest circuit breaker (2 failures / 10s).",
-      "id": "circuit_breaker_trading_rationale_44"
-    },
-    {
-      "label": "Handshake for order submit \u2014 fast fill confirmation.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L51",
-      "community": 2,
-      "norm_label": "handshake for order submit \u2014 fast fill confirmation.",
-      "id": "circuit_breaker_trading_rationale_51"
-    },
-    {
-      "label": "\u00a725 guarded handshake for position close path.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L58",
-      "community": 2,
-      "norm_label": "\u00a725 guarded handshake for position close path.",
-      "id": "circuit_breaker_trading_rationale_58"
-    },
-    {
-      "label": "\u00a725 guarded handshake for order submit path.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L65",
-      "community": 2,
-      "norm_label": "\u00a725 guarded handshake for order submit path.",
-      "id": "circuit_breaker_trading_rationale_65"
+      "community": 0,
+      "norm_label": "mutation succeeded and postcondition verified.",
+      "id": "circuit_breaker_results_rationale_25"
     },
     {
       "label": "__init__.py",
@@ -1665,376 +954,7 @@
       "source_location": "L1",
       "community": 0,
       "norm_label": "__init__.py",
-      "id": "init"
-    },
-    {
-      "label": "test_record.py",
-      "file_type": "code",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L1",
-      "community": 12,
-      "norm_label": "test_record.py",
-      "id": "test_record"
-    },
-    {
-      "label": "test_record_valid()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L9",
-      "community": 12,
-      "norm_label": "test_record_valid()",
-      "id": "test_record_test_record_valid"
-    },
-    {
-      "label": "test_record_retried_ok()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L23",
-      "community": 12,
-      "norm_label": "test_record_retried_ok()",
-      "id": "test_record_test_record_retried_ok"
-    },
-    {
-      "label": "test_record_invalid_outcome()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L37",
-      "community": 12,
-      "norm_label": "test_record_invalid_outcome()",
-      "id": "test_record_test_record_invalid_outcome"
-    },
-    {
-      "label": "test_record_circuit_open()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L50",
-      "community": 12,
-      "norm_label": "test_record_circuit_open()",
-      "id": "test_record_test_record_circuit_open"
-    },
-    {
-      "label": "Tests for HandshakeRecord schema validation.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L1",
-      "community": 12,
-      "norm_label": "tests for handshakerecord schema validation.",
-      "id": "test_record_rationale_1"
-    },
-    {
-      "label": "test_circuit_breaker.py",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L1",
-      "community": 10,
-      "norm_label": "test_circuit_breaker.py",
-      "id": "test_circuit_breaker"
-    },
-    {
-      "label": "_cb()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L10",
-      "community": 10,
-      "norm_label": "_cb()",
-      "id": "test_circuit_breaker_cb"
-    },
-    {
-      "label": "_ConcreteClient",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L19",
-      "community": 10,
-      "norm_label": "_concreteclient",
-      "id": "test_circuit_breaker_concreteclient"
-    },
-    {
-      "label": "test_circuit_starts_closed()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L23",
-      "community": 10,
-      "norm_label": "test_circuit_starts_closed()",
-      "id": "test_circuit_breaker_test_circuit_starts_closed"
-    },
-    {
-      "label": "test_circuit_opens_after_threshold()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L29",
-      "community": 10,
-      "norm_label": "test_circuit_opens_after_threshold()",
-      "id": "test_circuit_breaker_test_circuit_opens_after_threshold"
-    },
-    {
-      "label": "test_circuit_closed_after_success()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L39",
-      "community": 10,
-      "norm_label": "test_circuit_closed_after_success()",
-      "id": "test_circuit_breaker_test_circuit_closed_after_success"
-    },
-    {
-      "label": "test_circuit_half_open_after_cooldown()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L49",
-      "community": 10,
-      "norm_label": "test_circuit_half_open_after_cooldown()",
-      "id": "test_circuit_breaker_test_circuit_half_open_after_cooldown"
-    },
-    {
-      "label": "test_circuit_open_raises_immediately()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L60",
-      "community": 10,
-      "norm_label": "test_circuit_open_raises_immediately()",
-      "id": "test_circuit_breaker_test_circuit_open_raises_immediately"
-    },
-    {
-      "label": "test_circuit_records_failure_on_handshake_error()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L75",
-      "community": 10,
-      "norm_label": "test_circuit_records_failure_on_handshake_error()",
-      "id": "test_circuit_breaker_test_circuit_records_failure_on_handshake_error"
-    },
-    {
-      "label": "test_circuit_records_success_on_ok()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L89",
-      "community": 10,
-      "norm_label": "test_circuit_records_success_on_ok()",
-      "id": "test_circuit_breaker_test_circuit_records_success_on_ok"
-    },
-    {
-      "label": "test_failures_outside_window_do_not_count()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L103",
-      "community": 10,
-      "norm_label": "test_failures_outside_window_do_not_count()",
-      "id": "test_circuit_breaker_test_failures_outside_window_do_not_count"
-    },
-    {
-      "label": "Tests for CircuitBreaker state machine.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L1",
-      "community": 10,
-      "norm_label": "tests for circuitbreaker state machine.",
-      "id": "test_circuit_breaker_rationale_1"
-    },
-    {
-      "label": "test_verify.py",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L1",
-      "community": 9,
-      "norm_label": "test_verify.py",
-      "id": "test_verify"
-    },
-    {
-      "label": "_ConcreteClient",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L10",
-      "community": 9,
-      "norm_label": "_concreteclient",
-      "id": "test_verify_concreteclient"
-    },
-    {
-      "label": "_client()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L14",
-      "community": 9,
-      "norm_label": "_client()",
-      "id": "test_verify_client"
-    },
-    {
-      "label": "test_verify_succeeds_first_attempt()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L18",
-      "community": 9,
-      "norm_label": "test_verify_succeeds_first_attempt()",
-      "id": "test_verify_test_verify_succeeds_first_attempt"
-    },
-    {
-      "label": "test_verify_succeeds_on_retry()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L26",
-      "community": 9,
-      "norm_label": "test_verify_succeeds_on_retry()",
-      "id": "test_verify_test_verify_succeeds_on_retry"
-    },
-    {
-      "label": "test_verify_raises_after_exhaustion()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L36",
-      "community": 9,
-      "norm_label": "test_verify_raises_after_exhaustion()",
-      "id": "test_verify_test_verify_raises_after_exhaustion"
-    },
-    {
-      "label": "test_verify_linear_backoff()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L44",
-      "community": 9,
-      "norm_label": "test_verify_linear_backoff()",
-      "id": "test_verify_test_verify_linear_backoff"
-    },
-    {
-      "label": "test_mutate_and_verify_calls_mutate_then_verify()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L52",
-      "community": 9,
-      "norm_label": "test_mutate_and_verify_calls_mutate_then_verify()",
-      "id": "test_verify_test_mutate_and_verify_calls_mutate_then_verify"
-    },
-    {
-      "label": "test_mutate_and_verify_raises_on_failure()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L61",
-      "community": 9,
-      "norm_label": "test_mutate_and_verify_raises_on_failure()",
-      "id": "test_verify_test_mutate_and_verify_raises_on_failure"
-    },
-    {
-      "label": "Tests for ApiClient._verify and _mutate_and_verify.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L1",
-      "community": 9,
-      "norm_label": "tests for apiclient._verify and _mutate_and_verify.",
-      "id": "test_verify_rationale_1"
-    },
-    {
-      "label": "Minimal concrete subclass for testing.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L11",
-      "community": 9,
-      "norm_label": "minimal concrete subclass for testing.",
-      "id": "test_verify_rationale_11"
-    },
-    {
-      "label": "test_trading_client.py",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L1",
-      "community": 13,
-      "norm_label": "test_trading_client.py",
-      "id": "test_trading_client"
-    },
-    {
-      "label": "test_trading_client_uses_tight_backoff()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L10",
-      "community": 13,
-      "norm_label": "test_trading_client_uses_tight_backoff()",
-      "id": "test_trading_client_test_trading_client_uses_tight_backoff"
-    },
-    {
-      "label": "test_trading_close_uses_separate_circuit()",
-      "file_type": "code",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L24",
-      "community": 13,
-      "norm_label": "test_trading_close_uses_separate_circuit()",
-      "id": "test_trading_client_test_trading_close_uses_separate_circuit"
-    },
-    {
-      "label": "Tests for TradingApiClient \u2014 tighter defaults.",
-      "file_type": "rationale",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L1",
-      "community": 13,
-      "norm_label": "tests for tradingapiclient \u2014 tighter defaults.",
-      "id": "test_trading_client_rationale_1"
-    },
-    {
-      "label": "trading.py",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L1",
-      "community": 0,
-      "norm_label": "trading.py",
-      "id": "trading"
-    },
-    {
-      "label": "TradingApiClient",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L24",
-      "community": 0,
-      "norm_label": "tradingapiclient",
-      "id": "trading_tradingapiclient"
-    },
-    {
-      "label": ".__init__()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L32",
-      "community": 0,
-      "norm_label": ".__init__()",
-      "id": "trading_tradingapiclient_init"
-    },
-    {
-      "label": "._mutate_and_verify_close()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L35",
-      "community": 0,
-      "norm_label": "._mutate_and_verify_close()",
-      "id": "trading_tradingapiclient_mutate_and_verify_close"
-    },
-    {
-      "label": "._mutate_and_verify_order()",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L44",
-      "community": 0,
-      "norm_label": "._mutate_and_verify_order()",
-      "id": "trading_tradingapiclient_mutate_and_verify_order"
-    },
-    {
-      "label": "ApiClient subclass with tight defaults for latency-sensitive trading paths.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L25",
-      "community": 0,
-      "norm_label": "apiclient subclass with tight defaults for latency-sensitive trading paths.",
-      "id": "trading_rationale_25"
-    },
-    {
-      "label": "Handshake for position close \u2014 tightest circuit breaker (2 failures / 10s).",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L36",
-      "community": 0,
-      "norm_label": "handshake for position close \u2014 tightest circuit breaker (2 failures / 10s).",
-      "id": "trading_rationale_36"
-    },
-    {
-      "label": "Handshake for order submit \u2014 fast fill confirmation.",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L45",
-      "community": 0,
-      "norm_label": "handshake for order submit \u2014 fast fill confirmation.",
-      "id": "trading_rationale_45"
+      "id": "src_aethon_circuit_breaker_init_py"
     },
     {
       "label": "circuit_breaker.py",
@@ -2043,151 +963,115 @@
       "source_location": "L1",
       "community": 0,
       "norm_label": "circuit_breaker.py",
-      "id": "circuit_breaker"
-    },
-    {
-      "label": "_State",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L5",
-      "community": 0,
-      "norm_label": "_state",
-      "id": "circuit_breaker_state"
-    },
-    {
-      "label": "Enum",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "community": 0,
-      "norm_label": "enum",
-      "id": "enum"
+      "id": "src_aethon_circuit_breaker_circuit_breaker_py"
     },
     {
       "label": "CircuitBreaker",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L11",
-      "community": 0,
+      "source_location": "L31",
+      "community": 3,
       "norm_label": "circuitbreaker",
-      "id": "circuit_breaker_circuitbreaker"
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L25",
-      "community": 0,
+      "source_location": "L49",
+      "community": 3,
       "norm_label": ".__init__()",
-      "id": "circuit_breaker_circuitbreaker_init"
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker_init"
     },
     {
       "label": ".is_open()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L40",
-      "community": 0,
+      "source_location": "L71",
+      "community": 3,
       "norm_label": ".is_open()",
-      "id": "circuit_breaker_circuitbreaker_is_open"
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker_is_open"
     },
     {
       "label": ".record_success()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L49",
-      "community": 0,
+      "source_location": "L75",
+      "community": 3,
       "norm_label": ".record_success()",
-      "id": "circuit_breaker_circuitbreaker_record_success"
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_success"
     },
     {
       "label": ".record_failure()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L55",
-      "community": 0,
+      "source_location": "L79",
+      "community": 3,
       "norm_label": ".record_failure()",
-      "id": "circuit_breaker_circuitbreaker_record_failure"
+      "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_failure"
+    },
+    {
+      "label": "state()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L92",
+      "community": 3,
+      "norm_label": "state()",
+      "id": "circuit_breaker_circuit_breaker_state"
     },
     {
       "label": "dependency()",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L69",
+      "source_location": "L96",
       "community": 0,
       "norm_label": "dependency()",
-      "id": "circuit_breaker_dependency"
+      "id": "circuit_breaker_circuit_breaker_dependency"
     },
     {
-      "label": "CLOSED \u2192 OPEN \u2192 HALF-OPEN state machine.      CLOSED:    all calls allowed; fail",
+      "label": "Redis-backed circuit breaker \u2014 replaces in-memory time-window state (ARCH-44-D).",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L12",
+      "source_location": "L1",
       "community": 0,
-      "norm_label": "closed \u2192 open \u2192 half-open state machine.      closed:    all calls allowed; fail",
-      "id": "circuit_breaker_rationale_12"
+      "norm_label": "redis-backed circuit breaker \u2014 replaces in-memory time-window state (arch-44-d).",
+      "id": "circuit_breaker_circuit_breaker_rationale_1"
+    },
+    {
+      "label": "CLOSED \u2192 OPEN \u2192 CLOSED state machine backed by Redis counters.      CLOSED:  all",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L32",
+      "community": 3,
+      "norm_label": "closed \u2192 open \u2192 closed state machine backed by redis counters.      closed:  all",
+      "id": "circuit_breaker_circuit_breaker_rationale_32"
     },
     {
       "label": "Return True if calls should be rejected (circuit is OPEN).",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L41",
-      "community": 0,
+      "source_location": "L72",
+      "community": 3,
       "norm_label": "return true if calls should be rejected (circuit is open).",
-      "id": "circuit_breaker_rationale_41"
+      "id": "circuit_breaker_circuit_breaker_rationale_72"
     },
     {
       "label": "Call after a successful mutation+verify cycle.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L50",
-      "community": 0,
+      "source_location": "L76",
+      "community": 3,
       "norm_label": "call after a successful mutation+verify cycle.",
-      "id": "circuit_breaker_rationale_50"
+      "id": "circuit_breaker_circuit_breaker_rationale_76"
     },
     {
       "label": "Call after HandshakeError. Opens circuit if threshold exceeded.",
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
-      "source_location": "L56",
-      "community": 0,
+      "source_location": "L80",
+      "community": 3,
       "norm_label": "call after handshakeerror. opens circuit if threshold exceeded.",
-      "id": "circuit_breaker_rationale_56"
-    },
-    {
-      "label": "record.py",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/record.py",
-      "source_location": "L1",
-      "community": 0,
-      "norm_label": "record.py",
-      "id": "record"
-    },
-    {
-      "label": "HandshakeRecord",
-      "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/record.py",
-      "source_location": "L8",
-      "community": 0,
-      "norm_label": "handshakerecord",
-      "id": "record_handshakerecord"
-    },
-    {
-      "label": "BaseModel",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "community": 0,
-      "norm_label": "basemodel",
-      "id": "basemodel"
-    },
-    {
-      "label": "Audit record emitted by ApiClient._mutate_and_verify() on every mutation attempt",
-      "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/record.py",
-      "source_location": "L9",
-      "community": 0,
-      "norm_label": "audit record emitted by apiclient._mutate_and_verify() on every mutation attempt",
-      "id": "record_rationale_9"
+      "id": "circuit_breaker_circuit_breaker_rationale_80"
     },
     {
       "label": "exceptions.py",
@@ -2196,7 +1080,7 @@
       "source_location": "L1",
       "community": 0,
       "norm_label": "exceptions.py",
-      "id": "exceptions"
+      "id": "src_aethon_circuit_breaker_exceptions_py"
     },
     {
       "label": "HandshakeError",
@@ -2205,7 +1089,16 @@
       "source_location": "L1",
       "community": 0,
       "norm_label": "handshakeerror",
-      "id": "exceptions_handshakeerror"
+      "id": "circuit_breaker_exceptions_handshakeerror"
+    },
+    {
+      "label": "RuntimeError",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "community": 0,
+      "norm_label": "runtimeerror",
+      "id": "runtimeerror"
     },
     {
       "label": "CircuitOpenError",
@@ -2214,7 +1107,7 @@
       "source_location": "L5",
       "community": 0,
       "norm_label": "circuitopenerror",
-      "id": "exceptions_circuitopenerror"
+      "id": "circuit_breaker_exceptions_circuitopenerror"
     },
     {
       "label": "Raised when a mutation cannot be verified within the retry budget.",
@@ -2223,7 +1116,7 @@
       "source_location": "L2",
       "community": 0,
       "norm_label": "raised when a mutation cannot be verified within the retry budget.",
-      "id": "exceptions_rationale_2"
+      "id": "circuit_breaker_exceptions_rationale_2"
     },
     {
       "label": "Raised when the circuit breaker is open \u2014 dependency unavailable.      Subclass",
@@ -2232,7 +1125,7 @@
       "source_location": "L6",
       "community": 0,
       "norm_label": "raised when the circuit breaker is open \u2014 dependency unavailable.      subclass",
-      "id": "exceptions_rationale_6"
+      "id": "circuit_breaker_exceptions_rationale_6"
     },
     {
       "label": "base.py",
@@ -2241,6 +1134,861 @@
       "source_location": "L1",
       "community": 0,
       "norm_label": "base.py",
+      "id": "src_aethon_circuit_breaker_base_py"
+    },
+    {
+      "label": "ApiClient",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L18",
+      "community": 0,
+      "norm_label": "apiclient",
+      "id": "circuit_breaker_base_apiclient"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L31",
+      "community": 0,
+      "norm_label": ".__init__()",
+      "id": "circuit_breaker_base_apiclient_init"
+    },
+    {
+      "label": "._verify()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L34",
+      "community": 0,
+      "norm_label": "._verify()",
+      "id": "circuit_breaker_base_apiclient_verify"
+    },
+    {
+      "label": "._mutate_and_verify()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L57",
+      "community": 0,
+      "norm_label": "._mutate_and_verify()",
+      "id": "circuit_breaker_base_apiclient_mutate_and_verify"
+    },
+    {
+      "label": ".guarded_mutation()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L86",
+      "community": 0,
+      "norm_label": ".guarded_mutation()",
+      "id": "circuit_breaker_base_apiclient_guarded_mutation"
+    },
+    {
+      "label": "Base class for all external API clients.      Provides the universal handshake p",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L19",
+      "community": 0,
+      "norm_label": "base class for all external api clients.      provides the universal handshake p",
+      "id": "circuit_breaker_base_rationale_19"
+    },
+    {
+      "label": "Read-back loop with linear backoff.          Returns the number of attempts made",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L42",
+      "community": 0,
+      "norm_label": "read-back loop with linear backoff.          returns the number of attempts made",
+      "id": "circuit_breaker_base_rationale_42"
+    },
+    {
+      "label": "Execute mutation then verify. Canonical handshake entry point.          Checks c",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L66",
+      "community": 0,
+      "norm_label": "execute mutation then verify. canonical handshake entry point.          checks c",
+      "id": "circuit_breaker_base_rationale_66"
+    },
+    {
+      "label": "\u00a725 handshake with pre-condition check (ADR-056).          Template Method: read",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L96",
+      "community": 0,
+      "norm_label": "\u00a725 handshake with pre-condition check (adr-056).          template method: read",
+      "id": "circuit_breaker_base_rationale_96"
+    },
+    {
+      "label": "CHANGELOG.md",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "community": 1,
+      "norm_label": "changelog.md",
+      "id": "changelog_md"
+    },
+    {
+      "label": "Changelog",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "community": 1,
+      "norm_label": "changelog",
+      "id": "circuit_breaker_changelog_changelog"
+    },
+    {
+      "label": "[Unreleased]",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L8",
+      "community": 1,
+      "norm_label": "[unreleased]",
+      "id": "circuit_breaker_changelog_unreleased"
+    },
+    {
+      "label": "Fixed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L10",
+      "community": 1,
+      "norm_label": "fixed",
+      "id": "circuit_breaker_changelog_fixed"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L14",
+      "community": 1,
+      "norm_label": "changed",
+      "id": "circuit_breaker_changelog_changed"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L17",
+      "community": 1,
+      "norm_label": "added",
+      "id": "circuit_breaker_changelog_added"
+    },
+    {
+      "label": "[3.0.0] - 2026-06-04",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L21",
+      "community": 1,
+      "norm_label": "[3.0.0] - 2026-06-04",
+      "id": "circuit_breaker_changelog_3_0_0_2026_06_04"
+    },
+    {
+      "label": "Removed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L23",
+      "community": 1,
+      "norm_label": "removed",
+      "id": "circuit_breaker_changelog_removed"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L26",
+      "community": 1,
+      "norm_label": "changed",
+      "id": "circuit_breaker_changelog_changed_26"
+    },
+    {
+      "label": "[2.2.0] - 2026-06-04",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L30",
+      "community": 1,
+      "norm_label": "[2.2.0] - 2026-06-04",
+      "id": "circuit_breaker_changelog_2_2_0_2026_06_04"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L32",
+      "community": 1,
+      "norm_label": "added",
+      "id": "circuit_breaker_changelog_added_32"
+    },
+    {
+      "label": "Fixed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L36",
+      "community": 1,
+      "norm_label": "fixed",
+      "id": "circuit_breaker_changelog_fixed_36"
+    },
+    {
+      "label": "Removed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L40",
+      "community": 1,
+      "norm_label": "removed",
+      "id": "circuit_breaker_changelog_removed_40"
+    },
+    {
+      "label": "[2.1.0] - 2026-05-26",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L44",
+      "community": 1,
+      "norm_label": "[2.1.0] - 2026-05-26",
+      "id": "circuit_breaker_changelog_2_1_0_2026_05_26"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L46",
+      "community": 1,
+      "norm_label": "added",
+      "id": "circuit_breaker_changelog_added_46"
+    },
+    {
+      "label": "[2.0.2] - 2026-05-17",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L50",
+      "community": 1,
+      "norm_label": "[2.0.2] - 2026-05-17",
+      "id": "circuit_breaker_changelog_2_0_2_2026_05_17"
+    },
+    {
+      "label": "Fixed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L52",
+      "community": 1,
+      "norm_label": "fixed",
+      "id": "circuit_breaker_changelog_fixed_52"
+    },
+    {
+      "label": "[2.0.1] - 2026-05-11",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L55",
+      "community": 1,
+      "norm_label": "[2.0.1] - 2026-05-11",
+      "id": "circuit_breaker_changelog_2_0_1_2026_05_11"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L57",
+      "community": 1,
+      "norm_label": "added",
+      "id": "circuit_breaker_changelog_added_57"
+    },
+    {
+      "label": "[2.0.0] - 2026-05-10",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L60",
+      "community": 1,
+      "norm_label": "[2.0.0] - 2026-05-10",
+      "id": "circuit_breaker_changelog_2_0_0_2026_05_10"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L62",
+      "community": 1,
+      "norm_label": "changed",
+      "id": "circuit_breaker_changelog_changed_62"
+    },
+    {
+      "label": "[1.1.3] - 2026-05-10",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L66",
+      "community": 1,
+      "norm_label": "[1.1.3] - 2026-05-10",
+      "id": "circuit_breaker_changelog_1_1_3_2026_05_10"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L68",
+      "community": 1,
+      "norm_label": "changed",
+      "id": "circuit_breaker_changelog_changed_68"
+    },
+    {
+      "label": "[1.1.2] - 2026-05-06",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L71",
+      "community": 1,
+      "norm_label": "[1.1.2] - 2026-05-06",
+      "id": "circuit_breaker_changelog_1_1_2_2026_05_06"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L73",
+      "community": 1,
+      "norm_label": "changed",
+      "id": "circuit_breaker_changelog_changed_73"
+    },
+    {
+      "label": "[1.1.0] - 2026-05-04",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L76",
+      "community": 1,
+      "norm_label": "[1.1.0] - 2026-05-04",
+      "id": "circuit_breaker_changelog_1_1_0_2026_05_04"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L78",
+      "community": 1,
+      "norm_label": "added",
+      "id": "circuit_breaker_changelog_added_78"
+    },
+    {
+      "label": "[1.0.0] - 2026-05-04",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L81",
+      "community": 1,
+      "norm_label": "[1.0.0] - 2026-05-04",
+      "id": "circuit_breaker_changelog_1_0_0_2026_05_04"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L83",
+      "community": 1,
+      "norm_label": "added",
+      "id": "circuit_breaker_changelog_added_83"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "community": 7,
+      "norm_label": "readme.md",
+      "id": "readme_md"
+    },
+    {
+      "label": "aethon-circuit-breaker",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "community": 7,
+      "norm_label": "aethon-circuit-breaker",
+      "id": "circuit_breaker_readme_aethon_circuit_breaker"
+    },
+    {
+      "label": "Install",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "community": 7,
+      "norm_label": "install",
+      "id": "circuit_breaker_readme_install"
+    },
+    {
+      "label": "code:toml (# pyproject.toml)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "community": 7,
+      "norm_label": "code:toml (# pyproject.toml)",
+      "id": "circuit_breaker_readme_codeblock_1"
+    },
+    {
+      "label": "Usage",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L24",
+      "community": 7,
+      "norm_label": "usage",
+      "id": "circuit_breaker_readme_usage"
+    },
+    {
+      "label": "code:python (from aethon.circuit_breaker import ApiClient, HandshakeError)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L26",
+      "community": 7,
+      "norm_label": "code:python (from aethon.circuit_breaker import apiclient, handshakeerror)",
+      "id": "circuit_breaker_readme_codeblock_2"
+    },
+    {
+      "label": "How it works",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L47",
+      "community": 7,
+      "norm_label": "how it works",
+      "id": "circuit_breaker_readme_how_it_works"
+    },
+    {
+      "label": "code:mermaid (sequenceDiagram)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "community": 7,
+      "norm_label": "code:mermaid (sequencediagram)",
+      "id": "circuit_breaker_readme_codeblock_3"
+    },
+    {
+      "label": "Error handling",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L82",
+      "community": 7,
+      "norm_label": "error handling",
+      "id": "circuit_breaker_readme_error_handling"
+    },
+    {
+      "label": "Configuration",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L94",
+      "community": 7,
+      "norm_label": "configuration",
+      "id": "circuit_breaker_readme_configuration"
+    },
+    {
+      "label": "Knowledge graph",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L113",
+      "community": 7,
+      "norm_label": "knowledge graph",
+      "id": "circuit_breaker_readme_knowledge_graph"
+    },
+    {
+      "label": "References",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L122",
+      "community": 7,
+      "norm_label": "references",
+      "id": "circuit_breaker_readme_references"
+    },
+    {
+      "label": "Dependencies",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L128",
+      "community": 7,
+      "norm_label": "dependencies",
+      "id": "circuit_breaker_readme_dependencies"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "__init__.py",
+      "id": "init"
+    },
+    {
+      "label": "test_circuit_breaker.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L1",
+      "community": 9,
+      "norm_label": "test_circuit_breaker.py",
+      "id": "test_circuit_breaker"
+    },
+    {
+      "label": "_cb()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L10",
+      "community": 9,
+      "norm_label": "_cb()",
+      "id": "test_circuit_breaker_cb"
+    },
+    {
+      "label": "_ConcreteClient",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L19",
+      "community": 9,
+      "norm_label": "_concreteclient",
+      "id": "test_circuit_breaker_concreteclient"
+    },
+    {
+      "label": "test_circuit_starts_closed()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L23",
+      "community": 9,
+      "norm_label": "test_circuit_starts_closed()",
+      "id": "test_circuit_breaker_test_circuit_starts_closed"
+    },
+    {
+      "label": "test_circuit_opens_after_threshold()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L29",
+      "community": 9,
+      "norm_label": "test_circuit_opens_after_threshold()",
+      "id": "test_circuit_breaker_test_circuit_opens_after_threshold"
+    },
+    {
+      "label": "test_circuit_closed_after_success()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L39",
+      "community": 9,
+      "norm_label": "test_circuit_closed_after_success()",
+      "id": "test_circuit_breaker_test_circuit_closed_after_success"
+    },
+    {
+      "label": "test_circuit_half_open_after_cooldown()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L49",
+      "community": 9,
+      "norm_label": "test_circuit_half_open_after_cooldown()",
+      "id": "test_circuit_breaker_test_circuit_half_open_after_cooldown"
+    },
+    {
+      "label": "test_circuit_open_raises_immediately()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L60",
+      "community": 9,
+      "norm_label": "test_circuit_open_raises_immediately()",
+      "id": "test_circuit_breaker_test_circuit_open_raises_immediately"
+    },
+    {
+      "label": "test_circuit_records_failure_on_handshake_error()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L75",
+      "community": 9,
+      "norm_label": "test_circuit_records_failure_on_handshake_error()",
+      "id": "test_circuit_breaker_test_circuit_records_failure_on_handshake_error"
+    },
+    {
+      "label": "test_circuit_records_success_on_ok()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L89",
+      "community": 9,
+      "norm_label": "test_circuit_records_success_on_ok()",
+      "id": "test_circuit_breaker_test_circuit_records_success_on_ok"
+    },
+    {
+      "label": "test_failures_outside_window_do_not_count()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L103",
+      "community": 9,
+      "norm_label": "test_failures_outside_window_do_not_count()",
+      "id": "test_circuit_breaker_test_failures_outside_window_do_not_count"
+    },
+    {
+      "label": "Tests for CircuitBreaker state machine.",
+      "file_type": "rationale",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L1",
+      "community": 9,
+      "norm_label": "tests for circuitbreaker state machine.",
+      "id": "test_circuit_breaker_rationale_1"
+    },
+    {
+      "label": "test_verify.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L1",
+      "community": 10,
+      "norm_label": "test_verify.py",
+      "id": "test_verify"
+    },
+    {
+      "label": "_ConcreteClient",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L10",
+      "community": 10,
+      "norm_label": "_concreteclient",
+      "id": "test_verify_concreteclient"
+    },
+    {
+      "label": "_client()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L14",
+      "community": 10,
+      "norm_label": "_client()",
+      "id": "test_verify_client"
+    },
+    {
+      "label": "test_verify_succeeds_first_attempt()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L18",
+      "community": 10,
+      "norm_label": "test_verify_succeeds_first_attempt()",
+      "id": "test_verify_test_verify_succeeds_first_attempt"
+    },
+    {
+      "label": "test_verify_succeeds_on_retry()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L26",
+      "community": 10,
+      "norm_label": "test_verify_succeeds_on_retry()",
+      "id": "test_verify_test_verify_succeeds_on_retry"
+    },
+    {
+      "label": "test_verify_raises_after_exhaustion()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L36",
+      "community": 10,
+      "norm_label": "test_verify_raises_after_exhaustion()",
+      "id": "test_verify_test_verify_raises_after_exhaustion"
+    },
+    {
+      "label": "test_verify_linear_backoff()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L44",
+      "community": 10,
+      "norm_label": "test_verify_linear_backoff()",
+      "id": "test_verify_test_verify_linear_backoff"
+    },
+    {
+      "label": "test_mutate_and_verify_calls_mutate_then_verify()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L52",
+      "community": 10,
+      "norm_label": "test_mutate_and_verify_calls_mutate_then_verify()",
+      "id": "test_verify_test_mutate_and_verify_calls_mutate_then_verify"
+    },
+    {
+      "label": "test_mutate_and_verify_raises_on_failure()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L61",
+      "community": 10,
+      "norm_label": "test_mutate_and_verify_raises_on_failure()",
+      "id": "test_verify_test_mutate_and_verify_raises_on_failure"
+    },
+    {
+      "label": "Tests for ApiClient._verify and _mutate_and_verify.",
+      "file_type": "rationale",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L1",
+      "community": 10,
+      "norm_label": "tests for apiclient._verify and _mutate_and_verify.",
+      "id": "test_verify_rationale_1"
+    },
+    {
+      "label": "Minimal concrete subclass for testing.",
+      "file_type": "rationale",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L11",
+      "community": 10,
+      "norm_label": "minimal concrete subclass for testing.",
+      "id": "test_verify_rationale_11"
+    },
+    {
+      "label": "circuit_breaker.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "circuit_breaker.py",
+      "id": "circuit_breaker"
+    },
+    {
+      "label": "_State",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L5",
+      "community": 2,
+      "norm_label": "_state",
+      "id": "circuit_breaker_state"
+    },
+    {
+      "label": "Enum",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "community": 2,
+      "norm_label": "enum",
+      "id": "enum"
+    },
+    {
+      "label": "CircuitBreaker",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L11",
+      "community": 2,
+      "norm_label": "circuitbreaker",
+      "id": "circuit_breaker_circuitbreaker"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L25",
+      "community": 2,
+      "norm_label": ".__init__()",
+      "id": "circuit_breaker_circuitbreaker_init"
+    },
+    {
+      "label": ".is_open()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L40",
+      "community": 2,
+      "norm_label": ".is_open()",
+      "id": "circuit_breaker_circuitbreaker_is_open"
+    },
+    {
+      "label": ".record_success()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L49",
+      "community": 2,
+      "norm_label": ".record_success()",
+      "id": "circuit_breaker_circuitbreaker_record_success"
+    },
+    {
+      "label": ".record_failure()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L55",
+      "community": 2,
+      "norm_label": ".record_failure()",
+      "id": "circuit_breaker_circuitbreaker_record_failure"
+    },
+    {
+      "label": "dependency()",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L69",
+      "community": 2,
+      "norm_label": "dependency()",
+      "id": "circuit_breaker_dependency"
+    },
+    {
+      "label": "CLOSED \u2192 OPEN \u2192 HALF-OPEN state machine.      CLOSED:    all calls allowed; fail",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L12",
+      "community": 2,
+      "norm_label": "closed \u2192 open \u2192 half-open state machine.      closed:    all calls allowed; fail",
+      "id": "circuit_breaker_rationale_12"
+    },
+    {
+      "label": "Return True if calls should be rejected (circuit is OPEN).",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L41",
+      "community": 2,
+      "norm_label": "return true if calls should be rejected (circuit is open).",
+      "id": "circuit_breaker_rationale_41"
+    },
+    {
+      "label": "Call after a successful mutation+verify cycle.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L50",
+      "community": 2,
+      "norm_label": "call after a successful mutation+verify cycle.",
+      "id": "circuit_breaker_rationale_50"
+    },
+    {
+      "label": "Call after HandshakeError. Opens circuit if threshold exceeded.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L56",
+      "community": 2,
+      "norm_label": "call after handshakeerror. opens circuit if threshold exceeded.",
+      "id": "circuit_breaker_rationale_56"
+    },
+    {
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "community": 15,
+      "norm_label": "basemodel",
+      "id": "basemodel"
+    },
+    {
+      "label": "exceptions.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "exceptions.py",
+      "id": "exceptions"
+    },
+    {
+      "label": "HandshakeError",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "handshakeerror",
+      "id": "exceptions_handshakeerror"
+    },
+    {
+      "label": "CircuitOpenError",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L5",
+      "community": 2,
+      "norm_label": "circuitopenerror",
+      "id": "exceptions_circuitopenerror"
+    },
+    {
+      "label": "Raised when a mutation cannot be verified within the retry budget.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L2",
+      "community": 2,
+      "norm_label": "raised when a mutation cannot be verified within the retry budget.",
+      "id": "exceptions_rationale_2"
+    },
+    {
+      "label": "Raised when the circuit breaker is open \u2014 dependency unavailable.      Subclass",
+      "file_type": "rationale",
+      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L6",
+      "community": 2,
+      "norm_label": "raised when the circuit breaker is open \u2014 dependency unavailable.      subclass",
+      "id": "exceptions_rationale_6"
+    },
+    {
+      "label": "base.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "base.py",
       "id": "base"
     },
     {
@@ -2248,7 +1996,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L17",
-      "community": 0,
+      "community": 2,
       "norm_label": "apiclient",
       "id": "base_apiclient"
     },
@@ -2257,7 +2005,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L30",
-      "community": 0,
+      "community": 2,
       "norm_label": ".__init__()",
       "id": "base_apiclient_init"
     },
@@ -2266,7 +2014,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L33",
-      "community": 0,
+      "community": 2,
       "norm_label": "._verify()",
       "id": "base_apiclient_verify"
     },
@@ -2275,7 +2023,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L56",
-      "community": 0,
+      "community": 2,
       "norm_label": "._mutate_and_verify()",
       "id": "base_apiclient_mutate_and_verify"
     },
@@ -2284,7 +2032,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L18",
-      "community": 0,
+      "community": 2,
       "norm_label": "base class for all external api clients.      provides the universal handshake p",
       "id": "base_rationale_18"
     },
@@ -2293,7 +2041,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L41",
-      "community": 0,
+      "community": 2,
       "norm_label": "read-back loop with linear backoff.          returns the number of attempts made",
       "id": "base_rationale_41"
     },
@@ -2302,7 +2050,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L65",
-      "community": 0,
+      "community": 2,
       "norm_label": "execute mutation then verify. canonical handshake entry point.          checks c",
       "id": "base_rationale_65"
     },
@@ -2411,7 +2159,7 @@
       "id": "readme_schema_api_handshake"
     },
     {
-      "label": "Domain-specific defaults (GitLab/Trading/Payments)",
+      "label": "Domain-specific defaults (GitLab/Claude SDK)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "README.md:107",
@@ -2420,7 +2168,7 @@
       "author": null,
       "contributor": null,
       "community": 11,
-      "norm_label": "domain-specific defaults (gitlab/trading/payments)",
+      "norm_label": "domain-specific defaults (gitlab/claude sdk)",
       "id": "readme_domain_defaults"
     },
     {
@@ -3080,16 +2828,6 @@
     {
       "relation": "inherits",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_tradingpath",
-      "target": "apiclient"
-    },
-    {
-      "relation": "inherits",
-      "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_circuit_breaker.py",
       "source_location": "L19",
       "weight": 1.0,
@@ -3106,16 +2844,6 @@
       "confidence_score": 1.0,
       "source": "apiclient",
       "target": "test_verify_concreteclient"
-    },
-    {
-      "relation": "inherits",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L24",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "apiclient",
-      "target": "trading_tradingapiclient"
     },
     {
       "relation": "rationale_for",
@@ -4450,17 +4178,6 @@
       "target": "src_aethon_circuit_breaker_exceptions_py"
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_init_py",
-      "target": "src_aethon_circuit_breaker_trading_py"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
@@ -4509,17 +4226,6 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "src_aethon_circuit_breaker_base_py",
-      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_trading_py",
       "target": "src_aethon_circuit_breaker_circuit_breaker_py"
     },
     {
@@ -4580,37 +4286,6 @@
       "weight": 0.8,
       "confidence_score": 0.5,
       "source": "circuit_breaker_base_apiclient",
-      "target": "circuit_breaker_circuit_breaker_circuitbreaker"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L6",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "circuit_breaker_trading_tradingpath",
-      "target": "circuit_breaker_circuit_breaker_circuitbreaker"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L6",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "circuit_breaker_trading_tradingapiclient",
-      "target": "circuit_breaker_circuit_breaker_circuitbreaker"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L30",
-      "weight": 1.0,
-      "source": "circuit_breaker_trading_tradingapiclient_init",
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
@@ -4788,17 +4463,6 @@
       "target": "circuit_breaker_base_apiclient"
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_trading_py",
-      "target": "src_aethon_circuit_breaker_base_py"
-    },
-    {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/aethon/circuit_breaker/base.py",
@@ -4846,26 +4510,6 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "circuit_breaker_base_rationale_19",
-      "target": "circuit_breaker_base_apiclient"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L5",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "circuit_breaker_trading_tradingpath",
-      "target": "circuit_breaker_base_apiclient"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L5",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "circuit_breaker_trading_tradingapiclient",
       "target": "circuit_breaker_base_apiclient"
     },
     {
@@ -4919,6 +4563,286 @@
       "confidence_score": 1.0,
       "source": "circuit_breaker_base_rationale_96",
       "target": "circuit_breaker_base_apiclient_guarded_mutation"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "changelog_md",
+      "target": "circuit_breaker_changelog_changelog"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_unreleased"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_3_0_0_2026_06_04"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_2_2_0_2026_06_04"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_2_1_0_2026_05_26"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_2_0_2_2026_05_17"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_2_0_1_2026_05_11"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_2_0_0_2026_05_10"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_1_1_3_2026_05_10"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_1_1_2_2026_05_06"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L76",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_1_1_0_2026_05_04"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L81",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_changelog",
+      "target": "circuit_breaker_changelog_1_0_0_2026_05_04"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_unreleased",
+      "target": "circuit_breaker_changelog_fixed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_unreleased",
+      "target": "circuit_breaker_changelog_changed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_unreleased",
+      "target": "circuit_breaker_changelog_added"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_3_0_0_2026_06_04",
+      "target": "circuit_breaker_changelog_removed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_3_0_0_2026_06_04",
+      "target": "circuit_breaker_changelog_changed_26"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_2_2_0_2026_06_04",
+      "target": "circuit_breaker_changelog_added_32"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_2_2_0_2026_06_04",
+      "target": "circuit_breaker_changelog_fixed_36"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_2_2_0_2026_06_04",
+      "target": "circuit_breaker_changelog_removed_40"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L46",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_2_1_0_2026_05_26",
+      "target": "circuit_breaker_changelog_added_46"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_2_0_2_2026_05_17",
+      "target": "circuit_breaker_changelog_fixed_52"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_2_0_1_2026_05_11",
+      "target": "circuit_breaker_changelog_added_57"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_2_0_0_2026_05_10",
+      "target": "circuit_breaker_changelog_changed_62"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_1_1_3_2026_05_10",
+      "target": "circuit_breaker_changelog_changed_68"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L73",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_1_1_2_2026_05_06",
+      "target": "circuit_breaker_changelog_changed_73"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_1_1_0_2026_05_04",
+      "target": "circuit_breaker_changelog_added_78"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_changelog_1_0_0_2026_05_04",
+      "target": "circuit_breaker_changelog_added_83"
     },
     {
       "relation": "contains",
@@ -5041,499 +4965,6 @@
       "target": "circuit_breaker_readme_codeblock_3"
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_client"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L17",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_trading_client_is_not_api_client"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L23",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_internal_paths_are_api_clients"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L30",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_each_path_has_own_circuit"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L38",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_trading_close_uses_tight_backoff"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L51",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_trading_order_uses_tight_backoff"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L64",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_close_and_order_circuits_are_independent"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L74",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_close_circuit_open_raises"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L85",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_order_circuit_open_does_not_block_close"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L101",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_guarded_mutation_close_uses_close_circuit"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L119",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_guarded_mutation_order_uses_order_circuit"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L137",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_trading_client_py",
-      "target": "unit_test_trading_client_test_success_records_on_correct_circuit"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_1",
-      "target": "tests_unit_test_trading_client_py"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L19",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_test_trading_client_is_not_api_client",
-      "target": "unit_test_trading_client_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L25",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_test_internal_paths_are_api_clients",
-      "target": "unit_test_trading_client_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L32",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_test_each_path_has_own_circuit",
-      "target": "unit_test_trading_client_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L39",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_test_trading_close_uses_tight_backoff",
-      "target": "unit_test_trading_client_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L52",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_test_trading_order_uses_tight_backoff",
-      "target": "unit_test_trading_client_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L14",
-      "weight": 1.0,
-      "source": "unit_test_trading_client_client",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L18",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_18",
-      "target": "unit_test_trading_client_test_trading_client_is_not_api_client"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L24",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_24",
-      "target": "unit_test_trading_client_test_internal_paths_are_api_clients"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L31",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_31",
-      "target": "unit_test_trading_client_test_each_path_has_own_circuit"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L65",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_65",
-      "target": "unit_test_trading_client_test_close_and_order_circuits_are_independent"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L67",
-      "weight": 1.0,
-      "source": "unit_test_trading_client_test_close_and_order_circuits_are_independent",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L75",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_75",
-      "target": "unit_test_trading_client_test_close_circuit_open_raises"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L77",
-      "weight": 1.0,
-      "source": "unit_test_trading_client_test_close_circuit_open_raises",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L86",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_86",
-      "target": "unit_test_trading_client_test_order_circuit_open_does_not_block_close"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L88",
-      "weight": 1.0,
-      "source": "unit_test_trading_client_test_order_circuit_open_does_not_block_close",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L102",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_102",
-      "target": "unit_test_trading_client_test_guarded_mutation_close_uses_close_circuit"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L104",
-      "weight": 1.0,
-      "source": "unit_test_trading_client_test_guarded_mutation_close_uses_close_circuit",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L120",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_120",
-      "target": "unit_test_trading_client_test_guarded_mutation_order_uses_order_circuit"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L122",
-      "weight": 1.0,
-      "source": "unit_test_trading_client_test_guarded_mutation_order_uses_order_circuit",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L138",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_trading_client_rationale_138",
-      "target": "unit_test_trading_client_test_success_records_on_correct_circuit"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L140",
-      "weight": 1.0,
-      "source": "unit_test_trading_client_test_success_records_on_correct_circuit",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_trading_py",
-      "target": "circuit_breaker_trading_tradingpath"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L17",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_trading_py",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L40",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_tradingapiclient_init",
-      "target": "circuit_breaker_trading_tradingpath"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_rationale_14",
-      "target": "circuit_breaker_trading_tradingpath"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L29",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_tradingapiclient",
-      "target": "circuit_breaker_trading_tradingapiclient_init"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L43",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_tradingapiclient",
-      "target": "circuit_breaker_trading_tradingapiclient_mutate_and_verify_close"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L50",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_tradingapiclient",
-      "target": "circuit_breaker_trading_tradingapiclient_mutate_and_verify_order"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L57",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_tradingapiclient",
-      "target": "circuit_breaker_trading_tradingapiclient_guarded_mutation_close"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L64",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_tradingapiclient",
-      "target": "circuit_breaker_trading_tradingapiclient_guarded_mutation_order"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L18",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_rationale_18",
-      "target": "circuit_breaker_trading_tradingapiclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L44",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_rationale_44",
-      "target": "circuit_breaker_trading_tradingapiclient_mutate_and_verify_close"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L51",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_rationale_51",
-      "target": "circuit_breaker_trading_tradingapiclient_mutate_and_verify_order"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L58",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_rationale_58",
-      "target": "circuit_breaker_trading_tradingapiclient_guarded_mutation_close"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L65",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_trading_rationale_65",
-      "target": "circuit_breaker_trading_tradingapiclient_guarded_mutation_order"
-    },
-    {
       "relation": "imports_from",
       "confidence": "EXTRACTED",
       "source_file": "src/aethon/circuit_breaker/__init__.py",
@@ -5562,76 +4993,6 @@
       "confidence_score": 1.0,
       "source": "init",
       "target": "exceptions"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "init",
-      "target": "record"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "init",
-      "target": "trading"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "test_record",
-      "target": "test_record_test_record_valid"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L23",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "test_record",
-      "target": "test_record_test_record_retried_ok"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L37",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "test_record",
-      "target": "test_record_test_record_invalid_outcome"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L50",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "test_record",
-      "target": "test_record_test_record_circuit_open"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_record.py",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "test_record",
-      "target": "test_record_rationale_1"
     },
     {
       "relation": "contains",
@@ -6044,206 +5405,6 @@
       "target": "test_verify_test_mutate_and_verify_raises_on_failure"
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L10",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "test_trading_client",
-      "target": "test_trading_client_test_trading_client_uses_tight_backoff"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L24",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "test_trading_client",
-      "target": "test_trading_client_test_trading_close_uses_separate_circuit"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_trading_client.py",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "test_trading_client",
-      "target": "test_trading_client_rationale_1"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading",
-      "target": "base"
-    },
-    {
-      "relation": "imports_from",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading",
-      "target": "circuit_breaker"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L24",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading",
-      "target": "trading_tradingapiclient"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L32",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading_tradingapiclient",
-      "target": "trading_tradingapiclient_init"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L35",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading_tradingapiclient",
-      "target": "trading_tradingapiclient_mutate_and_verify_close"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L44",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading_tradingapiclient",
-      "target": "trading_tradingapiclient_mutate_and_verify_order"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L25",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading_tradingapiclient",
-      "target": "trading_rationale_25"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L1",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "trading_tradingapiclient",
-      "target": "base_apiclient"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L2",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "trading_tradingapiclient",
-      "target": "circuit_breaker_circuitbreaker"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L36",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading_tradingapiclient_mutate_and_verify_close",
-      "target": "trading_rationale_36"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L45",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "trading_tradingapiclient_mutate_and_verify_order",
-      "target": "trading_rationale_45"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L1",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "trading_rationale_25",
-      "target": "base_apiclient"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L2",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "trading_rationale_25",
-      "target": "circuit_breaker_circuitbreaker"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L1",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "trading_rationale_36",
-      "target": "base_apiclient"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L2",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "trading_rationale_36",
-      "target": "circuit_breaker_circuitbreaker"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L1",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "trading_rationale_45",
-      "target": "base_apiclient"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/trading.py",
-      "source_location": "L2",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "trading_rationale_45",
-      "target": "circuit_breaker_circuitbreaker"
-    },
-    {
       "relation": "imports_from",
       "confidence": "EXTRACTED",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
@@ -6422,36 +5583,6 @@
       "confidence_score": 1.0,
       "source": "circuit_breaker_circuitbreaker_record_failure",
       "target": "circuit_breaker_rationale_56"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/record.py",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "record",
-      "target": "record_handshakerecord"
-    },
-    {
-      "relation": "inherits",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/record.py",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "record_handshakerecord",
-      "target": "basemodel"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/record.py",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "record_handshakerecord",
-      "target": "record_rationale_9"
     },
     {
       "relation": "contains",
@@ -6810,5 +5941,5 @@
       "source_file": "README.md"
     }
   ],
-  "built_at_commit": "de48f5cebf8a37d35581cebf791b5db70cf8c5ea"
+  "built_at_commit": "506d53b61493f4a47e9d4bf286366cbeb7718a84"
 }

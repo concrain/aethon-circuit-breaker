@@ -1,16 +1,15 @@
-# Graph Report - circuit-breaker  (2026-06-04)
+# Graph Report - .  (2026-06-14)
 
 ## Corpus Check
-- 14 files · ~3,707 words
-- Verdict: corpus is large enough that graph structure adds value.
+- cluster-only mode — file stats not available
 
 ## Summary
-- 265 nodes · 424 edges · 16 communities (14 shown, 2 thin omitted)
-- Extraction: 86% EXTRACTED · 14% INFERRED · 0% AMBIGUOUS · INFERRED: 60 edges (avg confidence: 0.6)
+- 237 nodes · 364 edges · 16 communities (15 shown, 1 thin omitted)
+- Extraction: 89% EXTRACTED · 11% INFERRED · 0% AMBIGUOUS · INFERRED: 41 edges (avg confidence: 0.6)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `de48f5ce`
+- Built from commit: `506d53b6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -27,20 +26,19 @@
 - [[_COMMUNITY_Community 9|Community 9]]
 - [[_COMMUNITY_Community 10|Community 10]]
 - [[_COMMUNITY_Community 11|Community 11]]
-- [[_COMMUNITY_Community 12|Community 12]]
-- [[_COMMUNITY_Community 13|Community 13]]
+- [[_COMMUNITY_Community 15|Community 15]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `CircuitBreaker` - 27 edges
-2. `TradingApiClient` - 16 edges
-3. `CircuitBreaker` - 16 edges
-4. `_cb()` - 14 edges
-5. `ApiClient` - 14 edges
-6. `ApiClient` - 13 edges
-7. `AsyncApiClient` - 12 edges
-8. `_Client` - 10 edges
-9. `_AsyncClient` - 9 edges
-10. `aethon-circuit-breaker` - 9 edges
+1. `CircuitBreaker` - 24 edges
+2. `_cb()` - 14 edges
+3. `AsyncApiClient` - 12 edges
+4. `ApiClient` - 12 edges
+5. `Changelog` - 12 edges
+6. `CircuitBreaker` - 12 edges
+7. `_Client` - 10 edges
+8. `_AsyncClient` - 9 edges
+9. `aethon-circuit-breaker` - 9 edges
+10. `_cb()` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Tests for CircuitBreaker state machine.` --uses--> `CircuitBreaker`  [INFERRED]
@@ -51,33 +49,33 @@
   tests/unit/test_circuit_breaker.py → src/aethon/circuit_breaker/circuit_breaker.py
 - `test_failures_share_state_across_instances()` --calls--> `CircuitBreaker`  [INFERRED]
   tests/unit/test_circuit_breaker.py → src/aethon/circuit_breaker/circuit_breaker.py
-- `test_different_keys_are_independent()` --calls--> `CircuitBreaker`  [INFERRED]
-  tests/unit/test_circuit_breaker.py → src/aethon/circuit_breaker/circuit_breaker.py
+- `_AsyncClient` --uses--> `CircuitBreaker`  [INFERRED]
+  tests/unit/test_async_client.py → src/aethon/circuit_breaker/circuit_breaker.py
 
 ## Hyperedges (group relationships)
 - **Handshake Pattern Participants** — readme_apiclient, readme_circuitbreaker, readme_mutate_and_verify, readme_circuit_states [EXTRACTED 0.95]
 
-## Communities (16 total, 2 thin omitted)
+## Communities (16 total, 1 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.09
-Nodes (22): ApiClient, Base class for all external API clients.      Provides the universal handshake p, Read-back loop with linear backoff.          Returns the number of attempts made, Execute mutation then verify. Canonical handshake entry point.          Checks c, BaseModel, CircuitBreaker, CLOSED → OPEN → HALF-OPEN state machine.      CLOSED:    all calls allowed; fail, Return True if calls should be rejected (circuit is OPEN). (+14 more)
-
-### Community 1 - "Community 1"
 Cohesion: 0.1
 Nodes (22): ABC, ApiClient, AsyncApiClient, Async variant of ApiClient for services running an asyncio event loop.      Iden, Async read-back loop with linear backoff.          Returns the number of attempt, Execute async mutation then verify. Canonical async handshake entry point., Async §25 handshake with pre-condition check (ADR-056).          Template Method, Base class for all external API clients.      Provides the universal handshake p (+14 more)
 
+### Community 1 - "Community 1"
+Cohesion: 0.07
+Nodes (28): [1.0.0] - 2026-05-04, [1.1.0] - 2026-05-04, [1.1.2] - 2026-05-06, [1.1.3] - 2026-05-10, [2.0.0] - 2026-05-10, [2.0.1] - 2026-05-11, [2.0.2] - 2026-05-17, [2.1.0] - 2026-05-26 (+20 more)
+
 ### Community 2 - "Community 2"
-Cohesion: 0.08
-Nodes (28): Facade — holds two ApiClient instances, one per circuit.      Position close and, Handshake for position close — tightest circuit breaker (2 failures / 10s)., Handshake for order submit — fast fill confirmation., §25 guarded handshake for position close path., §25 guarded handshake for order submit path., TradingApiClient, _client(), Tests for TradingApiClient — facade with two circuit-breaker paths. (+20 more)
+Cohesion: 0.12
+Nodes (15): ApiClient, Base class for all external API clients.      Provides the universal handshake p, Read-back loop with linear backoff.          Returns the number of attempts made, Execute mutation then verify. Canonical handshake entry point.          Checks c, CircuitBreaker, CLOSED → OPEN → HALF-OPEN state machine.      CLOSED:    all calls allowed; fail, Return True if calls should be rejected (circuit is OPEN)., Call after a successful mutation+verify cycle. (+7 more)
 
 ### Community 3 - "Community 3"
 Cohesion: 0.12
-Nodes (26): _cb(), _ConcreteClient, Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D)., Two CircuitBreaker instances with same Redis + key share state., Two circuits with different keys are isolated., CircuitBreaker raises ValueError immediately when redis_client is None., First failure sets TTL on the failures key., Subsequent failures within the window do not reset TTL. (+18 more)
+Nodes (19): CircuitBreaker, CLOSED → OPEN → CLOSED state machine backed by Redis counters.      CLOSED:  all, Return True if calls should be rejected (circuit is OPEN)., Call after a successful mutation+verify cycle., Call after HandshakeError. Opens circuit if threshold exceeded., state(), _AsyncClient, _cb() (+11 more)
 
 ### Community 4 - "Community 4"
-Cohesion: 0.13
-Nodes (17): CircuitBreaker, CLOSED → OPEN → CLOSED state machine backed by Redis counters.      CLOSED:  all, Return True if calls should be rejected (circuit is OPEN)., Call after a successful mutation+verify cycle., Call after HandshakeError. Opens circuit if threshold exceeded., state(), Minimal concrete ApiClient for a single trading circuit., _TradingPath (+9 more)
+Cohesion: 0.15
+Nodes (22): _cb(), _ConcreteClient, Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D)., Two CircuitBreaker instances with same Redis + key share state., First failure sets TTL on the failures key., Subsequent failures within the window do not reset TTL., Lua script atomically opens the circuit when threshold is reached., After cooldown expiry (half-open), a successful call clears the failure counter. (+14 more)
 
 ### Community 5 - "Community 5"
 Cohesion: 0.16
@@ -88,44 +86,44 @@ Cohesion: 0.24
 Nodes (13): AsyncApiClient, _AsyncClient, _cb(), _client(), Tests for AsyncApiClient — asyncio-native handshake., GAP-5: any exception from mutate() must call record_failure()., test_async_circuit_open_raises_immediately(), test_async_mutate_and_verify_calls_mutate() (+5 more)
 
 ### Community 7 - "Community 7"
-Cohesion: 0.26
-Nodes (12): _client(), _ConcreteClient, Tests for ApiClient._verify and _mutate_and_verify., Minimal concrete subclass for testing., GAP-5: any exception from mutate() must call record_failure()., test_mutate_and_verify_calls_mutate_then_verify(), test_mutate_and_verify_raises_on_failure(), test_non_handshake_exception_records_failure_and_reraises() (+4 more)
-
-### Community 8 - "Community 8"
 Cohesion: 0.15
 Nodes (12): aethon-circuit-breaker, code:toml (# pyproject.toml), code:python (from aethon.circuit_breaker import ApiClient, HandshakeError), code:mermaid (sequenceDiagram), Configuration, Dependencies, Error handling, How it works (+4 more)
 
-### Community 9 - "Community 9"
-Cohesion: 0.27
-Nodes (11): ApiClient, _client(), _ConcreteClient, Tests for ApiClient._verify and _mutate_and_verify., Minimal concrete subclass for testing., test_mutate_and_verify_calls_mutate_then_verify(), test_mutate_and_verify_raises_on_failure(), test_verify_linear_backoff() (+3 more)
+### Community 8 - "Community 8"
+Cohesion: 0.26
+Nodes (12): _client(), _ConcreteClient, Tests for ApiClient._verify and _mutate_and_verify., Minimal concrete subclass for testing., GAP-5: any exception from mutate() must call record_failure()., test_mutate_and_verify_calls_mutate_then_verify(), test_mutate_and_verify_raises_on_failure(), test_non_handshake_exception_records_failure_and_reraises() (+4 more)
 
-### Community 10 - "Community 10"
+### Community 9 - "Community 9"
 Cohesion: 0.33
 Nodes (11): _cb(), _ConcreteClient, Tests for CircuitBreaker state machine., test_circuit_closed_after_success(), test_circuit_half_open_after_cooldown(), test_circuit_open_raises_immediately(), test_circuit_opens_after_threshold(), test_circuit_records_failure_on_handshake_error() (+3 more)
 
+### Community 10 - "Community 10"
+Cohesion: 0.27
+Nodes (11): ApiClient, _client(), _ConcreteClient, Tests for ApiClient._verify and _mutate_and_verify., Minimal concrete subclass for testing., test_mutate_and_verify_calls_mutate_then_verify(), test_mutate_and_verify_raises_on_failure(), test_verify_linear_backoff() (+3 more)
+
 ### Community 11 - "Community 11"
 Cohesion: 0.22
-Nodes (11): ADR-031 API Handshake Contract, aethon-circuit-breaker, ApiClient, Circuit states (OPEN/CLOSED/HALF-OPEN), CircuitBreaker, CircuitOpenError, Domain-specific defaults (GitLab/Trading/Payments), HandshakeError (+3 more)
+Nodes (11): ADR-031 API Handshake Contract, aethon-circuit-breaker, ApiClient, Circuit states (OPEN/CLOSED/HALF-OPEN), CircuitBreaker, CircuitOpenError, Domain-specific defaults (GitLab/Claude SDK), HandshakeError (+3 more)
 
 ## Knowledge Gaps
-- **80 isolated node(s):** `Tests for AsyncApiClient.guarded_mutation (async) — ADR-056.`, `Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D).`, `After cooldown key expires, circuit returns to closed (replaces half-open test).`, `Two CircuitBreaker instances with same Redis + key share state.`, `Two circuits with different keys are isolated.` (+75 more)
+- **77 isolated node(s):** `Tests for AsyncApiClient.guarded_mutation (async) — ADR-056.`, `Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D).`, `After cooldown key expires, circuit returns to closed (replaces half-open test).`, `Two CircuitBreaker instances with same Redis + key share state.`, `Two circuits with different keys are isolated.` (+72 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `CircuitBreaker` connect `Community 4` to `Community 1`, `Community 2`, `Community 3`, `Community 5`, `Community 6`?**
-  _High betweenness centrality (0.363) - this node is a cross-community bridge._
-- **Why does `TradingApiClient` connect `Community 2` to `Community 1`, `Community 4`?**
-  _High betweenness centrality (0.190) - this node is a cross-community bridge._
-- **Why does `ApiClient` connect `Community 1` to `Community 2`, `Community 4`?**
-  _High betweenness centrality (0.159) - this node is a cross-community bridge._
-- **Are the 20 inferred relationships involving `CircuitBreaker` (e.g. with `_AsyncClient` and `_ConcreteClient`) actually correct?**
-  _`CircuitBreaker` has 20 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 9 inferred relationships involving `TradingApiClient` (e.g. with `_client()` and `test_close_and_order_circuits_are_independent()`) actually correct?**
-  _`TradingApiClient` has 9 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 10 inferred relationships involving `CircuitBreaker` (e.g. with `_ConcreteClient` and `Tests for CircuitBreaker state machine.`) actually correct?**
-  _`CircuitBreaker` has 10 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 7 inferred relationships involving `ApiClient` (e.g. with `CircuitBreaker` and `CircuitOpenError`) actually correct?**
-  _`ApiClient` has 7 INFERRED edges - model-reasoned connections that need verification._
+- **Why does `CircuitBreaker` connect `Community 3` to `Community 0`, `Community 4`, `Community 5`, `Community 6`?**
+  _High betweenness centrality (0.331) - this node is a cross-community bridge._
+- **Why does `_Client` connect `Community 5` to `Community 10`, `Community 3`?**
+  _High betweenness centrality (0.119) - this node is a cross-community bridge._
+- **Why does `_ConcreteClient` connect `Community 9` to `Community 10`, `Community 2`?**
+  _High betweenness centrality (0.112) - this node is a cross-community bridge._
+- **Are the 18 inferred relationships involving `CircuitBreaker` (e.g. with `_AsyncClient` and `_cb()`) actually correct?**
+  _`CircuitBreaker` has 18 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 5 inferred relationships involving `AsyncApiClient` (e.g. with `CircuitBreaker` and `CircuitOpenError`) actually correct?**
+  _`AsyncApiClient` has 5 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 5 inferred relationships involving `ApiClient` (e.g. with `Skipped` and `Mutated`) actually correct?**
+  _`ApiClient` has 5 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `Tests for AsyncApiClient.guarded_mutation (async) — ADR-056.`, `Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D).`, `After cooldown key expires, circuit returns to closed (replaces half-open test).` to the rest of the system?**
+  _77 weakly-connected nodes found - possible documentation gaps or missing edges._
