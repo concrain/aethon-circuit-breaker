@@ -23,28 +23,28 @@
     {
       "label": "__init__.py",
       "file_type": "code",
-      "source_file": "tests/__init__.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/__init__.py",
       "source_location": "L1",
-      "id": "tests_init_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_tests_init_py",
       "community": 12,
       "norm_label": "__init__.py"
     },
     {
       "label": "test_async_guarded_mutation.py",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L1",
-      "id": "tests_unit_test_async_guarded_mutation_py",
-      "community": 3,
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "community": 5,
       "norm_label": "test_async_guarded_mutation.py"
     },
     {
       "label": "_AsyncClient",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L18",
       "id": "unit_test_async_guarded_mutation_asyncclient",
-      "community": 3,
+      "community": 5,
       "norm_label": "_asyncclient"
     },
     {
@@ -59,109 +59,109 @@
     {
       "label": "_cb()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L22",
       "id": "unit_test_async_guarded_mutation_cb",
-      "community": 3,
+      "community": 5,
       "norm_label": "_cb()"
     },
     {
       "label": "test_skipped_when_precondition_fails()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L31",
       "id": "unit_test_async_guarded_mutation_test_skipped_when_precondition_fails",
-      "community": 3,
+      "community": 5,
       "norm_label": "test_skipped_when_precondition_fails()"
     },
     {
       "label": "test_mutated_on_success()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L51",
       "id": "unit_test_async_guarded_mutation_test_mutated_on_success",
-      "community": 3,
+      "community": 5,
       "norm_label": "test_mutated_on_success()"
     },
     {
       "label": "test_handshake_error_on_postcondition_failure()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L74",
       "id": "unit_test_async_guarded_mutation_test_handshake_error_on_postcondition_failure",
-      "community": 3,
+      "community": 5,
       "norm_label": "test_handshake_error_on_postcondition_failure()"
     },
     {
       "label": "test_circuit_open_raises()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L99",
       "id": "unit_test_async_guarded_mutation_test_circuit_open_raises",
-      "community": 3,
+      "community": 5,
       "norm_label": "test_circuit_open_raises()"
     },
     {
       "label": "test_mutated_records_circuit_success()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L122",
       "id": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success",
-      "community": 3,
+      "community": 5,
       "norm_label": "test_mutated_records_circuit_success()"
     },
     {
       "label": "test_skipped_does_not_touch_circuit()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L149",
       "id": "unit_test_async_guarded_mutation_test_skipped_does_not_touch_circuit",
-      "community": 3,
+      "community": 5,
       "norm_label": "test_skipped_does_not_touch_circuit()"
     },
     {
       "label": "Tests for AsyncApiClient.guarded_mutation (async) \u2014 ADR-056.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L1",
       "id": "unit_test_async_guarded_mutation_rationale_1",
-      "community": 3,
+      "community": 5,
       "norm_label": "tests for asyncapiclient.guarded_mutation (async) \u2014 adr-056."
     },
     {
       "label": "test_circuit_breaker.py",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L1",
-      "id": "tests_unit_test_circuit_breaker_py",
-      "community": 4,
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "community": 2,
       "norm_label": "test_circuit_breaker.py"
     },
     {
       "label": "_redis()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L9",
       "id": "unit_test_circuit_breaker_redis",
-      "community": 4,
+      "community": 2,
       "norm_label": "_redis()"
     },
     {
       "label": "_cb()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L13",
       "id": "unit_test_circuit_breaker_cb",
-      "community": 4,
+      "community": 2,
       "norm_label": "_cb()"
     },
     {
       "label": "_ConcreteClient",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L24",
       "id": "unit_test_circuit_breaker_concreteclient",
-      "community": 4,
+      "community": 2,
       "norm_label": "_concreteclient"
     },
     {
@@ -176,349 +176,349 @@
     {
       "label": "test_circuit_starts_closed()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L28",
       "id": "unit_test_circuit_breaker_test_circuit_starts_closed",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_circuit_starts_closed()"
     },
     {
       "label": "test_circuit_opens_after_threshold()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L34",
       "id": "unit_test_circuit_breaker_test_circuit_opens_after_threshold",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_circuit_opens_after_threshold()"
     },
     {
       "label": "test_circuit_closed_after_success()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L44",
       "id": "unit_test_circuit_breaker_test_circuit_closed_after_success",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_circuit_closed_after_success()"
     },
     {
       "label": "test_circuit_closed_after_cooldown_expiry()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L54",
       "id": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_circuit_closed_after_cooldown_expiry()"
     },
     {
       "label": "test_circuit_open_raises_immediately()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L67",
       "id": "unit_test_circuit_breaker_test_circuit_open_raises_immediately",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_circuit_open_raises_immediately()"
     },
     {
       "label": "test_circuit_records_failure_on_handshake_error()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L82",
       "id": "unit_test_circuit_breaker_test_circuit_records_failure_on_handshake_error",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_circuit_records_failure_on_handshake_error()"
     },
     {
       "label": "test_circuit_records_success_on_ok()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L97",
       "id": "unit_test_circuit_breaker_test_circuit_records_success_on_ok",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_circuit_records_success_on_ok()"
     },
     {
       "label": "test_failures_share_state_across_instances()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L112",
       "id": "unit_test_circuit_breaker_test_failures_share_state_across_instances",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_failures_share_state_across_instances()"
     },
     {
       "label": "test_different_keys_are_independent()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L122",
       "id": "unit_test_circuit_breaker_test_different_keys_are_independent",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_different_keys_are_independent()"
     },
     {
       "label": "test_circuit_breaker_raises_on_none_redis()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L133",
       "id": "unit_test_circuit_breaker_test_circuit_breaker_raises_on_none_redis",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_circuit_breaker_raises_on_none_redis()"
     },
     {
       "label": "test_ttl_set_on_first_failure()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L148",
       "id": "unit_test_circuit_breaker_test_ttl_set_on_first_failure",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_ttl_set_on_first_failure()"
     },
     {
       "label": "test_ttl_preserved_on_subsequent_failures()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L158",
       "id": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_ttl_preserved_on_subsequent_failures()"
     },
     {
       "label": "test_lua_opens_circuit_at_threshold()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L171",
       "id": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_lua_opens_circuit_at_threshold()"
     },
     {
       "label": "test_half_open_recovery_clears_failure_counter()",
       "file_type": "code",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L187",
       "id": "unit_test_circuit_breaker_test_half_open_recovery_clears_failure_counter",
-      "community": 4,
+      "community": 2,
       "norm_label": "test_half_open_recovery_clears_failure_counter()"
     },
     {
       "label": "Tests for Redis-backed CircuitBreaker state machine (ARCH-44-D).",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L1",
       "id": "unit_test_circuit_breaker_rationale_1",
-      "community": 4,
+      "community": 2,
       "norm_label": "tests for redis-backed circuitbreaker state machine (arch-44-d)."
     },
     {
       "label": "After cooldown key expires, circuit returns to closed (replaces half-open test).",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L55",
       "id": "unit_test_circuit_breaker_rationale_55",
-      "community": 4,
+      "community": 2,
       "norm_label": "after cooldown key expires, circuit returns to closed (replaces half-open test)."
     },
     {
       "label": "Two CircuitBreaker instances with same Redis + key share state.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L113",
       "id": "unit_test_circuit_breaker_rationale_113",
-      "community": 4,
+      "community": 2,
       "norm_label": "two circuitbreaker instances with same redis + key share state."
     },
     {
       "label": "Two circuits with different keys are isolated.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L123",
       "id": "unit_test_circuit_breaker_rationale_123",
-      "community": 3,
+      "community": 2,
       "norm_label": "two circuits with different keys are isolated."
     },
     {
       "label": "CircuitBreaker raises ValueError immediately when redis_client is None.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L134",
       "id": "unit_test_circuit_breaker_rationale_134",
-      "community": 3,
+      "community": 2,
       "norm_label": "circuitbreaker raises valueerror immediately when redis_client is none."
     },
     {
       "label": "First failure sets TTL on the failures key.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L149",
       "id": "unit_test_circuit_breaker_rationale_149",
-      "community": 4,
+      "community": 2,
       "norm_label": "first failure sets ttl on the failures key."
     },
     {
       "label": "Subsequent failures within the window do not reset TTL.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L159",
       "id": "unit_test_circuit_breaker_rationale_159",
-      "community": 4,
+      "community": 2,
       "norm_label": "subsequent failures within the window do not reset ttl."
     },
     {
       "label": "Lua script atomically opens the circuit when threshold is reached.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L172",
       "id": "unit_test_circuit_breaker_rationale_172",
-      "community": 4,
+      "community": 2,
       "norm_label": "lua script atomically opens the circuit when threshold is reached."
     },
     {
       "label": "After cooldown expiry (half-open), a successful call clears the failure counter.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
       "source_location": "L188",
       "id": "unit_test_circuit_breaker_rationale_188",
-      "community": 4,
+      "community": 2,
       "norm_label": "after cooldown expiry (half-open), a successful call clears the failure counter."
     },
     {
       "label": "test_verify.py",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L1",
-      "id": "tests_unit_test_verify_py",
-      "community": 8,
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "community": 7,
       "norm_label": "test_verify.py"
     },
     {
       "label": "_ConcreteClient",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L10",
       "id": "unit_test_verify_concreteclient",
-      "community": 8,
+      "community": 7,
       "norm_label": "_concreteclient"
     },
     {
       "label": "_client()",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L14",
       "id": "unit_test_verify_client",
-      "community": 8,
+      "community": 7,
       "norm_label": "_client()"
     },
     {
       "label": "test_verify_succeeds_first_attempt()",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L18",
       "id": "unit_test_verify_test_verify_succeeds_first_attempt",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_verify_succeeds_first_attempt()"
     },
     {
       "label": "test_verify_succeeds_on_retry()",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L26",
       "id": "unit_test_verify_test_verify_succeeds_on_retry",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_verify_succeeds_on_retry()"
     },
     {
       "label": "test_verify_raises_after_exhaustion()",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L36",
       "id": "unit_test_verify_test_verify_raises_after_exhaustion",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_verify_raises_after_exhaustion()"
     },
     {
       "label": "test_verify_linear_backoff()",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L44",
       "id": "unit_test_verify_test_verify_linear_backoff",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_verify_linear_backoff()"
     },
     {
       "label": "test_mutate_and_verify_calls_mutate_then_verify()",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L52",
       "id": "unit_test_verify_test_mutate_and_verify_calls_mutate_then_verify",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_mutate_and_verify_calls_mutate_then_verify()"
     },
     {
       "label": "test_mutate_and_verify_raises_on_failure()",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L61",
       "id": "unit_test_verify_test_mutate_and_verify_raises_on_failure",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_mutate_and_verify_raises_on_failure()"
     },
     {
       "label": "test_non_handshake_exception_records_failure_and_reraises()",
       "file_type": "code",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L69",
       "id": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_non_handshake_exception_records_failure_and_reraises()"
     },
     {
       "label": "Tests for ApiClient._verify and _mutate_and_verify.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L1",
       "id": "unit_test_verify_rationale_1",
-      "community": 8,
+      "community": 7,
       "norm_label": "tests for apiclient._verify and _mutate_and_verify."
     },
     {
       "label": "Minimal concrete subclass for testing.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L11",
       "id": "unit_test_verify_rationale_11",
-      "community": 8,
+      "community": 7,
       "norm_label": "minimal concrete subclass for testing."
     },
     {
       "label": "GAP-5: any exception from mutate() must call record_failure().",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
       "source_location": "L70",
       "id": "unit_test_verify_rationale_70",
-      "community": 8,
+      "community": 7,
       "norm_label": "gap-5: any exception from mutate() must call record_failure()."
     },
     {
       "label": "__init__.py",
       "file_type": "code",
-      "source_file": "tests/unit/__init__.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/__init__.py",
       "source_location": "L1",
-      "id": "tests_unit_init_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_init_py",
       "community": 13,
       "norm_label": "__init__.py"
     },
     {
       "label": "test_async_client.py",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L1",
-      "id": "tests_unit_test_async_client_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
       "community": 6,
       "norm_label": "test_async_client.py"
     },
     {
       "label": "_AsyncClient",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L11",
       "id": "unit_test_async_client_asyncclient",
       "community": 6,
@@ -527,7 +527,7 @@
     {
       "label": "_cb()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L15",
       "id": "unit_test_async_client_cb",
       "community": 6,
@@ -536,7 +536,7 @@
     {
       "label": "_client()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L23",
       "id": "unit_test_async_client_client",
       "community": 6,
@@ -545,7 +545,7 @@
     {
       "label": "test_async_verify_succeeds_first_attempt()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L28",
       "id": "unit_test_async_client_test_async_verify_succeeds_first_attempt",
       "community": 6,
@@ -554,7 +554,7 @@
     {
       "label": "test_async_verify_retries_with_sleep()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L36",
       "id": "unit_test_async_client_test_async_verify_retries_with_sleep",
       "community": 6,
@@ -563,7 +563,7 @@
     {
       "label": "test_async_verify_raises_after_exhaustion()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L50",
       "id": "unit_test_async_client_test_async_verify_raises_after_exhaustion",
       "community": 6,
@@ -572,7 +572,7 @@
     {
       "label": "test_async_mutate_and_verify_calls_mutate()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L60",
       "id": "unit_test_async_client_test_async_mutate_and_verify_calls_mutate",
       "community": 6,
@@ -581,7 +581,7 @@
     {
       "label": "test_async_circuit_open_raises_immediately()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L70",
       "id": "unit_test_async_client_test_async_circuit_open_raises_immediately",
       "community": 6,
@@ -590,7 +590,7 @@
     {
       "label": "test_async_records_failure_on_handshake_error()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L85",
       "id": "unit_test_async_client_test_async_records_failure_on_handshake_error",
       "community": 6,
@@ -599,7 +599,7 @@
     {
       "label": "test_async_non_handshake_exception_records_failure_and_reraises()",
       "file_type": "code",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L100",
       "id": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises",
       "community": 6,
@@ -608,7 +608,7 @@
     {
       "label": "Tests for AsyncApiClient \u2014 asyncio-native handshake.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L1",
       "id": "unit_test_async_client_rationale_1",
       "community": 6,
@@ -617,7 +617,7 @@
     {
       "label": "GAP-5: any exception from mutate() must call record_failure().",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L101",
       "id": "unit_test_async_client_rationale_101",
       "community": 6,
@@ -626,187 +626,187 @@
     {
       "label": "test_guarded_mutation.py",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L1",
-      "id": "tests_unit_test_guarded_mutation_py",
-      "community": 5,
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "community": 4,
       "norm_label": "test_guarded_mutation.py"
     },
     {
       "label": "_Client",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L18",
       "id": "unit_test_guarded_mutation_client",
-      "community": 5,
+      "community": 4,
       "norm_label": "_client"
     },
     {
       "label": "_cb()",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L22",
       "id": "unit_test_guarded_mutation_cb",
-      "community": 5,
+      "community": 4,
       "norm_label": "_cb()"
     },
     {
       "label": "test_skipped_when_precondition_fails()",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L30",
       "id": "unit_test_guarded_mutation_test_skipped_when_precondition_fails",
-      "community": 5,
+      "community": 4,
       "norm_label": "test_skipped_when_precondition_fails()"
     },
     {
       "label": "test_mutated_on_success()",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L51",
       "id": "unit_test_guarded_mutation_test_mutated_on_success",
-      "community": 5,
+      "community": 4,
       "norm_label": "test_mutated_on_success()"
     },
     {
       "label": "test_handshake_error_on_postcondition_failure()",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L73",
       "id": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure",
-      "community": 5,
+      "community": 4,
       "norm_label": "test_handshake_error_on_postcondition_failure()"
     },
     {
       "label": "test_circuit_open_raises_before_mutation()",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L94",
       "id": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation",
-      "community": 5,
+      "community": 4,
       "norm_label": "test_circuit_open_raises_before_mutation()"
     },
     {
       "label": "test_mutated_records_circuit_success()",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L118",
       "id": "unit_test_guarded_mutation_test_mutated_records_circuit_success",
-      "community": 5,
+      "community": 4,
       "norm_label": "test_mutated_records_circuit_success()"
     },
     {
       "label": "test_skipped_does_not_touch_circuit()",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L143",
       "id": "unit_test_guarded_mutation_test_skipped_does_not_touch_circuit",
-      "community": 5,
+      "community": 4,
       "norm_label": "test_skipped_does_not_touch_circuit()"
     },
     {
       "label": "test_toctou_state_changes_between_precondition_and_mutation()",
       "file_type": "code",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L169",
       "id": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation",
-      "community": 5,
+      "community": 4,
       "norm_label": "test_toctou_state_changes_between_precondition_and_mutation()"
     },
     {
       "label": "Tests for ApiClient.guarded_mutation (sync) \u2014 ADR-056.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L1",
       "id": "unit_test_guarded_mutation_rationale_1",
-      "community": 5,
+      "community": 4,
       "norm_label": "tests for apiclient.guarded_mutation (sync) \u2014 adr-056."
     },
     {
       "label": "Precondition false \u2192 Skipped with current state, no mutation.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L31",
       "id": "unit_test_guarded_mutation_rationale_31",
-      "community": 5,
+      "community": 4,
       "norm_label": "precondition false \u2192 skipped with current state, no mutation."
     },
     {
       "label": "Precondition true \u2192 mutate \u2192 postcondition true \u2192 Mutated.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L52",
       "id": "unit_test_guarded_mutation_rationale_52",
-      "community": 5,
+      "community": 4,
       "norm_label": "precondition true \u2192 mutate \u2192 postcondition true \u2192 mutated."
     },
     {
       "label": "Precondition passes, mutation fires, postcondition fails \u2192 HandshakeError.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L74",
       "id": "unit_test_guarded_mutation_rationale_74",
-      "community": 5,
+      "community": 4,
       "norm_label": "precondition passes, mutation fires, postcondition fails \u2192 handshakeerror."
     },
     {
       "label": "Circuit open \u2192 CircuitOpenError, no pre-read, no mutation.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L95",
       "id": "unit_test_guarded_mutation_rationale_95",
-      "community": 5,
+      "community": 4,
       "norm_label": "circuit open \u2192 circuitopenerror, no pre-read, no mutation."
     },
     {
       "label": "Successful guarded_mutation records success on circuit breaker.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L119",
       "id": "unit_test_guarded_mutation_rationale_119",
-      "community": 5,
+      "community": 4,
       "norm_label": "successful guarded_mutation records success on circuit breaker."
     },
     {
       "label": "Skipped result does not interact with circuit breaker at all.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L144",
       "id": "unit_test_guarded_mutation_rationale_144",
-      "community": 5,
+      "community": 4,
       "norm_label": "skipped result does not interact with circuit breaker at all."
     },
     {
       "label": "State changes between precondition read and mutation \u2014 postcondition catches it.",
       "file_type": "rationale",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
       "source_location": "L170",
       "id": "unit_test_guarded_mutation_rationale_170",
-      "community": 5,
+      "community": 4,
       "norm_label": "state changes between precondition read and mutation \u2014 postcondition catches it."
     },
     {
       "label": "__init__.py",
       "file_type": "code",
-      "source_file": "src/aethon/__init__.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/__init__.py",
       "source_location": "L1",
-      "id": "src_aethon_init_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_init_py",
       "community": 14,
       "norm_label": "__init__.py"
     },
     {
       "label": "base_async.py",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_base_async_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_async_py",
       "community": 0,
       "norm_label": "base_async.py"
     },
     {
       "label": "AsyncApiClient",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L18",
       "id": "circuit_breaker_base_async_asyncapiclient",
       "community": 0,
@@ -824,7 +824,7 @@
     {
       "label": ".__init__()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L29",
       "id": "circuit_breaker_base_async_asyncapiclient_init",
       "community": 0,
@@ -833,7 +833,7 @@
     {
       "label": "._verify()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L32",
       "id": "circuit_breaker_base_async_asyncapiclient_verify",
       "community": 0,
@@ -842,7 +842,7 @@
     {
       "label": "._mutate_and_verify()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L55",
       "id": "circuit_breaker_base_async_asyncapiclient_mutate_and_verify",
       "community": 0,
@@ -851,7 +851,7 @@
     {
       "label": ".guarded_mutation()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L84",
       "id": "circuit_breaker_base_async_asyncapiclient_guarded_mutation",
       "community": 0,
@@ -860,7 +860,7 @@
     {
       "label": "Async variant of ApiClient for services running an asyncio event loop.      Iden",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L19",
       "id": "circuit_breaker_base_async_rationale_19",
       "community": 0,
@@ -869,7 +869,7 @@
     {
       "label": "Async read-back loop with linear backoff.          Returns the number of attempt",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L40",
       "id": "circuit_breaker_base_async_rationale_40",
       "community": 0,
@@ -878,7 +878,7 @@
     {
       "label": "Execute async mutation then verify. Canonical async handshake entry point.",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L64",
       "id": "circuit_breaker_base_async_rationale_64",
       "community": 0,
@@ -887,7 +887,7 @@
     {
       "label": "Async \u00a725 handshake with pre-condition check (ADR-056).          Template Method",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L94",
       "id": "circuit_breaker_base_async_rationale_94",
       "community": 0,
@@ -896,16 +896,16 @@
     {
       "label": "results.py",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
       "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_results_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_results_py",
       "community": 0,
       "norm_label": "results.py"
     },
     {
       "label": "Skipped",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
       "source_location": "L16",
       "id": "circuit_breaker_results_skipped",
       "community": 0,
@@ -914,7 +914,7 @@
     {
       "label": "Mutated",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
       "source_location": "L24",
       "id": "circuit_breaker_results_mutated",
       "community": 0,
@@ -923,7 +923,7 @@
     {
       "label": "Result types for guarded_mutation (ADR-056).  Skipped means the precondition fai",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
       "source_location": "L1",
       "id": "circuit_breaker_results_rationale_1",
       "community": 0,
@@ -932,7 +932,7 @@
     {
       "label": "Precondition failed \u2014 mutation was not attempted.",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
       "source_location": "L17",
       "id": "circuit_breaker_results_rationale_17",
       "community": 0,
@@ -941,7 +941,7 @@
     {
       "label": "Mutation succeeded and postcondition verified.",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
       "source_location": "L25",
       "id": "circuit_breaker_results_rationale_25",
       "community": 0,
@@ -950,79 +950,79 @@
     {
       "label": "__init__.py",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/__init__.py",
       "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_init_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_init_py",
       "community": 0,
       "norm_label": "__init__.py"
     },
     {
       "label": "circuit_breaker.py",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_circuit_breaker_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_circuit_breaker_py",
       "community": 0,
       "norm_label": "circuit_breaker.py"
     },
     {
       "label": "CircuitBreaker",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L31",
       "id": "circuit_breaker_circuit_breaker_circuitbreaker",
-      "community": 3,
+      "community": 5,
       "norm_label": "circuitbreaker"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L49",
       "id": "circuit_breaker_circuit_breaker_circuitbreaker_init",
-      "community": 3,
+      "community": 5,
       "norm_label": ".__init__()"
     },
     {
       "label": ".is_open()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L71",
       "id": "circuit_breaker_circuit_breaker_circuitbreaker_is_open",
-      "community": 3,
+      "community": 0,
       "norm_label": ".is_open()"
     },
     {
       "label": ".record_success()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L75",
       "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_success",
-      "community": 3,
+      "community": 5,
       "norm_label": ".record_success()"
     },
     {
       "label": ".record_failure()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L79",
       "id": "circuit_breaker_circuit_breaker_circuitbreaker_record_failure",
-      "community": 3,
+      "community": 5,
       "norm_label": ".record_failure()"
     },
     {
       "label": "state()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L92",
       "id": "circuit_breaker_circuit_breaker_state",
-      "community": 3,
+      "community": 0,
       "norm_label": "state()"
     },
     {
       "label": "dependency()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L96",
       "id": "circuit_breaker_circuit_breaker_dependency",
       "community": 0,
@@ -1031,7 +1031,7 @@
     {
       "label": "Redis-backed circuit breaker \u2014 replaces in-memory time-window state (ARCH-44-D).",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L1",
       "id": "circuit_breaker_circuit_breaker_rationale_1",
       "community": 0,
@@ -1040,52 +1040,52 @@
     {
       "label": "CLOSED \u2192 OPEN \u2192 CLOSED state machine backed by Redis counters.      CLOSED:  all",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L32",
       "id": "circuit_breaker_circuit_breaker_rationale_32",
-      "community": 3,
+      "community": 5,
       "norm_label": "closed \u2192 open \u2192 closed state machine backed by redis counters.      closed:  all"
     },
     {
       "label": "Return True if calls should be rejected (circuit is OPEN).",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L72",
       "id": "circuit_breaker_circuit_breaker_rationale_72",
-      "community": 3,
+      "community": 0,
       "norm_label": "return true if calls should be rejected (circuit is open)."
     },
     {
       "label": "Call after a successful mutation+verify cycle.",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L76",
       "id": "circuit_breaker_circuit_breaker_rationale_76",
-      "community": 3,
+      "community": 5,
       "norm_label": "call after a successful mutation+verify cycle."
     },
     {
       "label": "Call after HandshakeError. Opens circuit if threshold exceeded.",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L80",
       "id": "circuit_breaker_circuit_breaker_rationale_80",
-      "community": 3,
+      "community": 5,
       "norm_label": "call after handshakeerror. opens circuit if threshold exceeded."
     },
     {
       "label": "exceptions.py",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_exceptions_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_exceptions_py",
       "community": 0,
       "norm_label": "exceptions.py"
     },
     {
       "label": "HandshakeError",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L1",
       "id": "circuit_breaker_exceptions_handshakeerror",
       "community": 0,
@@ -1103,7 +1103,7 @@
     {
       "label": "CircuitOpenError",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L5",
       "id": "circuit_breaker_exceptions_circuitopenerror",
       "community": 0,
@@ -1112,7 +1112,7 @@
     {
       "label": "Raised when a mutation cannot be verified within the retry budget.",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L2",
       "id": "circuit_breaker_exceptions_rationale_2",
       "community": 0,
@@ -1121,7 +1121,7 @@
     {
       "label": "Raised when the circuit breaker is open \u2014 dependency unavailable.      Subclass",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L6",
       "id": "circuit_breaker_exceptions_rationale_6",
       "community": 0,
@@ -1130,16 +1130,16 @@
     {
       "label": "base.py",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L1",
-      "id": "src_aethon_circuit_breaker_base_py",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_py",
       "community": 0,
       "norm_label": "base.py"
     },
     {
       "label": "ApiClient",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L18",
       "id": "circuit_breaker_base_apiclient",
       "community": 0,
@@ -1148,7 +1148,7 @@
     {
       "label": ".__init__()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L31",
       "id": "circuit_breaker_base_apiclient_init",
       "community": 0,
@@ -1157,7 +1157,7 @@
     {
       "label": "._verify()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L34",
       "id": "circuit_breaker_base_apiclient_verify",
       "community": 0,
@@ -1166,7 +1166,7 @@
     {
       "label": "._mutate_and_verify()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L57",
       "id": "circuit_breaker_base_apiclient_mutate_and_verify",
       "community": 0,
@@ -1175,7 +1175,7 @@
     {
       "label": ".guarded_mutation()",
       "file_type": "code",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L86",
       "id": "circuit_breaker_base_apiclient_guarded_mutation",
       "community": 0,
@@ -1184,7 +1184,7 @@
     {
       "label": "Base class for all external API clients.      Provides the universal handshake p",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L19",
       "id": "circuit_breaker_base_rationale_19",
       "community": 0,
@@ -1193,7 +1193,7 @@
     {
       "label": "Read-back loop with linear backoff.          Returns the number of attempts made",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L42",
       "id": "circuit_breaker_base_rationale_42",
       "community": 0,
@@ -1202,7 +1202,7 @@
     {
       "label": "Execute mutation then verify. Canonical handshake entry point.          Checks c",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L66",
       "id": "circuit_breaker_base_rationale_66",
       "community": 0,
@@ -1211,7 +1211,7 @@
     {
       "label": "\u00a725 handshake with pre-condition check (ADR-056).          Template Method: read",
       "file_type": "rationale",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L96",
       "id": "circuit_breaker_base_rationale_96",
       "community": 0,
@@ -1220,16 +1220,16 @@
     {
       "label": "CHANGELOG.md",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L1",
-      "id": "changelog_md",
+      "id": "users_concrain_aethon_infra_api_circuit_breaker_changelog_md",
       "community": 1,
       "norm_label": "changelog.md"
     },
     {
       "label": "Changelog",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L1",
       "id": "circuit_breaker_changelog_changelog",
       "community": 1,
@@ -1238,7 +1238,7 @@
     {
       "label": "[Unreleased]",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L8",
       "id": "circuit_breaker_changelog_unreleased",
       "community": 1,
@@ -1247,7 +1247,7 @@
     {
       "label": "Fixed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L10",
       "id": "circuit_breaker_changelog_fixed",
       "community": 1,
@@ -1256,7 +1256,7 @@
     {
       "label": "Changed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L14",
       "id": "circuit_breaker_changelog_changed",
       "community": 1,
@@ -1265,7 +1265,7 @@
     {
       "label": "Added",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L17",
       "id": "circuit_breaker_changelog_added",
       "community": 1,
@@ -1274,7 +1274,7 @@
     {
       "label": "[3.0.0] - 2026-06-04",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L21",
       "id": "circuit_breaker_changelog_3_0_0_2026_06_04",
       "community": 1,
@@ -1283,7 +1283,7 @@
     {
       "label": "Removed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L23",
       "id": "circuit_breaker_changelog_removed",
       "community": 1,
@@ -1292,7 +1292,7 @@
     {
       "label": "Changed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L26",
       "id": "circuit_breaker_changelog_changed_26",
       "community": 1,
@@ -1301,7 +1301,7 @@
     {
       "label": "[2.2.0] - 2026-06-04",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L30",
       "id": "circuit_breaker_changelog_2_2_0_2026_06_04",
       "community": 1,
@@ -1310,7 +1310,7 @@
     {
       "label": "Added",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L32",
       "id": "circuit_breaker_changelog_added_32",
       "community": 1,
@@ -1319,7 +1319,7 @@
     {
       "label": "Fixed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L36",
       "id": "circuit_breaker_changelog_fixed_36",
       "community": 1,
@@ -1328,7 +1328,7 @@
     {
       "label": "Removed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L40",
       "id": "circuit_breaker_changelog_removed_40",
       "community": 1,
@@ -1337,7 +1337,7 @@
     {
       "label": "[2.1.0] - 2026-05-26",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L44",
       "id": "circuit_breaker_changelog_2_1_0_2026_05_26",
       "community": 1,
@@ -1346,7 +1346,7 @@
     {
       "label": "Added",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L46",
       "id": "circuit_breaker_changelog_added_46",
       "community": 1,
@@ -1355,7 +1355,7 @@
     {
       "label": "[2.0.2] - 2026-05-17",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L50",
       "id": "circuit_breaker_changelog_2_0_2_2026_05_17",
       "community": 1,
@@ -1364,7 +1364,7 @@
     {
       "label": "Fixed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L52",
       "id": "circuit_breaker_changelog_fixed_52",
       "community": 1,
@@ -1373,7 +1373,7 @@
     {
       "label": "[2.0.1] - 2026-05-11",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L55",
       "id": "circuit_breaker_changelog_2_0_1_2026_05_11",
       "community": 1,
@@ -1382,7 +1382,7 @@
     {
       "label": "Added",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L57",
       "id": "circuit_breaker_changelog_added_57",
       "community": 1,
@@ -1391,7 +1391,7 @@
     {
       "label": "[2.0.0] - 2026-05-10",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L60",
       "id": "circuit_breaker_changelog_2_0_0_2026_05_10",
       "community": 1,
@@ -1400,7 +1400,7 @@
     {
       "label": "Changed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L62",
       "id": "circuit_breaker_changelog_changed_62",
       "community": 1,
@@ -1409,7 +1409,7 @@
     {
       "label": "[1.1.3] - 2026-05-10",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L66",
       "id": "circuit_breaker_changelog_1_1_3_2026_05_10",
       "community": 1,
@@ -1418,7 +1418,7 @@
     {
       "label": "Changed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L68",
       "id": "circuit_breaker_changelog_changed_68",
       "community": 1,
@@ -1427,7 +1427,7 @@
     {
       "label": "[1.1.2] - 2026-05-06",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L71",
       "id": "circuit_breaker_changelog_1_1_2_2026_05_06",
       "community": 1,
@@ -1436,7 +1436,7 @@
     {
       "label": "Changed",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L73",
       "id": "circuit_breaker_changelog_changed_73",
       "community": 1,
@@ -1445,7 +1445,7 @@
     {
       "label": "[1.1.0] - 2026-05-04",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L76",
       "id": "circuit_breaker_changelog_1_1_0_2026_05_04",
       "community": 1,
@@ -1454,7 +1454,7 @@
     {
       "label": "Added",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L78",
       "id": "circuit_breaker_changelog_added_78",
       "community": 1,
@@ -1463,7 +1463,7 @@
     {
       "label": "[1.0.0] - 2026-05-04",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L81",
       "id": "circuit_breaker_changelog_1_0_0_2026_05_04",
       "community": 1,
@@ -1472,7 +1472,7 @@
     {
       "label": "Added",
       "file_type": "document",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L83",
       "id": "circuit_breaker_changelog_added_83",
       "community": 1,
@@ -1484,7 +1484,7 @@
       "source_file": "README.md",
       "source_location": "L1",
       "id": "readme_md",
-      "community": 7,
+      "community": 8,
       "norm_label": "readme.md"
     },
     {
@@ -1493,7 +1493,7 @@
       "source_file": "README.md",
       "source_location": "L1",
       "id": "circuit_breaker_readme_aethon_circuit_breaker",
-      "community": 7,
+      "community": 8,
       "norm_label": "aethon-circuit-breaker"
     },
     {
@@ -1502,7 +1502,7 @@
       "source_file": "README.md",
       "source_location": "L12",
       "id": "circuit_breaker_readme_install",
-      "community": 7,
+      "community": 8,
       "norm_label": "install"
     },
     {
@@ -1511,7 +1511,7 @@
       "source_file": "README.md",
       "source_location": "L14",
       "id": "circuit_breaker_readme_codeblock_1",
-      "community": 7,
+      "community": 8,
       "norm_label": "code:toml (# pyproject.toml)"
     },
     {
@@ -1520,87 +1520,222 @@
       "source_file": "README.md",
       "source_location": "L24",
       "id": "circuit_breaker_readme_usage",
-      "community": 7,
+      "community": 8,
       "norm_label": "usage"
     },
     {
-      "label": "code:python (from aethon.circuit_breaker import ApiClient, HandshakeError)",
+      "label": "code:python (import redis)",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L26",
       "id": "circuit_breaker_readme_codeblock_2",
-      "community": 7,
-      "norm_label": "code:python (from aethon.circuit_breaker import apiclient, handshakeerror)"
+      "community": 8,
+      "norm_label": "code:python (import redis)"
     },
     {
       "label": "How it works",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L47",
+      "source_location": "L56",
       "id": "circuit_breaker_readme_how_it_works",
-      "community": 7,
+      "community": 8,
       "norm_label": "how it works"
     },
     {
       "label": "code:mermaid (sequenceDiagram)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L49",
+      "source_location": "L58",
       "id": "circuit_breaker_readme_codeblock_3",
-      "community": 7,
+      "community": 8,
       "norm_label": "code:mermaid (sequencediagram)"
     },
     {
       "label": "Error handling",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L82",
+      "source_location": "L91",
       "id": "circuit_breaker_readme_error_handling",
-      "community": 7,
+      "community": 8,
       "norm_label": "error handling"
     },
     {
       "label": "Configuration",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L94",
+      "source_location": "L103",
       "id": "circuit_breaker_readme_configuration",
-      "community": 7,
+      "community": 8,
       "norm_label": "configuration"
     },
     {
       "label": "Knowledge graph",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L113",
+      "source_location": "L122",
       "id": "circuit_breaker_readme_knowledge_graph",
-      "community": 7,
+      "community": 8,
       "norm_label": "knowledge graph"
     },
     {
       "label": "References",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L122",
+      "source_location": "L131",
       "id": "circuit_breaker_readme_references",
-      "community": 7,
+      "community": 8,
       "norm_label": "references"
     },
     {
       "label": "Dependencies",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L128",
+      "source_location": "L137",
       "id": "circuit_breaker_readme_dependencies",
-      "community": 7,
+      "community": 8,
       "norm_label": "dependencies"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L1",
+      "community": 15,
+      "norm_label": "__init__.py",
+      "id": "tests_init_py"
+    },
+    {
+      "label": "test_async_guarded_mutation.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L1",
+      "community": 5,
+      "norm_label": "test_async_guarded_mutation.py",
+      "id": "tests_unit_test_async_guarded_mutation_py"
+    },
+    {
+      "label": "test_circuit_breaker.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L1",
+      "community": 2,
+      "norm_label": "test_circuit_breaker.py",
+      "id": "tests_unit_test_circuit_breaker_py"
+    },
+    {
+      "label": "test_verify.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L1",
+      "community": 7,
+      "norm_label": "test_verify.py",
+      "id": "tests_unit_test_verify_py"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests/unit/__init__.py",
+      "source_location": "L1",
+      "community": 16,
+      "norm_label": "__init__.py",
+      "id": "tests_unit_init_py"
+    },
+    {
+      "label": "test_async_client.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L1",
+      "community": 6,
+      "norm_label": "test_async_client.py",
+      "id": "tests_unit_test_async_client_py"
+    },
+    {
+      "label": "test_guarded_mutation.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L1",
+      "community": 4,
+      "norm_label": "test_guarded_mutation.py",
+      "id": "tests_unit_test_guarded_mutation_py"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/__init__.py",
+      "source_location": "L1",
+      "community": 17,
+      "norm_label": "__init__.py",
+      "id": "src_aethon_init_py"
+    },
+    {
+      "label": "base_async.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "base_async.py",
+      "id": "src_aethon_circuit_breaker_base_async_py"
+    },
+    {
+      "label": "results.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "results.py",
+      "id": "src_aethon_circuit_breaker_results_py"
     },
     {
       "label": "__init__.py",
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/__init__.py",
       "source_location": "L1",
-      "community": 2,
+      "community": 0,
+      "norm_label": "__init__.py",
+      "id": "src_aethon_circuit_breaker_init_py"
+    },
+    {
+      "label": "circuit_breaker.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "circuit_breaker.py",
+      "id": "src_aethon_circuit_breaker_circuit_breaker_py"
+    },
+    {
+      "label": "exceptions.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "exceptions.py",
+      "id": "src_aethon_circuit_breaker_exceptions_py"
+    },
+    {
+      "label": "base.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L1",
+      "community": 0,
+      "norm_label": "base.py",
+      "id": "src_aethon_circuit_breaker_base_py"
+    },
+    {
+      "label": "CHANGELOG.md",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "community": 1,
+      "norm_label": "changelog.md",
+      "id": "changelog_md"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_location": "L1",
+      "community": 3,
       "norm_label": "__init__.py",
       "id": "init"
     },
@@ -1816,7 +1951,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L1",
-      "community": 2,
+      "community": 3,
       "norm_label": "circuit_breaker.py",
       "id": "circuit_breaker"
     },
@@ -1825,7 +1960,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L5",
-      "community": 2,
+      "community": 3,
       "norm_label": "_state",
       "id": "circuit_breaker_state"
     },
@@ -1834,7 +1969,7 @@
       "file_type": "code",
       "source_file": "",
       "source_location": "",
-      "community": 2,
+      "community": 3,
       "norm_label": "enum",
       "id": "enum"
     },
@@ -1843,7 +1978,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L11",
-      "community": 2,
+      "community": 3,
       "norm_label": "circuitbreaker",
       "id": "circuit_breaker_circuitbreaker"
     },
@@ -1852,7 +1987,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L25",
-      "community": 2,
+      "community": 3,
       "norm_label": ".__init__()",
       "id": "circuit_breaker_circuitbreaker_init"
     },
@@ -1861,7 +1996,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L40",
-      "community": 2,
+      "community": 3,
       "norm_label": ".is_open()",
       "id": "circuit_breaker_circuitbreaker_is_open"
     },
@@ -1870,7 +2005,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L49",
-      "community": 2,
+      "community": 3,
       "norm_label": ".record_success()",
       "id": "circuit_breaker_circuitbreaker_record_success"
     },
@@ -1879,7 +2014,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L55",
-      "community": 2,
+      "community": 3,
       "norm_label": ".record_failure()",
       "id": "circuit_breaker_circuitbreaker_record_failure"
     },
@@ -1888,7 +2023,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L69",
-      "community": 2,
+      "community": 3,
       "norm_label": "dependency()",
       "id": "circuit_breaker_dependency"
     },
@@ -1897,7 +2032,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L12",
-      "community": 2,
+      "community": 3,
       "norm_label": "closed \u2192 open \u2192 half-open state machine.      closed:    all calls allowed; fail",
       "id": "circuit_breaker_rationale_12"
     },
@@ -1906,7 +2041,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L41",
-      "community": 2,
+      "community": 3,
       "norm_label": "return true if calls should be rejected (circuit is open).",
       "id": "circuit_breaker_rationale_41"
     },
@@ -1915,7 +2050,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L50",
-      "community": 2,
+      "community": 3,
       "norm_label": "call after a successful mutation+verify cycle.",
       "id": "circuit_breaker_rationale_50"
     },
@@ -1924,7 +2059,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L56",
-      "community": 2,
+      "community": 3,
       "norm_label": "call after handshakeerror. opens circuit if threshold exceeded.",
       "id": "circuit_breaker_rationale_56"
     },
@@ -1933,7 +2068,7 @@
       "file_type": "code",
       "source_file": "",
       "source_location": "",
-      "community": 15,
+      "community": 18,
       "norm_label": "basemodel",
       "id": "basemodel"
     },
@@ -1942,7 +2077,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L1",
-      "community": 2,
+      "community": 3,
       "norm_label": "exceptions.py",
       "id": "exceptions"
     },
@@ -1951,7 +2086,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L1",
-      "community": 2,
+      "community": 3,
       "norm_label": "handshakeerror",
       "id": "exceptions_handshakeerror"
     },
@@ -1960,7 +2095,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L5",
-      "community": 2,
+      "community": 3,
       "norm_label": "circuitopenerror",
       "id": "exceptions_circuitopenerror"
     },
@@ -1969,7 +2104,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L2",
-      "community": 2,
+      "community": 3,
       "norm_label": "raised when a mutation cannot be verified within the retry budget.",
       "id": "exceptions_rationale_2"
     },
@@ -1978,7 +2113,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/exceptions.py",
       "source_location": "L6",
-      "community": 2,
+      "community": 3,
       "norm_label": "raised when the circuit breaker is open \u2014 dependency unavailable.      subclass",
       "id": "exceptions_rationale_6"
     },
@@ -1987,7 +2122,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L1",
-      "community": 2,
+      "community": 3,
       "norm_label": "base.py",
       "id": "base"
     },
@@ -1996,7 +2131,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L17",
-      "community": 2,
+      "community": 3,
       "norm_label": "apiclient",
       "id": "base_apiclient"
     },
@@ -2005,7 +2140,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L30",
-      "community": 2,
+      "community": 3,
       "norm_label": ".__init__()",
       "id": "base_apiclient_init"
     },
@@ -2014,7 +2149,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L33",
-      "community": 2,
+      "community": 3,
       "norm_label": "._verify()",
       "id": "base_apiclient_verify"
     },
@@ -2023,7 +2158,7 @@
       "file_type": "code",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L56",
-      "community": 2,
+      "community": 3,
       "norm_label": "._mutate_and_verify()",
       "id": "base_apiclient_mutate_and_verify"
     },
@@ -2032,7 +2167,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L18",
-      "community": 2,
+      "community": 3,
       "norm_label": "base class for all external api clients.      provides the universal handshake p",
       "id": "base_rationale_18"
     },
@@ -2041,7 +2176,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L41",
-      "community": 2,
+      "community": 3,
       "norm_label": "read-back loop with linear backoff.          returns the number of attempts made",
       "id": "base_rationale_41"
     },
@@ -2050,7 +2185,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon/circuit_breaker/base.py",
       "source_location": "L65",
-      "community": 2,
+      "community": 3,
       "norm_label": "execute mutation then verify. canonical handshake entry point.          checks c",
       "id": "base_rationale_65"
     },
@@ -2202,92 +2337,92 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L18",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_guarded_mutation_py",
-      "target": "unit_test_async_guarded_mutation_asyncclient"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_asyncclient",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L22",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_guarded_mutation_py",
-      "target": "unit_test_async_guarded_mutation_cb"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_cb",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L31",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_guarded_mutation_py",
-      "target": "unit_test_async_guarded_mutation_test_skipped_when_precondition_fails"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_skipped_when_precondition_fails",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L51",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_guarded_mutation_py",
-      "target": "unit_test_async_guarded_mutation_test_mutated_on_success"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_mutated_on_success",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L74",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_guarded_mutation_py",
-      "target": "unit_test_async_guarded_mutation_test_handshake_error_on_postcondition_failure"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_handshake_error_on_postcondition_failure",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L99",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_guarded_mutation_py",
-      "target": "unit_test_async_guarded_mutation_test_circuit_open_raises"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_circuit_open_raises",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L122",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_guarded_mutation_py",
-      "target": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L149",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_guarded_mutation_py",
-      "target": "unit_test_async_guarded_mutation_test_skipped_does_not_touch_circuit"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_skipped_does_not_touch_circuit",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_guarded_mutation.py",
       "source_location": "L1",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "unit_test_async_guarded_mutation_rationale_1",
-      "target": "tests_unit_test_async_guarded_mutation_py"
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_guarded_mutation_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "inherits",
@@ -2366,6 +2501,16 @@
       "target": "unit_test_async_guarded_mutation_asyncclient"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_asyncclient"
+    },
+    {
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "tests/unit/test_async_guarded_mutation.py",
@@ -2408,6 +2553,56 @@
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_cb"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_skipped_when_precondition_fails"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_mutated_on_success"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_handshake_error_on_postcondition_failure"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_circuit_open_raises"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
@@ -2417,6 +2612,16 @@
       "weight": 1.0,
       "source": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success",
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_mutated_records_circuit_success"
     },
     {
       "relation": "calls",
@@ -2432,182 +2637,202 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L9",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
+      "source_location": "L149",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_redis"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_cb"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L24",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_concreteclient"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L28",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_circuit_starts_closed"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L34",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_circuit_opens_after_threshold"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L44",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_circuit_closed_after_success"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L54",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L67",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_circuit_open_raises_immediately"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L82",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_circuit_records_failure_on_handshake_error"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L97",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_circuit_records_success_on_ok"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L112",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_failures_share_state_across_instances"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L122",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_different_keys_are_independent"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L133",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_circuit_breaker_raises_on_none_redis"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L148",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_ttl_set_on_first_failure"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L158",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L171",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
-      "source_location": "L187",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_circuit_breaker_py",
-      "target": "unit_test_circuit_breaker_test_half_open_recovery_clears_failure_counter"
+      "source": "tests_unit_test_async_guarded_mutation_py",
+      "target": "unit_test_async_guarded_mutation_test_skipped_does_not_touch_circuit"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_file": "tests/unit/test_async_guarded_mutation.py",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
+      "source": "unit_test_async_guarded_mutation_rationale_1",
+      "target": "tests_unit_test_async_guarded_mutation_py"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_cb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_concreteclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_starts_closed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_opens_after_threshold",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_closed_after_success",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_open_raises_immediately",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_records_failure_on_handshake_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_records_success_on_ok",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_failures_share_state_across_instances",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_different_keys_are_independent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_breaker_raises_on_none_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L148",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_ttl_set_on_first_failure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L171",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_half_open_recovery_clears_failure_counter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_circuit_breaker.py",
+      "source_location": "L1",
+      "weight": 1.0,
       "source": "unit_test_circuit_breaker_rationale_1",
-      "target": "tests_unit_test_circuit_breaker_py"
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_circuit_breaker_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2618,6 +2843,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "unit_test_circuit_breaker_cb",
+      "target": "unit_test_circuit_breaker_redis"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
       "target": "unit_test_circuit_breaker_redis"
     },
     {
@@ -2753,6 +2988,16 @@
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_cb"
+    },
+    {
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_circuit_breaker.py",
@@ -2793,6 +3038,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "unit_test_circuit_breaker_test_circuit_records_success_on_ok",
+      "target": "unit_test_circuit_breaker_concreteclient"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
       "target": "unit_test_circuit_breaker_concreteclient"
     },
     {
@@ -2846,6 +3101,36 @@
       "target": "test_verify_concreteclient"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_starts_closed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_opens_after_threshold"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_closed_after_success"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_circuit_breaker.py",
@@ -2854,6 +3139,46 @@
       "confidence_score": 1.0,
       "source": "unit_test_circuit_breaker_rationale_55",
       "target": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_closed_after_cooldown_expiry"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L67",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_open_raises_immediately"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_records_failure_on_handshake_error"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_records_success_on_ok"
     },
     {
       "relation": "rationale_for",
@@ -2877,6 +3202,16 @@
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_failures_share_state_across_instances"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_circuit_breaker.py",
@@ -2896,6 +3231,16 @@
       "weight": 1.0,
       "source": "unit_test_circuit_breaker_test_different_keys_are_independent",
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_different_keys_are_independent"
     },
     {
       "relation": "rationale_for",
@@ -2919,6 +3264,16 @@
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L133",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_circuit_breaker_raises_on_none_redis"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_circuit_breaker.py",
@@ -2926,6 +3281,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "unit_test_circuit_breaker_rationale_149",
+      "target": "unit_test_circuit_breaker_test_ttl_set_on_first_failure"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L148",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
       "target": "unit_test_circuit_breaker_test_ttl_set_on_first_failure"
     },
     {
@@ -2939,6 +3304,16 @@
       "target": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_ttl_preserved_on_subsequent_failures"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_circuit_breaker.py",
@@ -2946,6 +3321,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "unit_test_circuit_breaker_rationale_172",
+      "target": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L171",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
       "target": "unit_test_circuit_breaker_test_lua_opens_circuit_at_threshold"
     },
     {
@@ -2961,12 +3346,230 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_circuit_breaker_py",
+      "target": "unit_test_circuit_breaker_test_half_open_recovery_clears_failure_counter"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_circuit_breaker.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_circuit_breaker_rationale_1",
+      "target": "tests_unit_test_circuit_breaker_py"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_concreteclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_test_verify_succeeds_first_attempt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_test_verify_succeeds_on_retry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_test_verify_raises_after_exhaustion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_test_verify_linear_backoff",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_test_mutate_and_verify_calls_mutate_then_verify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_test_mutate_and_verify_raises_on_failure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "target": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_verify.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "unit_test_verify_rationale_1",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_verify_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_client",
+      "target": "unit_test_verify_concreteclient"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises",
+      "target": "unit_test_verify_concreteclient"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_rationale_11",
+      "target": "unit_test_verify_concreteclient"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_verify.py",
       "source_location": "L10",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "tests_unit_test_verify_py",
       "target": "unit_test_verify_concreteclient"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_test_verify_succeeds_first_attempt",
+      "target": "unit_test_verify_client"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_test_verify_succeeds_on_retry",
+      "target": "unit_test_verify_client"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_test_verify_raises_after_exhaustion",
+      "target": "unit_test_verify_client"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_test_verify_linear_backoff",
+      "target": "unit_test_verify_client"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_test_mutate_and_verify_calls_mutate_then_verify",
+      "target": "unit_test_verify_client"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_test_mutate_and_verify_raises_on_failure",
+      "target": "unit_test_verify_client"
     },
     {
       "relation": "contains",
@@ -3039,6 +3642,16 @@
       "target": "unit_test_verify_test_mutate_and_verify_raises_on_failure"
     },
     {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_verify.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_verify_rationale_70",
+      "target": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_verify.py",
@@ -3059,222 +3672,114 @@
       "target": "tests_unit_test_verify_py"
     },
     {
-      "relation": "calls",
-      "context": "call",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L15",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_client",
-      "target": "unit_test_verify_concreteclient"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L73",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises",
-      "target": "unit_test_verify_concreteclient"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L11",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_rationale_11",
-      "target": "unit_test_verify_concreteclient"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L20",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_test_verify_succeeds_first_attempt",
-      "target": "unit_test_verify_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L29",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_test_verify_succeeds_on_retry",
-      "target": "unit_test_verify_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L38",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_test_verify_raises_after_exhaustion",
-      "target": "unit_test_verify_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L46",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_test_verify_linear_backoff",
-      "target": "unit_test_verify_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L55",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_test_mutate_and_verify_calls_mutate_then_verify",
-      "target": "unit_test_verify_client"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L64",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_test_mutate_and_verify_raises_on_failure",
-      "target": "unit_test_verify_client"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_verify.py",
-      "source_location": "L70",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "unit_test_verify_rationale_70",
-      "target": "unit_test_verify_test_non_handshake_exception_records_failure_and_reraises"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_asyncclient",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
-      "source_location": "L11",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_asyncclient"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L15",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_cb"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_cb",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L23",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_client"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_client",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L28",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_test_async_verify_succeeds_first_attempt"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_verify_succeeds_first_attempt",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L36",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_test_async_verify_retries_with_sleep"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_verify_retries_with_sleep",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L50",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_test_async_verify_raises_after_exhaustion"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_verify_raises_after_exhaustion",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L60",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_test_async_mutate_and_verify_calls_mutate"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_mutate_and_verify_calls_mutate",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L70",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_test_async_circuit_open_raises_immediately"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_circuit_open_raises_immediately",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L85",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_test_async_records_failure_on_handshake_error"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_records_failure_on_handshake_error",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L100",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_async_client_py",
-      "target": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_async_client.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_async_client.py",
       "source_location": "L1",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "unit_test_async_client_rationale_1",
-      "target": "tests_unit_test_async_client_py"
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_async_client_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3296,6 +3801,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises",
+      "target": "unit_test_async_client_asyncclient"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
       "target": "unit_test_async_client_asyncclient"
     },
     {
@@ -3329,6 +3844,16 @@
       "weight": 1.0,
       "source": "unit_test_async_client_cb",
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_cb"
     },
     {
       "relation": "calls",
@@ -3397,6 +3922,66 @@
       "target": "unit_test_async_client_client"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_client"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_verify_succeeds_first_attempt"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_verify_retries_with_sleep"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_verify_raises_after_exhaustion"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_mutate_and_verify_calls_mutate"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_circuit_open_raises_immediately"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
@@ -3406,6 +3991,16 @@
       "weight": 1.0,
       "source": "unit_test_async_client_test_async_records_failure_on_handshake_error",
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_records_failure_on_handshake_error"
     },
     {
       "relation": "rationale_for",
@@ -3420,102 +4015,122 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L18",
+      "source_file": "tests/unit/test_async_client.py",
+      "source_location": "L100",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_client"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L22",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_cb"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L30",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_test_skipped_when_precondition_fails"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L51",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_test_mutated_on_success"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L73",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L94",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L118",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_test_mutated_records_circuit_success"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L143",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_test_skipped_does_not_touch_circuit"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
-      "source_location": "L169",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_unit_test_guarded_mutation_py",
-      "target": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation"
+      "source": "tests_unit_test_async_client_py",
+      "target": "unit_test_async_client_test_async_non_handshake_exception_records_failure_and_reraises"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_file": "tests/unit/test_async_client.py",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
+      "source": "unit_test_async_client_rationale_1",
+      "target": "tests_unit_test_async_client_py"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_cb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_skipped_when_precondition_fails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_mutated_on_success",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_mutated_records_circuit_success",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_skipped_does_not_touch_circuit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L169",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/tests/unit/test_guarded_mutation.py",
+      "source_location": "L1",
+      "weight": 1.0,
       "source": "unit_test_guarded_mutation_rationale_1",
-      "target": "tests_unit_test_guarded_mutation_py"
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_tests_unit_test_guarded_mutation_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -3595,6 +4210,16 @@
       "target": "unit_test_guarded_mutation_client"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_client"
+    },
+    {
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "tests/unit/test_guarded_mutation.py",
@@ -3627,6 +4252,16 @@
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_cb"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_guarded_mutation.py",
@@ -3634,6 +4269,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "unit_test_guarded_mutation_rationale_31",
+      "target": "unit_test_guarded_mutation_test_skipped_when_precondition_fails"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
       "target": "unit_test_guarded_mutation_test_skipped_when_precondition_fails"
     },
     {
@@ -3647,6 +4292,16 @@
       "target": "unit_test_guarded_mutation_test_mutated_on_success"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_mutated_on_success"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_guarded_mutation.py",
@@ -3657,6 +4312,16 @@
       "target": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_handshake_error_on_postcondition_failure"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_guarded_mutation.py",
@@ -3664,6 +4329,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "unit_test_guarded_mutation_rationale_95",
+      "target": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
       "target": "unit_test_guarded_mutation_test_circuit_open_raises_before_mutation"
     },
     {
@@ -3688,6 +4363,16 @@
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_mutated_records_circuit_success"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_guarded_mutation.py",
@@ -3709,6 +4394,16 @@
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_skipped_does_not_touch_circuit"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "tests/unit/test_guarded_mutation.py",
@@ -3719,69 +4414,89 @@
       "target": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L169",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_unit_test_guarded_mutation_py",
+      "target": "unit_test_guarded_mutation_test_toctou_state_changes_between_precondition_and_mutation"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_guarded_mutation.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "unit_test_guarded_mutation_rationale_1",
+      "target": "tests_unit_test_guarded_mutation_py"
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L4",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_async_py",
-      "target": "abc"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_async_py",
+      "target": "abc",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L8",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_async_py",
-      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_async_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_circuit_breaker_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L9",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_async_py",
-      "target": "src_aethon_circuit_breaker_exceptions_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_async_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_exceptions_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L10",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_async_py",
-      "target": "src_aethon_circuit_breaker_results_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_async_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_results_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base_async.py",
       "source_location": "L18",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_async_py",
-      "target": "circuit_breaker_base_async_asyncapiclient"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_async_py",
+      "target": "circuit_breaker_base_async_asyncapiclient",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/__init__.py",
       "source_location": "L2",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_init_py",
-      "target": "src_aethon_circuit_breaker_base_async_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_init_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_async_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "inherits",
@@ -3844,6 +4559,16 @@
       "target": "circuit_breaker_base_async_asyncapiclient"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_async_py",
+      "target": "circuit_breaker_base_async_asyncapiclient"
+    },
+    {
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "src/aethon/circuit_breaker/base_async.py",
@@ -3897,12 +4622,12 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L4",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_py",
-      "target": "abc"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_py",
+      "target": "abc",
+      "confidence_score": 1.0
     },
     {
       "relation": "inherits",
@@ -3912,6 +4637,28 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "circuit_breaker_base_apiclient",
+      "target": "abc"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_async_py",
+      "target": "abc"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_py",
       "target": "abc"
     },
     {
@@ -4033,12 +4780,116 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_results_py",
+      "target": "circuit_breaker_results_skipped",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_results_py",
+      "target": "circuit_breaker_results_mutated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/results.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "circuit_breaker_results_rationale_1",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_results_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_init_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_results_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_results_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_results_rationale_17",
+      "target": "circuit_breaker_results_skipped"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "circuit_breaker_base_apiclient_guarded_mutation",
+      "target": "circuit_breaker_results_skipped"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "src/aethon/circuit_breaker/results.py",
       "source_location": "L16",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "src_aethon_circuit_breaker_results_py",
       "target": "circuit_breaker_results_skipped"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "circuit_breaker_base_apiclient",
+      "target": "circuit_breaker_results_skipped"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/results.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_results_rationale_25",
+      "target": "circuit_breaker_results_mutated"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "circuit_breaker_base_apiclient_guarded_mutation",
+      "target": "circuit_breaker_results_mutated"
     },
     {
       "relation": "contains",
@@ -4048,6 +4899,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "src_aethon_circuit_breaker_results_py",
+      "target": "circuit_breaker_results_mutated"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L10",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "circuit_breaker_base_apiclient",
       "target": "circuit_breaker_results_mutated"
     },
     {
@@ -4064,169 +4925,85 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_init_py",
-      "target": "src_aethon_circuit_breaker_results_py"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L10",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_py",
-      "target": "src_aethon_circuit_breaker_results_py"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/results.py",
-      "source_location": "L17",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_results_rationale_17",
-      "target": "circuit_breaker_results_skipped"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L10",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "circuit_breaker_base_apiclient",
-      "target": "circuit_breaker_results_skipped"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L105",
-      "weight": 1.0,
-      "source": "circuit_breaker_base_apiclient_guarded_mutation",
-      "target": "circuit_breaker_results_skipped"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/results.py",
-      "source_location": "L25",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "circuit_breaker_results_rationale_25",
-      "target": "circuit_breaker_results_mutated"
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L10",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "circuit_breaker_base_apiclient",
-      "target": "circuit_breaker_results_mutated"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L109",
-      "weight": 1.0,
-      "source": "circuit_breaker_base_apiclient_guarded_mutation",
-      "target": "circuit_breaker_results_mutated"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/__init__.py",
       "source_location": "L1",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_init_py",
-      "target": "src_aethon_circuit_breaker_base_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_init_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/__init__.py",
       "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_init_py",
-      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_init_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_circuit_breaker_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/__init__.py",
       "source_location": "L4",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_init_py",
-      "target": "src_aethon_circuit_breaker_exceptions_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_init_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_exceptions_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L31",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_circuit_breaker_py",
-      "target": "circuit_breaker_circuit_breaker_circuitbreaker"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_circuit_breaker_py",
+      "target": "circuit_breaker_circuit_breaker_circuitbreaker",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L92",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_circuit_breaker_py",
-      "target": "circuit_breaker_circuit_breaker_state"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_circuit_breaker_py",
+      "target": "circuit_breaker_circuit_breaker_state",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L96",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_circuit_breaker_py",
-      "target": "circuit_breaker_circuit_breaker_dependency"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_circuit_breaker_py",
+      "target": "circuit_breaker_circuit_breaker_dependency",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/circuit_breaker.py",
       "source_location": "L1",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "circuit_breaker_circuit_breaker_rationale_1",
-      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_circuit_breaker_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L8",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_py",
-      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_circuit_breaker_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -4276,6 +5053,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "circuit_breaker_circuit_breaker_rationale_32",
+      "target": "circuit_breaker_circuit_breaker_circuitbreaker"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_circuit_breaker_py",
       "target": "circuit_breaker_circuit_breaker_circuitbreaker"
     },
     {
@@ -4332,33 +5119,63 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
-      "source_location": "L1",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L92",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_exceptions_py",
-      "target": "circuit_breaker_exceptions_handshakeerror"
+      "source": "src_aethon_circuit_breaker_circuit_breaker_py",
+      "target": "circuit_breaker_circuit_breaker_state"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/exceptions.py",
-      "source_location": "L5",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L96",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_exceptions_py",
-      "target": "circuit_breaker_exceptions_circuitopenerror"
+      "source": "src_aethon_circuit_breaker_circuit_breaker_py",
+      "target": "circuit_breaker_circuit_breaker_dependency"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/circuit_breaker.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "circuit_breaker_circuit_breaker_rationale_1",
+      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_exceptions_py",
+      "target": "circuit_breaker_exceptions_handshakeerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_exceptions_py",
+      "target": "circuit_breaker_exceptions_circuitopenerror",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
       "source_location": "L9",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_py",
-      "target": "src_aethon_circuit_breaker_exceptions_py"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_py",
+      "target": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_exceptions_py",
+      "confidence_score": 1.0
     },
     {
       "relation": "inherits",
@@ -4391,16 +5208,6 @@
       "target": "circuit_breaker_exceptions_handshakeerror"
     },
     {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L9",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "circuit_breaker_base_apiclient",
-      "target": "circuit_breaker_exceptions_handshakeerror"
-    },
-    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -4409,6 +5216,26 @@
       "source_location": "L53",
       "weight": 1.0,
       "source": "circuit_breaker_base_apiclient_verify",
+      "target": "circuit_breaker_exceptions_handshakeerror"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_exceptions_py",
+      "target": "circuit_breaker_exceptions_handshakeerror"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "circuit_breaker_base_apiclient",
       "target": "circuit_breaker_exceptions_handshakeerror"
     },
     {
@@ -4432,16 +5259,6 @@
       "target": "circuit_breaker_exceptions_circuitopenerror"
     },
     {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L9",
-      "weight": 0.8,
-      "confidence_score": 0.5,
-      "source": "circuit_breaker_base_apiclient",
-      "target": "circuit_breaker_exceptions_circuitopenerror"
-    },
-    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -4455,12 +5272,32 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/circuit_breaker/base.py",
-      "source_location": "L18",
+      "source_file": "src/aethon/circuit_breaker/exceptions.py",
+      "source_location": "L5",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "src_aethon_circuit_breaker_base_py",
-      "target": "circuit_breaker_base_apiclient"
+      "source": "src_aethon_circuit_breaker_exceptions_py",
+      "target": "circuit_breaker_exceptions_circuitopenerror"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L9",
+      "weight": 0.8,
+      "confidence_score": 0.5,
+      "source": "circuit_breaker_base_apiclient",
+      "target": "circuit_breaker_exceptions_circuitopenerror"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/src/aethon/circuit_breaker/base.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_src_aethon_circuit_breaker_base_py",
+      "target": "circuit_breaker_base_apiclient",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -4510,6 +5347,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "circuit_breaker_base_rationale_19",
+      "target": "circuit_breaker_base_apiclient"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_py",
       "target": "circuit_breaker_base_apiclient"
     },
     {
@@ -4567,12 +5414,12 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/circuit-breaker/CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "changelog_md",
-      "target": "circuit_breaker_changelog_changelog"
+      "source": "users_concrain_aethon_infra_api_circuit_breaker_changelog_md",
+      "target": "circuit_breaker_changelog_changelog",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -4683,6 +5530,16 @@
       "confidence_score": 1.0,
       "source": "circuit_breaker_changelog_changelog",
       "target": "circuit_breaker_changelog_1_0_0_2026_05_04"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "changelog_md",
+      "target": "circuit_breaker_changelog_changelog"
     },
     {
       "relation": "contains",
@@ -4963,6 +5820,127 @@
       "confidence_score": 1.0,
       "source": "circuit_breaker_readme_how_it_works",
       "target": "circuit_breaker_readme_codeblock_3"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_async_py",
+      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_async_py",
+      "target": "src_aethon_circuit_breaker_exceptions_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base_async.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_async_py",
+      "target": "src_aethon_circuit_breaker_results_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_init_py",
+      "target": "src_aethon_circuit_breaker_base_async_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_init_py",
+      "target": "src_aethon_circuit_breaker_results_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_py",
+      "target": "src_aethon_circuit_breaker_results_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_init_py",
+      "target": "src_aethon_circuit_breaker_base_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_init_py",
+      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/__init__.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_init_py",
+      "target": "src_aethon_circuit_breaker_exceptions_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_py",
+      "target": "src_aethon_circuit_breaker_circuit_breaker_py"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/circuit_breaker/base.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_aethon_circuit_breaker_base_py",
+      "target": "src_aethon_circuit_breaker_exceptions_py"
     },
     {
       "relation": "imports_from",
@@ -5941,5 +6919,5 @@
       "source_file": "README.md"
     }
   ],
-  "built_at_commit": "d6cca51baf5abc011263a7403d79cc7d3581b02a"
+  "built_at_commit": "dd7893f9b6d779046861d7cf3ce62a210d0765f3"
 }
