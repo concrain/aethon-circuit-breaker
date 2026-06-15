@@ -16,7 +16,7 @@ external API imports this library instead of calling `requests` directly.
 dependencies = ["aethon-circuit-breaker>=1.0.0"]
 ```
 
-Source: `registry.gitlab.com/concrain-system/aethon/infra/api/circuit-breaker`  
+Source: `registry.gitlab.com/concrain-system/aethon/infra/sidecar/circuit-breaker`  
 Schema contract: `aethon/infra/schemas/api-handshake/v1/schema.json`
 
 ---
