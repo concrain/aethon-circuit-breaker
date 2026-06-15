@@ -24,10 +24,19 @@ Schema contract: `aethon/infra/schemas/api-handshake/v1/schema.json`
 ## Usage
 
 ```python
+import redis
 from aethon.circuit_breaker import ApiClient, HandshakeError, CircuitBreaker
 
 # Define a domain-specific client
-gitlab_circuit = CircuitBreaker(failure_threshold=5, window_seconds=60, cooldown_seconds=30, dependency="gitlab")
+r = redis.from_url("redis://localhost:6379/0")
+gitlab_circuit = CircuitBreaker(
+    redis_client=r,
+    key="gitlab",
+    failure_threshold=5,
+    window_seconds=60,
+    cooldown_seconds=30,
+    dependency="gitlab",
+)
 
 class GitLabClient(ApiClient):
     def __init__(self):
