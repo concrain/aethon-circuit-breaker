@@ -58,7 +58,7 @@ class CircuitBreaker:
         if redis_client is None:
             raise ValueError(
                 "CircuitBreaker requires a Redis client — "
-                "set REDIS_URL or disable circuit breaking explicitly"
+                "pass a redis_client or disable circuit breaking explicitly"
             )
         self._redis = redis_client
         self._failures_key = f"cb:{key}:failures"
