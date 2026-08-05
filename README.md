@@ -1,3 +1,11 @@
+---
+module: infra/sidecar/circuit-breaker
+type: library
+owner: god-node
+depends: [infra/sidecar/redis]
+consumers: [infra/sidecar/chassis, infra/sidecar/rabbitmq]
+---
+
 # aethon-circuit-breaker
 
 Without this library, every REST mutation in the system is fire-and-forget. A GitLab label
