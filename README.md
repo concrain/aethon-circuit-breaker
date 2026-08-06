@@ -2,8 +2,8 @@
 module: infra/sidecar/circuit-breaker
 type: library
 owner: god-node
-depends: [infra/sidecar/redis]
-consumers: [infra/sidecar/chassis, infra/sidecar/rabbitmq]
+depends: []
+consumers: [infra/sidecar/chassis, infra/sidecar/state-machine, infra/sidecar/migration-comparator]
 last-verified: 2026-08-06
 ---
 
