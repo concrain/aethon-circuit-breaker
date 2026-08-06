@@ -7,8 +7,6 @@ build/
 .pytest_cache/
 .coverage
 htmlcov/
-graphify-out/cache/
-graphify-out/*.html
 
 
 # --- aethon shared ignores (status-noise) ---
@@ -17,7 +15,5 @@ build/
 .coverage
 __pycache__/
 .pytest_cache/
-graphify-out/cache/
-graphify-out/.rebuild.lock
-graphify-out/.graphify_*
 # (GRAPH_REPORT.md / graph.json / graph.html stay tracked — §20)
+graphify-out/
