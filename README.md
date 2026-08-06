@@ -4,6 +4,7 @@ type: library
 owner: god-node
 depends: [infra/sidecar/redis]
 consumers: [infra/sidecar/chassis, infra/sidecar/rabbitmq]
+last-verified: 2026-08-06
 ---
 
 # aethon-circuit-breaker
@@ -24,8 +25,7 @@ external API imports this library instead of calling `requests` directly.
 dependencies = ["aethon-circuit-breaker>=1.0.0"]
 ```
 
-Source: `registry.gitlab.com/concrain-system/aethon/infra/sidecar/circuit-breaker`  
-Schema contract: `aethon/infra/schemas/api-handshake/v1/schema.json`
+Source: `registry.gitlab.com/concrain-system/aethon/infra/sidecar/circuit-breaker`
 
 ---
 
@@ -33,9 +33,13 @@ Schema contract: `aethon/infra/schemas/api-handshake/v1/schema.json`
 
 ```python
 import redis
-from aethon.circuit_breaker import ApiClient, HandshakeError, CircuitBreaker
+from aethon.circuit_breaker import (
+    ApiClient, AsyncApiClient, CircuitBreaker,
+    HandshakeError, CircuitOpenError,
+    GuardedResult, Mutated, Skipped,
+)
 
-# Define a domain-specific client
+# Define a domain-specific client (sync)
 r = redis.from_url("redis://localhost:6379/0")
 gitlab_circuit = CircuitBreaker(
     redis_client=r,
@@ -57,7 +61,19 @@ class GitLabClient(ApiClient):
             expected=lambda labels: label in labels,
             context=f"apply_label({label}) on #{issue_iid}",
         )
+
+    def safe_apply_label(self, project_id: int, issue_iid: int, label: str) -> GuardedResult:
+        """Guarded mutation — skips if label already present (ADR-056)."""
+        return self.guarded_mutation(
+            read=lambda: self._get_labels(project_id, issue_iid),
+            precondition=lambda labels: label not in labels,
+            mutate=lambda: self._post_label(project_id, issue_iid, label),
+            postcondition=lambda labels: label in labels,
+            context=f"apply_label({label}) on #{issue_iid}",
+        )
 ```
+
+For async services (FastAPI, aio_pika), use `AsyncApiClient` -- identical contract, uses `asyncio.sleep` instead of `time.sleep`.
 
 ---
 
@@ -106,6 +122,15 @@ sequenceDiagram
 Both are `RuntimeError` subclasses. `CircuitOpenError` is a subclass of `HandshakeError` so
 callers that catch `HandshakeError` handle both.
 
+## Guarded mutation results (ADR-056)
+
+`guarded_mutation()` returns a `GuardedResult` (union of `Mutated | Skipped`) instead of raising on precondition failure:
+
+| Type | Meaning | Fields |
+|------|---------|--------|
+| `Mutated` | Mutation succeeded + postcondition verified | `attempts: int`, `context: str` |
+| `Skipped` | Precondition failed -- state already moved (not an error) | `state: Any`, `context: str` |
+
 ---
 
 ## Configuration
@@ -138,8 +163,8 @@ Run to refresh: `/graphify` in Claude Code from repo root.
 
 ## References
 
-- Schema: `aethon/infra/schemas/api-handshake/v1/schema.json`
 - ADR: `brain/architecture/decisions/ADR-031-api-handshake-contract.md`
+- ADR: `brain/architecture/decisions/ADR-056` (guarded mutation pattern)
 - §25 CLAUDE.global.md — API Handshake Contract (universal rule)
 
 ## Dependencies
