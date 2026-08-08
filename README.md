@@ -172,3 +172,6 @@ Run to refresh: `/graphify` in Claude Code from repo root.
 All PyPI deps in `pixi.toml` are pinned to `==<exact>` versions sourced from `pixi.lock`.
 Version bumps are explicit MRs — never silent upgrades.
 To re-pin after a `pixi update`: run `brain/scripts/pin-pixi-deps.sh --apply`.
+
+
+Last verified: 2026-08-08
