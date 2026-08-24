@@ -5,7 +5,7 @@ owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis, infra/sidecar/state-machine, infra/sidecar/migration-comparator]
 related: [brain:rule:test-coverage-gates, brain:arch:distributed-patterns]
-last-verified: 2026-08-06
+last-verified: 2026-08-24T06:25:19Z
 ---
 
 # aethon-circuit-breaker
@@ -175,4 +175,4 @@ Version bumps are explicit MRs — never silent upgrades.
 To re-pin after a `pixi update`: run `brain/scripts/pin-pixi-deps.sh --apply`.
 
 
-Last verified: 2026-08-08
+Last verified: 2026-08-24
