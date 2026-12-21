@@ -7,6 +7,8 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [3.0.1] — 2026-12-21
+
 ### Fixed
 - Remove unused `PropertyMock` import from `test_verify.py` (ruff F401).
 - Update `pyrightconfig.json` pythonVersion from 3.11 to 3.13 (section 27 compliance).

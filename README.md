@@ -5,7 +5,7 @@ owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis, infra/sidecar/state-machine, infra/sidecar/migration-comparator]
 related: [rules:rule:test-coverage-gates, knowledge:arch:distributed-patterns]
-last-verified: 2026-08-24T17:40:14Z
+last-verified: 2026-12-21T12:00:13Z
 ---
 
 # aethon-circuit-breaker
