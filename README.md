@@ -4,7 +4,7 @@ type: library
 owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis, infra/sidecar/state-machine, infra/sidecar/migration-comparator]
-related: [brain:rule:test-coverage-gates, brain:arch:distributed-patterns]
+related: [rules:rule:test-coverage-gates, knowledge:arch:distributed-patterns]
 last-verified: 2026-08-24T17:40:14Z
 ---
 
