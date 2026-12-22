@@ -26,7 +26,7 @@ external API imports this library instead of calling `requests` directly.
 dependencies = ["aethon-circuit-breaker>=1.0.0"]
 ```
 
-Source: `registry.gitlab.com/concrain-system/aethon/infra/sidecar/circuit-breaker`
+Source: https://github.com/concrain/aethon-circuit-breaker
 
 ---
 
@@ -176,3 +176,7 @@ To re-pin after a `pixi update`: run `brain/scripts/pin-pixi-deps.sh --apply`.
 
 
 Last verified: 2026-08-24
+
+## License
+
+MIT. See [LICENSE](LICENSE).
