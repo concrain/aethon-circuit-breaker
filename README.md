@@ -70,7 +70,7 @@ match result:
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     caller --> cb{circuit open?}
     cb -- yes --> err1[CircuitOpenError]
     cb -- no --> mutate["mutate()"] --> read["read()"] --> ok{expected?}
