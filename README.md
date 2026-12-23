@@ -1,10 +1,10 @@
 # aethon-circuit-breaker
 
-Mutate, read back, verify. A base class for HTTP API clients that treats every write as unconfirmed until a follow-up read proves it landed, with linear-backoff retries and a Redis-backed circuit breaker in front of the dependency. Sync and async.
+Mutate, read back, verify. A stateless base class for HTTP API clients that treats every write as unconfirmed until a follow-up read proves it landed, with linear-backoff retries and a Redis-backed circuit breaker in front of the dependency. Sync and async.
 
 ![Python 3.13](https://img.shields.io/badge/python-3.13-blue) ![pixi](https://img.shields.io/badge/built%20with-pixi-yellow) ![MIT](https://img.shields.io/badge/license-MIT-green)
 
-## Why
+## What this solves
 
 A `200 OK` on a POST means the server accepted the request, not that the state you wanted exists. Labels that never stick, webhooks that are "registered" but absent a second later, provider APIs that accept and silently drop: all of them look like success at the call site. The only reliable check is to read the resource back and compare. This library makes that the default shape of every mutation, and stops hammering a dependency that keeps failing.
 
