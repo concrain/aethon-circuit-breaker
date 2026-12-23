@@ -21,9 +21,18 @@ external API imports this library instead of calling `requests` directly.
 
 ## Install
 
+This package is part of the aethon sidecar family. Clone it beside the other packages with the one-command bootstrap in the [aethon-chassis README](https://github.com/concrain/aethon-chassis#workspace-layout), then add it to your `pixi.toml` as a path dependency:
+
 ```toml
-# pyproject.toml
-dependencies = ["aethon-circuit-breaker>=1.0.0"]
+[pypi-dependencies]
+aethon-circuit-breaker = { path = "../circuit-breaker", editable = true }
+```
+
+Or take it through the chassis, which re-exports every sidecar from one install:
+
+```toml
+[pypi-dependencies]
+aethon-chassis = { path = "../chassis", editable = true }
 ```
 
 Source: https://github.com/concrain/aethon-circuit-breaker
