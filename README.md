@@ -1,190 +1,117 @@
----
-module: infra/sidecar/circuit-breaker
-type: library
-owner: god-node
-depends: []
-consumers: [infra/sidecar/chassis, infra/sidecar/state-machine, infra/sidecar/migration-comparator]
-related: [rules:rule:test-coverage-gates, knowledge:arch:distributed-patterns]
-last-verified: 2026-12-21T12:00:13Z
----
-
 # aethon-circuit-breaker
 
-Without this library, every REST mutation in the system is fire-and-forget. A GitLab label
-that returns 200 but never sticks goes undetected. An LLM API call that the provider accepts
-but silently drops leaves the pipeline stalled. The handshake pattern — mutate, read-back,
-verify — catches these failures at the call site, retries on transient failures, and opens
-a circuit breaker when a dependency is consistently down. Every service that touches an
-external API imports this library instead of calling `requests` directly.
+Mutate, read back, verify. A base class for HTTP API clients that treats every write as unconfirmed until a follow-up read proves it landed, with linear-backoff retries and a Redis-backed circuit breaker in front of the dependency. Sync and async.
 
----
+![Python 3.13](https://img.shields.io/badge/python-3.13-blue) ![pixi](https://img.shields.io/badge/built%20with-pixi-yellow) ![MIT](https://img.shields.io/badge/license-MIT-green)
+
+## Why
+
+A `200 OK` on a POST means the server accepted the request, not that the state you wanted exists. Labels that never stick, webhooks that are "registered" but absent a second later, provider APIs that accept and silently drop: all of them look like success at the call site. The only reliable check is to read the resource back and compare. This library makes that the default shape of every mutation, and stops hammering a dependency that keeps failing.
 
 ## Install
 
-This package is part of the aethon sidecar family. Clone it beside the other packages with the one-command bootstrap in the [aethon-chassis README](https://github.com/concrain/aethon-chassis#workspace-layout), then add it to your `pixi.toml` as a path dependency:
-
 ```toml
+# pixi.toml
 [pypi-dependencies]
 aethon-circuit-breaker = { path = "../circuit-breaker", editable = true }
 ```
 
-Or take it through the chassis, which re-exports every sidecar from one install:
+Part of the [aethon sidecar family](https://github.com/concrain/aethon-chassis); the chassis README has a one-command bootstrap that clones every package into the expected layout. Needs a Redis client (`redis` or `fakeredis`) for the breaker's counters.
 
-```toml
-[pypi-dependencies]
-aethon-chassis = { path = "../chassis", editable = true }
-```
-
-Source: https://github.com/concrain/aethon-circuit-breaker
-
----
-
-## Usage
+## Quick start
 
 ```python
 import redis
-from aethon.circuit_breaker import (
-    ApiClient, AsyncApiClient, CircuitBreaker,
-    HandshakeError, CircuitOpenError,
-    GuardedResult, Mutated, Skipped,
-)
+from aethon.circuit_breaker import ApiClient, CircuitBreaker
 
-# Define a domain-specific client (sync)
-r = redis.from_url("redis://localhost:6379/0")
-gitlab_circuit = CircuitBreaker(
-    redis_client=r,
-    key="gitlab",
-    failure_threshold=5,
+breaker = CircuitBreaker(
+    redis_client=redis.from_url("redis://localhost:6379/0"),
+    key="gitlab",            # namespace for the Redis counters
+    failure_threshold=5,     # failures within the window that open the circuit
     window_seconds=60,
-    cooldown_seconds=30,
-    dependency="gitlab",
+    cooldown_seconds=30,     # how long to stay open
+    dependency="gitlab",     # name used in error messages
 )
 
 class GitLabClient(ApiClient):
     def __init__(self):
-        super().__init__(circuit_breaker=gitlab_circuit)
+        super().__init__(circuit_breaker=breaker)
 
-    def apply_label(self, project_id: int, issue_iid: int, label: str) -> None:
+    def apply_label(self, project: int, issue: int, label: str) -> None:
         self._mutate_and_verify(
-            mutate=lambda: self._post_label(project_id, issue_iid, label),
-            read=lambda: self._get_labels(project_id, issue_iid),
+            mutate=lambda: self._post_label(project, issue, label),
+            read=lambda: self._get_labels(project, issue),
             expected=lambda labels: label in labels,
-            context=f"apply_label({label}) on #{issue_iid}",
-        )
-
-    def safe_apply_label(self, project_id: int, issue_iid: int, label: str) -> GuardedResult:
-        """Guarded mutation — skips if label already present (ADR-056)."""
-        return self.guarded_mutation(
-            read=lambda: self._get_labels(project_id, issue_iid),
-            precondition=lambda labels: label not in labels,
-            mutate=lambda: self._post_label(project_id, issue_iid, label),
-            postcondition=lambda labels: label in labels,
-            context=f"apply_label({label}) on #{issue_iid}",
+            context=f"apply_label({label}) on #{issue}",
         )
 ```
 
-For async services (FastAPI, aio_pika), use `AsyncApiClient` -- identical contract, uses `asyncio.sleep` instead of `time.sleep`.
+`_mutate_and_verify` returns the number of read attempts it took, raises `HandshakeError` when the retries run out, and `CircuitOpenError` without calling anything when the circuit is open. For asyncio code use `AsyncApiClient`: same methods, `await`ed.
 
----
+### Guarded mutations
+
+When the mutation should be skipped if the state is already there, use `guarded_mutation`. It returns a value instead of raising:
+
+```python
+from aethon.circuit_breaker import Mutated, Skipped
+
+result = client.guarded_mutation(
+    read=lambda: client._get_labels(project, issue),
+    precondition=lambda labels: label not in labels,   # should we act?
+    mutate=lambda: client._post_label(project, issue, label),
+    postcondition=lambda labels: label in labels,      # did it land?
+    context=f"apply_label({label})",
+)
+match result:
+    case Mutated(attempts=n): ...
+    case Skipped(state=s):    ...   # someone else got there first; not an error
+```
 
 ## How it works
 
 ```mermaid
-sequenceDiagram
-    participant Caller
-    participant ApiClient
-    participant CircuitBreaker
-    participant ExternalAPI
-
-    Caller->>ApiClient: _mutate_and_verify(mutate, read, expected)
-    ApiClient->>CircuitBreaker: is_open()?
-    alt circuit OPEN
-        CircuitBreaker-->>ApiClient: True
-        ApiClient-->>Caller: raise CircuitOpenError
-    else circuit CLOSED or HALF-OPEN
-        CircuitBreaker-->>ApiClient: False
-        ApiClient->>ExternalAPI: mutate() — POST/PUT/PATCH/DELETE
-        ExternalAPI-->>ApiClient: 200 accepted
-        loop retry with linear backoff (up to N attempts)
-            ApiClient->>ExternalAPI: read() — GET verify
-            ExternalAPI-->>ApiClient: current state
-            alt expected state confirmed
-                ApiClient->>CircuitBreaker: record_success()
-                ApiClient-->>Caller: OK (attempts count)
-            else state not yet as expected
-                ApiClient->>ApiClient: sleep(backoff × attempt)
-            end
-        end
-        ApiClient->>CircuitBreaker: record_failure()
-        ApiClient-->>Caller: raise HandshakeError
-    end
+flowchart LR
+    caller --> cb{circuit open?}
+    cb -- yes --> err1[CircuitOpenError]
+    cb -- no --> mutate["mutate()"] --> read["read()"] --> ok{expected?}
+    ok -- yes --> succ[record_success · return attempts]
+    ok -- no, retries left --> wait["sleep(backoff × attempt)"] --> read
+    ok -- no, exhausted --> fail[record_failure · HandshakeError]
 ```
 
----
+The breaker is two Redis keys with TTLs: a failure counter that expires after `window_seconds`, and an "opened" flag that expires after `cooldown_seconds`. When the counter reaches `failure_threshold` the flag is set and every call short-circuits; when the flag expires the next call goes through as a probe. Because the state lives in Redis, every replica of a service shares one view of the dependency.
 
-## Error handling
+## API
 
-| Exception | Meaning | Caller action |
-|-----------|---------|---------------|
-| `HandshakeError` | Mutation unconfirmed after all retries | Log, alert, post comment, do not retry further |
-| `CircuitOpenError` | Circuit is OPEN — dependency unavailable | Same as HandshakeError; check circuit state |
-
-Both are `RuntimeError` subclasses. `CircuitOpenError` is a subclass of `HandshakeError` so
-callers that catch `HandshakeError` handle both.
-
-## Guarded mutation results (ADR-056)
-
-`guarded_mutation()` returns a `GuardedResult` (union of `Mutated | Skipped`) instead of raising on precondition failure:
-
-| Type | Meaning | Fields |
-|------|---------|--------|
-| `Mutated` | Mutation succeeded + postcondition verified | `attempts: int`, `context: str` |
-| `Skipped` | Precondition failed -- state already moved (not an error) | `state: Any`, `context: str` |
-
----
+| Symbol | Kind | Notes |
+|---|---|---|
+| `ApiClient` | ABC | subclass; call `_mutate_and_verify(mutate, read, expected, context, retries=3, backoff=2.0)` or `guarded_mutation(read, precondition, mutate, postcondition, context)` |
+| `AsyncApiClient` | ABC | same contract for asyncio |
+| `CircuitBreaker` | class | `is_open()`, `record_success()`, `record_failure()`, `state` (`"CLOSED"`/`"OPEN"`), `dependency` |
+| `HandshakeError` | exception | mutation unconfirmed after all retries (`RuntimeError`) |
+| `CircuitOpenError` | exception | circuit is open; subclass of `HandshakeError`, so one `except` covers both |
+| `Mutated` / `Skipped` / `GuardedResult` | dataclasses / union | results of `guarded_mutation` |
 
 ## Configuration
 
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `retries` | `int` | `3` | Max verify attempts before raising `HandshakeError` |
-| `backoff` | `float` | `2.0` | Base sleep in seconds; attempt N sleeps `backoff × N` |
-| `failure_threshold` | `int` | — | Failures within `window_seconds` that open the circuit |
-| `window_seconds` | `float` | — | Sliding window for failure counting |
-| `cooldown_seconds` | `float` | — | How long circuit stays OPEN before allowing probe |
+| Parameter | Default | Meaning |
+|---|---|---|
+| `retries` | `3` | read-back attempts before `HandshakeError` |
+| `backoff` | `2.0` s | attempt *n* sleeps `backoff × n` |
+| `failure_threshold` | required | failures inside the window that open the circuit |
+| `window_seconds` | required | TTL of the failure counter |
+| `cooldown_seconds` | required | how long the circuit stays open |
 
-**Domain defaults (ADR-031):**
+Starting points that have worked well: a chatty REST API at `5 / 60 s / 30 s`; a slow LLM provider at `3 / 120 s / 60 s`.
 
-| Domain | retries | backoff | CB threshold | CB window | CB cooldown |
-|--------|---------|---------|-------------|-----------|-------------|
-| GitLab API | 3 | 2.0 s | 5 | 60 s | 30 s |
-| Claude SDK | 3 | 2.0 s | 3 | 120 s | 60 s |
+## Development
 
----
-
-## Knowledge graph
-
-Structural dependency graph generated by graphify:  
-`graphify-out/GRAPH_REPORT.md`
-
-Run to refresh: `/graphify` in Claude Code from repo root.
-
----
-
-## References
-
-- ADR: `brain/architecture/decisions/ADR-031-api-handshake-contract.md`
-- ADR: `brain/architecture/decisions/ADR-056` (guarded mutation pattern)
-- §25 CLAUDE.global.md — API Handshake Contract (universal rule)
-
-## Dependencies
-
-All PyPI deps in `pixi.toml` are pinned to `==<exact>` versions sourced from `pixi.lock`.
-Version bumps are explicit MRs — never silent upgrades.
-To re-pin after a `pixi update`: run `brain/scripts/pin-pixi-deps.sh --apply`.
-
-
-Last verified: 2026-08-24
+```bash
+pixi install
+pixi run test        # pytest against fakeredis, coverage gate
+pixi run lint        # ruff
+pixi run typecheck   # pyright
+```
 
 ## License
 
